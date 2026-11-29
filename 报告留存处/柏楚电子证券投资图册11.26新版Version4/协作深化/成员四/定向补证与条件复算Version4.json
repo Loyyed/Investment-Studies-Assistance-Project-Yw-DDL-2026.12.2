@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "actor": "Codex primary Agent; own arithmetic, not independent reviewer or human",
+  "baseline": "main 0bf17e2075ce700edf698cfcad60d4274a1a42fa",
+  "model_sha256": "5fae9e521416c58d8f84ed1f1221b4eb42da73db9357be2bd291cd7c64ea8b48",
+  "turnover": {
+    "ar_scope": "net accounts receivable + notes receivable + receivables financing",
+    "end_ar_days": "45.4845710987624573586337980755936815391766",
+    "two_endpoint_average_ar_days": "40.1781932606259905507457701748897797415460",
+    "end_inventory_days": "186.067666826627147844615197442460323707264",
+    "two_endpoint_average_inventory_days": "154.336827462601441561702659066302747847554",
+    "end_ap_days": "59.2865603261987402034983918519302376724722",
+    "end_operating_ap_days_excluding_identified_capital": "58.3879747798324201671009465260838138506570",
+    "limits": "two endpoints are not monthly averages; denominator is net annual revenue/cost; seasonal terms and settlement flows not available; no scenario parameter changed"
+  },
+  "roic_candidates": [
+    {
+      "roic": "0.20",
+      "terminal_only_price": "85.0857741275992943425395635254170555855195",
+      "terminal_only_delta": "-4.56574604364745829444144805E-14",
+      "same_roic_in_last_three_explicit_years_price": "85.0857741275992943425395635254170555855195",
+      "full_delta": "-4.56574604364745829444144805E-14",
+      "classification": "conditional calculation, not adopted; no probability assigned"
+    },
+    {
+      "roic": "0.12",
+      "terminal_only_price": "82.1999461353750031507912243805494839834268",
+      "terminal_only_delta": "-2.8858279922243368492087756194505160165732",
+      "same_roic_in_last_three_explicit_years_price": "81.6642528814380504168274055873418575090579",
+      "full_delta": "-3.4215212461612895831725944126581424909421",
+      "classification": "conditional calculation, not adopted; no probability assigned"
+    },
+    {
+      "roic": "0.085",
+      "terminal_only_price": "79.2292408492617622181091105549505132165666",
+      "terminal_only_delta": "-5.8565332783375777818908894450494867834334",
+      "same_roic_in_last_three_explicit_years_price": "78.1420986574485346109472430040291536068182",
+      "full_delta": "-6.9436754701508053890527569959708463931818",
+      "classification": "conditional calculation, not adopted; no probability assigned"
+    }
+  ],
+  "isolated_opening_capital_ap": {
+    "amount_m": "1.207645",
+    "first_fcff_delta_m": "1.207645",
+    "price_delta": "0.00385494111373999344587613507371397644161203",
+    "limit": "isolated opening-balance diagnostic only; future payables and cash CapEx not reclassified, not a complete correction",
+    "matched_reclassification": "deltaNWC_new=deltaNWC_old+delta_capital_AP; CapEx_new=CapEx_old-delta_capital_AP leaves total cash unchanged by identity, provided both presentations describe the same cash flows"
+  },
+  "transition": {
+    "last_year": 2035,
+    "current_investment_m": "176.548445013982",
+    "next_period_support_m": "180.0794139142627",
+    "gap_m": "3.5309689002807",
+    "isolated_last_year_price_effect": "-0.00540884715959152637393793446161529159623651",
+    "limit": "last-year-only illustration; all-period timing must be reviewed before modifying the team model"
+  },
+  "historical_cash_capex_m": {
+    "2024": "113.21769293",
+    "2025": "35.20282372"
+  },
+  "stock_components_yuan": {
+    "raw_material_increase": "31657251.75",
+    "finished_goods_net_increase": "39884690.66",
+    "delivered_goods_increase": "5491879.20",
+    "limit": "classification balances support locating capital use, not the cause of -2034 physical units or monthly aging"
+  },
+  "member2_recalculations": {
+    "plane_share": "0.624503351830882135764924120205376339490716",
+    "plane_increment_share": "0.407329543610201715579996666771647074221015",
+    "tube_other_increment_share": "0.516755188850673256614306471276549976720963",
+    "main_gross_increase_yuan": "304824180.17",
+    "inventory_2022_current": "16430861.87",
+    "inventory_2022_yoy": "112450254.75",
+    "source_cells": [
+      "A2022-P183-T1-R12-0881"
+    ],
+    "classification": "Agent recalculation, not human confirmation"
+  },
+  "human_approval_of_parameters": false,
+  "publication_scope": "numeric working paper only; raw extracts and private confirmation records remain local"
+}

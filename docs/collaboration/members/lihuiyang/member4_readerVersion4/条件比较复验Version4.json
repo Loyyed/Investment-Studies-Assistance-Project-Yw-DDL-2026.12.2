@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "actor": "Codex primary Agent, comparison of separate arithmetic paths; not independent reviewer",
+  "date": "2026-11-29",
+  "scope": "ROIC candidates only, no team model or file modified",
+  "results": [
+    {
+      "roic": "0.20",
+      "decimal": 85.0857741275993,
+      "javascript": 85.08577412759931,
+      "residual": 1.4210854715202004e-14
+    },
+    {
+      "roic": "0.12",
+      "decimal": 81.66425288143805,
+      "javascript": 81.66425288143806,
+      "residual": 1.4210854715202004e-14
+    },
+    {
+      "roic": "0.085",
+      "decimal": 78.14209865744853,
+      "javascript": 78.14209865744854,
+      "residual": 1.4210854715202004e-14
+    }
+  ],
+  "humanConfirmation": false,
+  "publication_scope": "numeric working paper only; raw extracts and private confirmation records remain local"
+}
