@@ -39,6 +39,8 @@ for n,key,explain in extra:
  md=md.replace(anchor,block+anchor,1)
 page=page.replace('</style>','.new-history{max-width:100%;overflow:auto}.new-history img{display:block}.new-history figcaption{min-width:0;overflow-wrap:anywhere}</style>',1)
 page=page.replace('[E13–E15]','<a href="#E13">E13–E15</a>');md=md.replace('[E13–E15]','[E13–E15](#E13)')
+md=re.sub(r'id="([ES]\d+)"',lambda m:'id="'+m[1].lower()+'"',md)
+md=re.sub(r'\(#([ES]\d+)\)',lambda m:'(#'+m[1].lower()+')',md)
 (D/'index.html').write_text(page,encoding='utf8');(S.parent/REPORT).write_text(md,encoding='utf8')
 # Redirect aliases preserve historical review/source names without competing formal entrypoints.
 (D/'indexVersion5.html').write_text('<meta charset="utf-8"><meta http-equiv="refresh" content="0;url=index.html"><a href="index.html">11.30正式图册</a>',encoding='utf8')
