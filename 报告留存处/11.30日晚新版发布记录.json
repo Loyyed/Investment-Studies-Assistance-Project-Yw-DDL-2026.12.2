@@ -1,0 +1,60 @@
+{
+  "report_version": "11.30日晚新版",
+  "report_date": "2026-11-30",
+  "receipt_date": "2026-12-01",
+  "author": "刘翔宇",
+  "executor": "Codex实施Agent",
+  "review_status": "实施及自检完成；待审核Agent复核，无新增学生签署",
+  "primary_model": "N1-C完整展示，未指定新主模型",
+  "start": {
+    "main": "41176f1608a45516f10ceda1a8183d1bda9f261f",
+    "default": "3a6be2809f3b7a1d173bfc41b2d4f524e8ef3020"
+  },
+  "implementation_commit": "f712718",
+  "content_release_heads": {
+    "main": "44d8cdda25f6768d2731bfc6265ac53dbe746124",
+    "default": "1cb611bc3b573bc7e5f42369789b494e829a1e80"
+  },
+  "default_branch": "codex/collaboration-workbenches",
+  "merge": "均正常合并；默认README导航冲突已解决并保留历史入口",
+  "remote_verified": true,
+  "member4_ancestor_both": true,
+  "zip_sha256": "dd0b2f7811686fcdf8944b7f3dadc4ca1394678b7d3ac0ac15461e1c9ad9f4c5",
+  "zip_bytes": 2897299,
+  "zip_entries": 156,
+  "downloads": {
+    "main": "固定main发布SHA的GitHub原始文件HTTP206分段完整拼合",
+    "default": "独立新建bare仓库从GitHub默认发布SHA获取ZIP blob，无本地alternates；raw尾段超时保留记录"
+  },
+  "qa": {
+    "md_html_conclusions": 11,
+    "local_conclusions": 13,
+    "figures": 18,
+    "active_recursive_links": 576,
+    "archive_links": 63,
+    "archive_local_equivalents": 27,
+    "archive_fixed_commit_online_recovery": 36,
+    "preserved_originals": 41,
+    "widths": [
+      1440,
+      390,
+      320
+    ],
+    "browser_both_remote_packages": "passed",
+    "controls": "三情景、15格WACC/g、诊断、恢复、年份、无效输入、来源筛选",
+    "regression_each_merged_tree": [
+      "recalculate_research15.py --check:0",
+      "recalculate_research16.py --check:0",
+      "build_cases.py --check:0"
+    ],
+    "repeat_build_identical": true,
+    "github_report_head_status_both": 200
+  },
+  "limitations": [
+    "36处原布局文档通过固定历史提交联网恢复，包内有逐条映射",
+    "默认raw整包及部分尾段下载超时，改由独立Git远端下载完整ZIP对象并验SHA/CRC/离线控件",
+    "43天现金、30天必要现金、少数与过去服务员工权利、维护拆分和稳定资源强度仍为假设或代理",
+    "原保留SVG含历史尾空格；未为样式检查改写冻结图件字节",
+    "本轮未发生独立审核Agent复核或学生新确认"
+  ]
+}
