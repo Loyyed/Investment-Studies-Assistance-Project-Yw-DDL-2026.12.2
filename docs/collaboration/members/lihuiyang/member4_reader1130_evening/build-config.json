@@ -1,0 +1,11 @@
+{
+  "version": "11.30日晚新版",
+  "date": "2026-11-30",
+  "immutable_input_commit": "41176f1608a45516f10ceda1a8183d1bda9f261f",
+  "input_sha256": {
+    "报告留存处/柏楚电子证券投资分析报告11.30新版.md": "580c5e76ef1622f38ccfb690aa20a4110f84632ec2478dc7b72453e8844dbca9",
+    "报告留存处/柏楚电子证券投资图册11.30新版/index.html": "5c7b201c1c92da5519a2670c66a4296fa63aa288ff4358361862ae61102246bd",
+    "报告留存处/柏楚电子证券投资图册11.30新版/新增图表/新增图表取数.csv": "9b9e82af0d53149fc34abd29e3bdd92b59cee12d1db1df61ec0d4d3ccbd128fe",
+    "报告留存处/柏楚电子证券投资图册11.30新版/候选模型/模型与底表/inputs.json": "0574443d51dbfe374bacd33ca6c5619ad6e6ccf09294bae77a38f8d751d6b0b3"
+  }
+}

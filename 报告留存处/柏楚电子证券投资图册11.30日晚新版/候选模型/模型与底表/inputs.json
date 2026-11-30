@@ -1,0 +1,820 @@
+{
+  "schema": "member3-complete-candidate-v1",
+  "valuation_date": "2026-11-12",
+  "valuation_close": "2026-11-12T15:00:00+08:00",
+  "unit": "CNY million",
+  "shares": "405984426",
+  "unadjusted_cum_dividend_price": "96.20",
+  "scope": "全合并经营FCFF，含经常支持、保留SBC经济费用；补齐必要经营现金后转普通股",
+  "sources": {
+    "FY25": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+      "sha256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+      "published_at": "2026-04-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF",
+      "identity": "本轮Agent回原件读取；未登记人工Fact"
+    },
+    "H126": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+      "sha256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+      "published_at": "2026-08-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477071.PDF",
+      "identity": "本轮Agent回原件读取；未登记人工Fact"
+    },
+    "Q326": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+      "sha256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+      "published_at": "2026-10-27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622322.PDF",
+      "identity": "本轮Agent回原件读取；未登记人工Fact"
+    },
+    "Q325": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2025-10-28_2025年第三季度报告_1224745509.pdf",
+      "sha256": "cf6ef6e1bee2c6db9373dd434c4f8774e9f634066fcd0e8c3f7170dde43b4fe0",
+      "published_at": "2025-10-28",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224745509.PDF",
+      "identity": "本轮Agent回原件读取；未登记人工Fact"
+    },
+    "shares": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/07_治理分红及其他/2026-10-30_2024年限制性股票激励计划首次授予部分第二个归属期和预留授予部分第一个归属期归属结果暨股票上市公告_1225643051.pdf",
+      "sha256": "604f184ad4eb14c8ccbe9a26574cea12ef7ca931d4df9d7133a4334fcfc53223",
+      "published_at": "2026-10-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643051.PDF",
+      "identity": "原披露，未登记本轮人工确认"
+    },
+    "dividend": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/07_治理分红及其他/2026-11-10_2026年半年度权益分派实施公告_1225663640.pdf",
+      "sha256": "e377475a7d80b81af283f11da2b7e9f8465cce0eef3dd20ef92b677e51d2017d",
+      "published_at": "2026-11-10",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663640.PDF",
+      "identity": "原披露，未登记本轮人工确认"
+    },
+    "funds": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/06_融资投资与项目/2026-08-18_关于公司2026年上半年募集资金存放、管理与实际使用情况的专项报告_1225477139.pdf",
+      "sha256": "9d4a59ec7a7b78fa5857d9ebc10f10b82ea3fbe38c48517f6cb106a36a7cbf3b",
+      "published_at": "2026-08-18",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477139.PDF",
+      "identity": "原披露，未登记本轮人工确认"
+    },
+    "employee2024": {
+      "path_in_package": "sources/20260924董事会_2024剩余权利.pdf",
+      "sha256": "98ad54ccc249da0f4f5e6f29ce3f6105623445bf15b5b26302fe4039d513acf4",
+      "published_at": "2026-09-24",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578888.PDF",
+      "identity": "本轮补取的公开原件"
+    },
+    "employee2026": {
+      "path_in_package": "sources/20260930法律意见_2026新授予.pdf",
+      "sha256": "0e35d60dd9f49db3984c9b2c652ce3544dbab41d2ee720020c621f7e44a8adf5",
+      "published_at": "2026-09-30",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588051.PDF",
+      "identity": "本轮补取的公开原件"
+    },
+    "price": {
+      "path_from_project_root": "companies/688188_柏楚电子/sources/raw/估值日期行情与折现参考/2026-11-26_准上市柏楚电子历史行情取证.html",
+      "sha256": "9620b74ea20ce9545f0e9d455421df4b87aec89595d91a3633214e972ddedab9",
+      "published_at": null,
+      "observation_date": "2026-11-12",
+      "captured_at": "2026-11-26",
+      "url": "https://www.zhunshangshi.com/hq/detail.php?ts_code=688188.SH",
+      "identity": "历史日线行，截取日较晚；不使用网页当前报价或复权历史序列"
+    }
+  },
+  "frozen_inputs_sha256": {
+    "冻结输入/core_model.json": "600f33dc1bf0d6f028c250bd3df1fa3b33a3eb3b1cd98885a151b9364b558e7c",
+    "冻结输入/dcf_inputs.json": "60ef13eaca5523c5d71fe9c02084379762b86dc932014a6b7b3815bcbd06efaf",
+    "冻结输入/成员二_历史锚点表.md": "eca08f529cd5e7beed7479cc3cfcfd2697fae99ecb842f742448926148b520bf",
+    "冻结输入/市场资料摘录.json": "f4a699b68c6496648ae6df8dd2c094eda41038c6438f95be16b0a4756598eaad",
+    "冻结输入/dcf_model.json": "f0e8960f86bcaf466bc903ce89f8c529af5ba3afbe74c291e3eb970aaf8c98e4",
+    "冻结输入/成员一_证据与改判.md": "94721246a0ba993a1306dea46c9f959956d1a4a444bb087f9199ad401cf04475",
+    "冻结输入/base_results.json": "cf5fcd7b0ef986acfb1cdbe64ceb05d91619b214c4fce45602289f2a77000c92",
+    "冻结输入/base_inputs.json": "0432639338fdf2dacdabf3b836ed575533817a08ba488e21d63e2f3f614ee076",
+    "冻结输入/core_inputs.json": "63ca025f955301ff630535530a56f5c6c9fd818f28b61003a3171f20acdc2cf8",
+    "冻结输入/enterprise_model.json": "77aa75502f05460378c746ebc58094499fee7948a2d08d25fa86cbbfccdd20fe",
+    "冻结输入/enterprise_inputs.json": "b92ec577b5d0d5d140c41c849843e229dd867e8efcdabec83c77cd0695ad89e8",
+    "公式/core/build.py": "8863e1f7d0da3f05d98b8735d1e1644b8e3be18b54a25648d9dfda452a446751",
+    "公式/core/inputs.json": "63ca025f955301ff630535530a56f5c6c9fd818f28b61003a3171f20acdc2cf8",
+    "公式/enterprise/build.py": "25cee00fca2822632f32a4a39c66ec8e6180c30391c9bb2820c1078de2248268",
+    "公式/enterprise/inputs.json": "b92ec577b5d0d5d140c41c849843e229dd867e8efcdabec83c77cd0695ad89e8",
+    "公式/dcf/build.py": "7a3a2ca78e48d0acf9a91faefd707ecb2056dce85b1822c7e26a0c9b12423c6f",
+    "公式/dcf/inputs.json": "60ef13eaca5523c5d71fe9c02084379762b86dc932014a6b7b3815bcbd06efaf"
+  },
+  "facts": {
+    "cash": {
+      "value": "2134.54113072",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "cash_equiv": {
+      "value": "2134.53653072",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "trading_financial": {
+      "value": "3596.03113218",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "long_equity": {
+      "value": "12.90144349",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "other_equity": {
+      "value": "57.70652175",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "other_noncurrent_financial": {
+      "value": "52.05512000",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "short_debt": {
+      "value": "20.321953",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "lease_noncurrent": {
+      "value": "8.51520458",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "current_noncurrent_debt": {
+      "value": ".16190607",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "other_current_liabilities": {
+      "value": "14.19354857",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "taxes_total": {
+      "value": "55.14376612",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "nci_book": {
+      "value": "48.34594101",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "parent_book": {
+      "value": "6483.41057550",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "parent_net_profit_9m": {
+      "value": "1100.46452148",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "net_profit_9m": {
+      "value": "1109.20652312",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "nci_profit_9m": {
+      "value": "8.74200164",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "revenue_9m": {
+      "value": "1879.56668264",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "interest_income_9m": {
+      "value": "91.06114144",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "fair_value_income_9m": {
+      "value": "46.96535593",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "investment_income_9m": {
+      "value": "17.06413621",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "cash_investment_receipts_9m": {
+      "value": "41.64761433",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "other_comprehensive_equity_gain": {
+      "value": "42.70659855",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "dividend_payable_sep": {
+      "value": "236.03437363",
+      "unit": "CNY million",
+      "source": "Q326",
+      "pages": "5—12",
+      "identity": "原披露"
+    },
+    "parent_profit_FY25": {
+      "value": "1112.54760775",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "8；222—223；250",
+      "identity": "原披露"
+    },
+    "revenue_FY25": {
+      "value": "2195.63231292",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "8；222—223；250",
+      "identity": "原披露"
+    },
+    "sbc_FY25": {
+      "value": "53.76309984",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "8；222—223；250",
+      "identity": "原披露"
+    },
+    "fees_FY25": {
+      "value": "633.85068775",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "8；222—223；250",
+      "identity": "原披露"
+    },
+    "parent_profit_9m25": {
+      "value": "904.31242625",
+      "unit": "CNY million",
+      "source": "Q325",
+      "pages": "1,8—9",
+      "identity": "原披露"
+    },
+    "revenue_9m25": {
+      "value": "1619.59650409",
+      "unit": "CNY million",
+      "source": "Q325",
+      "pages": "1,8—9",
+      "identity": "原披露"
+    },
+    "sbc_H126": {
+      "value": "9.02684536",
+      "unit": "CNY million",
+      "source": "H126",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "lease_cash_H126": {
+      "value": "1.12566506",
+      "unit": "CNY million",
+      "source": "H126",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "lease_interest_H126": {
+      "value": ".06453264",
+      "unit": "CNY million",
+      "source": "H126",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "prepaid_tax_H126": {
+      "value": "5.46108056",
+      "unit": "CNY million",
+      "source": "H126",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "employee2024_cumulative_FY25": {
+      "value": "36.08433130",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "employee2024_sbc_H126": {
+      "value": "6.78889450",
+      "unit": "CNY million",
+      "source": "H126",
+      "pages": "169,152—154；FY25 249",
+      "identity": "原披露"
+    },
+    "subscription_already_received": {
+      "value": "19.05644346",
+      "unit": "CNY million",
+      "source": "shares",
+      "pages": "7",
+      "identity": "截至2026-09-30收讫，不再于10月加现金"
+    },
+    "declared_dividend": {
+      "value": "236.28293593",
+      "unit": "CNY million",
+      "source": "dividend",
+      "pages": "1—2",
+      "identity": "原披露"
+    },
+    "raised_cash_accounts_H126": {
+      "value": "490.6777",
+      "unit": "CNY million",
+      "source": "funds",
+      "pages": "2—3",
+      "identity": "万元换算：19025.07+30042.70万元；不含另列的现金管理产品"
+    },
+    "raised_cash_management_H126": {
+      "value": "545",
+      "unit": "CNY million",
+      "source": "funds",
+      "pages": "2—3",
+      "identity": "24500+30000万元，已在金融资产总额内，不可再加一次"
+    },
+    "credit_signed_9m25": {
+      "value": "-1.67174753",
+      "unit": "CNY million",
+      "source": "Q325",
+      "pages": "9",
+      "identity": "信用损失原披露，损失为负"
+    },
+    "credit_signed_FY25": {
+      "value": "-3.89550557",
+      "unit": "CNY million",
+      "source": "FY25",
+      "pages": "224—225",
+      "identity": "信用损失原披露，损失为负"
+    }
+  },
+  "bridge_assumptions": {
+    "minimum_cash_days": {
+      "value": "30",
+      "identity": "研究估值代理/简化假设",
+      "reason": "经营现金储备=30/365×(成本+销管研−总D&A)预算。含SBC的费用预算作保守流动性尺度；不是精确实际现金支出或受限款。起点扣储备，未来余额净增加及稳定增长持续扣现金。",
+      "alternative_or_revision": "改为15/45天联动初始储备与未来增量；取得实际资金最低余额、工资税款日程后改。"
+    },
+    "cash_portfolio_yield": {
+      "value": ".02",
+      "identity": "研究估值代理/简化假设",
+      "reason": "9M利息及投资现金收款有明显时点差，前43天暂按现金与交易金融资产合计2%年化收款；不重复加计投资现金流利息。前瞻PE亦采用固定现有组合2%收益，不预测公允价值上涨。",
+      "alternative_or_revision": "最新Q3利息运行率较低；1%/3%足够作为回款强度替代，不从异常H1年化永久外推。"
+    },
+    "financial_income_tax": {
+      "value": ".15",
+      "identity": "研究估值代理/简化假设",
+      "reason": "非经营组合收益15%边际所得税代理，与经营税另列；现金桥只处理一次。",
+      "alternative_or_revision": "取得主体/产品税务资料后更新。"
+    },
+    "illiquid_financial_recovery": {
+      "value": ".80",
+      "identity": "研究估值代理/简化假设",
+      "reason": "其他权益、非流动金融及长期股权投资按9月底账面值80%估值，覆盖估值、流动性及潜在处置税费折让；不是已核实公允价值或已计提税款。",
+      "alternative_or_revision": "有同日市场/交易估值才替代；100%账面代理作为对照。"
+    },
+    "employee_loan_recovery": {
+      "value": ".90",
+      "identity": "研究估值代理/简化假设",
+      "reason": "已从经营余额排除的员工借款/股权转让净应收按90%净额作价值代理，额外折让不是再列一次账面坏账。",
+      "alternative_or_revision": "取得借款合同、担保与实际归还。"
+    },
+    "nci_valuation": {
+      "value": "earnings_no_growth",
+      "identity": "研究估值代理/简化假设",
+      "reason": "少数权益取估值日账面滚动与9M损益年化/股权资本成本两者较高；情景按2027经营NOPAT相对基准缩放盈利代理。非实体公允价值；不直接沿用旧账面倍数。",
+      "alternative_or_revision": "实体现金与权利范围完整时分主体估值；账面下限对照报告差额。"
+    },
+    "tax_timing": {
+      "value": "residual_net_prepaid",
+      "identity": "研究估值代理/简化假设",
+      "reason": "9月底总应交税费减已纳入经营NWC的VAT、经营税与正常薪酬个税，余项暂归CIT，抵预缴5.461；估值日前不变、估值后年末支付。无精确税种表，不称已核实税款；不再扣全部应交税费或账面DTL。",
+      "alternative_or_revision": "若为代扣分红税，应转给相应权利且保持现金不双扣。"
+    },
+    "cash_non_cash_compensation": {
+      "value": "FY25_SBC_over_three_fees",
+      "identity": "研究估值代理/简化假设",
+      "reason": "仅为9月底至估值日的实际现金滚动，把经济费用中的SBC按FY25股份支付/三费×该期间三费加回；DCF仍保留经济费用。",
+      "alternative_or_revision": "H126低股份支付或新2026授予摊销可替代；未解释历史CFO差额不作补差。"
+    },
+    "employee_claim_method": {
+      "value": "past_service_option_proxy",
+      "identity": "研究估值代理/简化假设",
+      "reason": "只扣截至估值日已获得服务对应、尚未计入现有股数的员工权利。未来服务经济成本已含费用，不全扣未归属期权也不重复扩张分母；认购款未收不加现金，期权行权价在权利估值中处理。",
+      "alternative_or_revision": "完整逐批服务/失效/期权估值可替代；公开不同版本保留。",
+      "label": "估值日前已提供服务对应的未结算员工权利估值代理"
+    },
+    "employee_volatility": {
+      "value": ".40",
+      "identity": "研究估值代理/简化假设",
+      "reason": "2024公告原估波动率约37%—40%，用40%作期权型代理；非当日测得波动率。",
+      "alternative_or_revision": "重估同窗波动率与归属率。"
+    },
+    "employee_dividend_yield": {
+      "value": ".0195",
+      "identity": "研究估值代理/简化假设",
+      "reason": "2026授予公告所用股息率尺度；已宣告0.582另在期权定价中同时调整股票与行权价，避免无归属股息权。",
+      "alternative_or_revision": "若计划不作反稀释调价，取消相同行权价调整。"
+    }
+  },
+  "employee_claims": [
+    {
+      "plan": "2022剩余上界代理",
+      "shares": "244608",
+      "strike": "30.43",
+      "remaining_years": ".5",
+      "past_service_fraction": "1",
+      "source": "H126 p168—169",
+      "method": "1779876−953889−581379；未按未来全部兑现确认，作为保守剩余上界"
+    },
+    {
+      "plan": "2024尚未归属",
+      "shares": "720552",
+      "strike": "44.62",
+      "remaining_years": "1.2",
+      "past_service_fraction": ".70",
+      "source": "20260924董事会 p2—3；10月归属 p5—7",
+      "method": "1451604−303969−427083；服务已获比例70%为混合授予期代理"
+    },
+    {
+      "plan": "2026首次新授予",
+      "shares": "3531400",
+      "strike": "50.70",
+      "remaining_years": "2",
+      "past_service_fraction": "0.06027397260273973",
+      "source": "20260930法律意见 p6—9",
+      "method": "截止日已服务44天/两年平均等待期；未授予预留818600股不算现有员工权利"
+    }
+  ],
+  "scenarios": {
+    "base": {
+      "label": "基准",
+      "core_overrides": {},
+      "support_multiplier": "1",
+      "support_days": "0",
+      "dcf_overrides": {},
+      "story": "同机型延续采购，但硬件组合和新应用持续耗费服务、研发、库存与资本。"
+    },
+    "stress": {
+      "label": "压力",
+      "core_overrides": {
+        "group_growth": [
+          [
+            "-.03",
+            "0",
+            ".01",
+            ".02",
+            ".02"
+          ],
+          [
+            ".04",
+            ".03",
+            ".03",
+            ".03",
+            ".02"
+          ],
+          [
+            "0",
+            ".03",
+            ".04",
+            ".04",
+            ".03"
+          ],
+          [
+            ".05",
+            ".06",
+            ".06",
+            ".05",
+            ".04"
+          ],
+          [
+            "0",
+            ".02",
+            ".02",
+            ".02",
+            ".02"
+          ]
+        ],
+        "sales_ex_da_growth": [
+          ".15",
+          ".12",
+          ".10",
+          ".08",
+          ".07"
+        ],
+        "admin_ex_da_growth": [
+          ".09",
+          ".08",
+          ".07",
+          ".06",
+          ".05"
+        ],
+        "rd_ex_da_growth": [
+          ".13",
+          ".11",
+          ".10",
+          ".09",
+          ".08"
+        ],
+        "ar_days": [
+          "65",
+          "70",
+          "75",
+          "75",
+          "75"
+        ],
+        "inventory_days": [
+          "250",
+          "250",
+          "245",
+          "240",
+          "240"
+        ],
+        "ap_days": [
+          "55",
+          "53",
+          "50",
+          "50",
+          "50"
+        ],
+        "maintenance_multiple": "1.25",
+        "capital_efficiency": "2"
+      },
+      "gm_extra": [
+        "-.03",
+        "-.03",
+        "-.04",
+        "-.03",
+        "-.02"
+      ],
+      "support_multiplier": ".85",
+      "support_days": "45",
+      "dcf_overrides": {
+        "group_growth": [
+          [
+            ".02",
+            ".02",
+            ".02",
+            ".02",
+            ".02"
+          ],
+          [
+            ".02",
+            ".02",
+            ".02",
+            ".02",
+            ".02"
+          ],
+          [
+            ".03",
+            ".025",
+            ".02",
+            ".02",
+            ".02"
+          ],
+          [
+            ".035",
+            ".03",
+            ".025",
+            ".02",
+            ".02"
+          ],
+          [
+            ".02",
+            ".02",
+            ".02",
+            ".02",
+            ".02"
+          ]
+        ],
+        "group_gm_terminal": [
+          ".65",
+          ".65",
+          ".60",
+          ".33",
+          ".43"
+        ],
+        "fee_ratios_terminal": {
+          "sales": ".078",
+          "admin": ".082",
+          "rd": ".18"
+        },
+        "government_intensity_terminal": ".03",
+        "support_receivable_days_terminal": "45",
+        "ar_days_terminal": "75",
+        "inventory_days_terminal": "240",
+        "ap_days_terminal": "50",
+        "net_fixed_assets_revenue_terminal": "1.1"
+      },
+      "story": "客户重选转向替代系统，扣返净价降低；服务和研发刚性，库存及应收占用增加，已有项目仍按原预算推进。存量利润与新增回报一起下降。"
+    },
+    "improve": {
+      "label": "改善",
+      "core_overrides": {
+        "group_growth": [
+          [
+            ".10",
+            ".09",
+            ".07",
+            ".05",
+            ".04"
+          ],
+          [
+            ".18",
+            ".16",
+            ".13",
+            ".10",
+            ".08"
+          ],
+          [
+            ".20",
+            ".18",
+            ".15",
+            ".12",
+            ".10"
+          ],
+          [
+            ".25",
+            ".22",
+            ".18",
+            ".15",
+            ".12"
+          ],
+          [
+            ".05",
+            ".05",
+            ".04",
+            ".03",
+            ".03"
+          ]
+        ],
+        "sales_ex_da_growth": [
+          ".15",
+          ".13",
+          ".11",
+          ".10",
+          ".09"
+        ],
+        "admin_ex_da_growth": [
+          ".08",
+          ".07",
+          ".06",
+          ".05",
+          ".04"
+        ],
+        "rd_ex_da_growth": [
+          ".14",
+          ".12",
+          ".10",
+          ".09",
+          ".08"
+        ],
+        "ar_days": [
+          "48",
+          "47",
+          "46",
+          "45",
+          "45"
+        ],
+        "inventory_days": [
+          "205",
+          "195",
+          "185",
+          "180",
+          "180"
+        ],
+        "ap_days": [
+          "60",
+          "60",
+          "60",
+          "60",
+          "60"
+        ],
+        "capital_efficiency": "3.5"
+      },
+      "gm_extra": [
+        ".01",
+        ".01",
+        ".015",
+        ".02",
+        ".005"
+      ],
+      "support_multiplier": "1",
+      "support_days": "0",
+      "dcf_overrides": {
+        "group_growth": [
+          [
+            ".04",
+            ".03",
+            ".025",
+            ".02",
+            ".02"
+          ],
+          [
+            ".07",
+            ".05",
+            ".035",
+            ".02",
+            ".02"
+          ],
+          [
+            ".08",
+            ".06",
+            ".04",
+            ".02",
+            ".02"
+          ],
+          [
+            ".10",
+            ".075",
+            ".05",
+            ".02",
+            ".02"
+          ],
+          [
+            ".03",
+            ".025",
+            ".02",
+            ".02",
+            ".02"
+          ]
+        ],
+        "group_gm_terminal": [
+          ".77",
+          ".79",
+          ".76",
+          ".46",
+          ".54"
+        ],
+        "fee_ratios_terminal": {
+          "sales": ".065",
+          "admin": ".065",
+          "rd": ".15"
+        },
+        "government_intensity_terminal": ".045",
+        "support_receivable_days_terminal": "10",
+        "ar_days_terminal": "45",
+        "inventory_days_terminal": "180",
+        "ap_days_terminal": "60",
+        "net_fixed_assets_revenue_terminal": ".65"
+      },
+      "story": "同规格实结净价与复购更强，新工序验收与物料复用提高效率；销售研发绝对额仍增加，不能靠削减全部投入制造改善。"
+    }
+  },
+  "reverse_test": {
+    "parameter": "2027—2031五组收入增长统一增加δ，2032—2034增量按60%/30%/10%退去",
+    "feasible_research_range": [
+      "0",
+      ".15"
+    ],
+    "numerical_extension_upper": ".25",
+    "expense_revenue_elasticity": ".8",
+    "fixed": "组别除D&A毛利、资本效率、项目预算、周转与终值端点、WACC/g保持基准；费用预算随收入规模以固定0.8弹性增加；所有派生余额与现金重算。"
+  },
+  "source_conflicts": [
+    "10月30日公告EPS2.27与三季报2.72不一致，直接用归母净利和同权股数重算。",
+    "三季报已列405984426股，登记公告称10月28日才完成新增股份；估值日两者一致，9月底现金认购已收。",
+    "半年报2024行权价93.94为旧口径，采用9月调整44.62元，不拼用旧价。"
+  ],
+  "version_identity": "成员三候选；未登记学生回原件、正式采纳、签署或团队合并"
+}
