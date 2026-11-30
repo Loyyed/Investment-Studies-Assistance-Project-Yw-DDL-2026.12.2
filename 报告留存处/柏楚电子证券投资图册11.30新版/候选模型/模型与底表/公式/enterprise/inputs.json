@@ -1,0 +1,470 @@
+{
+  "schema": "bochu-enterprise-fcff-scope-v1",
+  "cutoff": "2026-11-12T15:00:00+08:00",
+  "actor": "Codex Agent研究及复算，非人工核实",
+  "sources": {
+    "FY25": {
+      "path": "companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+      "sha256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+      "disclosed_at": "2026-04-10"
+    },
+    "Q326": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+      "sha256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+      "disclosed_at": "2026-10-27"
+    },
+    "H126": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+      "sha256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+      "disclosed_at": "2026-08-18"
+    },
+    "contract": {
+      "path": "投资学相关资料/课程课件/lec05任务合同04_贵州茅台渠道改革与FCFF估值_Agent执行版.md",
+      "sha256": "b622e53775fc88d8db5a71430777e281f024294f4453046ec2c5f1e81335fd7a",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "base_inputs": {
+      "path": "柏楚预测与现金流工作台/候选_20261112/inputs.json",
+      "sha256": "0432639338fdf2dacdabf3b836ed575533817a08ba488e21d63e2f3f614ee076",
+      "disclosed_at": null,
+      "identity": "用户暂采用的2026条件起点；并非实绩或人工核实"
+    },
+    "base_results": {
+      "path": "柏楚预测与现金流工作台/候选_20261112/results.json",
+      "sha256": "cf5fcd7b0ef986acfb1cdbe64ceb05d91619b214c4fce45602289f2a77000c92",
+      "disclosed_at": null,
+      "identity": "用户暂采用的2026条件起点；并非实绩或人工核实"
+    },
+    "core_model": {
+      "path": "柏楚预测与现金流工作台/候选_20261112/基准_2027_2031/模型.json",
+      "sha256": "600f33dc1bf0d6f028c250bd3df1fa3b33a3eb3b1cd98885a151b9364b558e7c",
+      "disclosed_at": null,
+      "identity": "上一轮已暂接受的核心路径；只读对照"
+    }
+  },
+  "facts": {
+    "support_FY24": {
+      "source": "FY25",
+      "pages": "129,224,264比较列",
+      "unit": "CNY million",
+      "values": {
+        "government": "102.83513462",
+        "nonrecurring_government": "19.29468480",
+        "manufacturing_credit": "1.31660173",
+        "withholding_fee": ".70824253",
+        "other_income": "104.85997888",
+        "tax_refunds_cash": "83.54044982",
+        "government_cash_other": "19.29468480"
+      }
+    },
+    "support_FY25": {
+      "source": "FY25",
+      "pages": "129,224,228,238,264",
+      "unit": "CNY million",
+      "values": {
+        "government": "121.90255038",
+        "nonrecurring_government": "25.90585240",
+        "manufacturing_credit": "1.65139216",
+        "withholding_fee": ".63493457",
+        "other_income": "124.18887711",
+        "tax_refunds_cash": "99.28798708",
+        "government_cash_other": "25.90585240",
+        "government_receivable": "0"
+      }
+    },
+    "support_H125": {
+      "source": "H126",
+      "pages": "69,148,151比较列",
+      "unit": "CNY million",
+      "values": {
+        "government": "67.95683148",
+        "nonrecurring_government": "15.64467340",
+        "manufacturing_credit": ".38043301",
+        "withholding_fee": ".63493457",
+        "other_income": "68.97219906",
+        "tax_refunds_cash": "52.69714449"
+      }
+    },
+    "support_H126": {
+      "source": "H126",
+      "pages": "7,69,148,151,160—161",
+      "unit": "CNY million",
+      "values": {
+        "government": "90.33278678",
+        "nonrecurring_government": "30.78945590",
+        "manufacturing_credit": ".63636853",
+        "withholding_fee": ".69176196",
+        "other_income": "91.66091727",
+        "tax_refunds_cash": "59.80029279",
+        "government_cash_other": "30.78945590"
+      }
+    },
+    "support_9M26": {
+      "source": "Q326",
+      "pages": "2,9,11",
+      "unit": "CNY million",
+      "values": {
+        "other_income": "136.66140702",
+        "nonrecurring_government": "32.98945590",
+        "tax_refunds_cash": "101.67309477"
+      }
+    },
+    "FY24_U": {
+      "source": "FY25",
+      "pages": "185,190,213,215—217比较列",
+      "unit": "CNY million",
+      "values": {
+        "other_ar_gross": "9.03117437",
+        "other_ar_net": "8.31530201",
+        "employee_loans": "2.8",
+        "equity_sale_receivable": "0",
+        "interest_receivable": "5.31265753",
+        "input_vat": "4.87665467",
+        "uncertified_vat": ".24122798",
+        "prepaid_tax": ".36426048",
+        "vat_payable": "17.08299604",
+        "cit_payable": "16.32520778",
+        "pit_payable": "1.65240267",
+        "other_business_taxes": "3.31671049",
+        "pending_output_vat": ".66804814",
+        "non_derecognized_bills": "13.79698110",
+        "capital_ap": "1.20962888",
+        "engineering_ap": "5.98833074"
+      }
+    },
+    "FY25_U": {
+      "source": "FY25",
+      "pages": "185—187,190,213,215—217",
+      "unit": "CNY million",
+      "values": {
+        "other_ar_gross": "5.49515523",
+        "other_ar_net": "4.76504243",
+        "employee_loans": "4.473",
+        "equity_sale_receivable": ".3",
+        "interest_receivable": "0",
+        "input_vat": "8.26784492",
+        "uncertified_vat": "1.46326787",
+        "prepaid_tax": "5.46108056",
+        "vat_payable": "25.59982973",
+        "cit_payable": "12.24009752",
+        "pit_payable": "2.51376584",
+        "other_business_taxes": "4.36973840",
+        "pending_output_vat": "1.02651418",
+        "non_derecognized_bills": "14.35057043",
+        "capital_ap": "1.207645",
+        "engineering_ap": "3.48881957",
+        "accrued_expenses": "4.78791531",
+        "unclassified_ap": "2.50012679"
+      }
+    },
+    "H126_U": {
+      "source": "H126",
+      "pages": "119—120,123,140—142",
+      "unit": "CNY million",
+      "values": {
+        "other_ar_gross": "16.86624511",
+        "other_ar_net": "15.54272478",
+        "employee_loans": "5.423",
+        "equity_sale_receivable": ".3",
+        "deposit_gross": "10.50179858",
+        "large_deposit_gross": "9.454",
+        "large_deposit_allowance": ".4727",
+        "input_vat": "13.05248682",
+        "uncertified_vat": "1.00835329",
+        "prepaid_tax": "5.46108056",
+        "vat_payable": "18.21021996",
+        "cit_payable": "23.49409319",
+        "pit_payable": "16.69697633",
+        "withheld_corporate_tax": "6.03741726",
+        "other_business_taxes": "3.73203359",
+        "pending_output_vat": "1.68754036",
+        "non_derecognized_bills": "9.85921231",
+        "accrued_expenses": "2.01461629",
+        "intercompany_or_other_ap": "7.28512281",
+        "engineering_ap": ".60417284"
+      }
+    },
+    "Q326_U": {
+      "source": "Q326",
+      "pages": "6—7",
+      "unit": "CNY million",
+      "values": {
+        "other_current_assets": "22.29875669",
+        "total_tax_payables": "55.14376612",
+        "other_current_liabilities": "14.19354857",
+        "other_ar_net": "6.29305646",
+        "other_ap_total": "245.48174019",
+        "dividend_payable": "236.03437363"
+      }
+    },
+    "FY25_reconciliation": {
+      "source": "FY25",
+      "pages": "126,214,220,224—230",
+      "unit": "CNY million",
+      "values": {
+        "core_ebit": "1038.81134298",
+        "income_tax_expense": "113.68412777",
+        "current_income_tax": "123.40991741",
+        "da": "39.22583705",
+        "cfo": "1104.32072622",
+        "net_profit": "1130.62649782",
+        "net_finance_expense": "-32.82011965",
+        "investment_income": "22.15832869",
+        "fair_value_income": "44.63634117",
+        "other_income": "124.18887711",
+        "credit_loss": "3.89550557",
+        "asset_impairment": "17.25991692",
+        "asset_disposal_income": "-.23093198",
+        "nonoperating_income": ".17654911",
+        "nonoperating_expense": ".99008422",
+        "cf_finance_adjustment": ".81478314",
+        "cf_investment_adjustment": "-22.96530571",
+        "cf_deferred_tax_asset": "-6.09089659",
+        "cf_deferred_tax_liability": ".03966794",
+        "cf_disposal_adjustment": ".23093198",
+        "cf_scrap_adjustment": ".12069310",
+        "cf_inventory_change": "-85.28868433",
+        "cf_operating_receivables_change": "-118.41327561",
+        "cf_operating_payables_change": "128.29978204",
+        "cf_other": "61.20161407",
+        "sbc_expense": "53.76309984",
+        "sbc_tax_equity": "7.43851423",
+        "cash_interest_received": "39.19122654",
+        "bank_fee": ".12557203",
+        "payroll_increase": "524.17511964"
+      }
+    },
+    "H126_misc": {
+      "source": "H126",
+      "pages": "148,153",
+      "unit": "CNY million",
+      "values": {
+        "bank_fee": ".06474112",
+        "sbc_expense": "9.05190648"
+      }
+    },
+    "mature_FY25": {
+      "source": "FY25",
+      "pages": "27—28；折扣与货款213",
+      "unit": "CNY million",
+      "values": {
+        "plane": "1292.90978748",
+        "tube": "487.44975000",
+        "three_d": "63.89266655",
+        "discount_liability": "114.10628420",
+        "customer_deposit": "18.28128111"
+      }
+    },
+    "FY24_main_balance": {
+      "source": "FY25",
+      "pages": "121—122比较列",
+      "unit": "CNY million",
+      "values": {
+        "ar_accounts": "123.50683198",
+        "ar_notes": "57.57395329",
+        "ar_finance": "28.68821405",
+        "inventory": "164.77508357",
+        "prepay": "8.79261819",
+        "ap": "39.91342206",
+        "wage": "136.67996084",
+        "other_ap": "16.05007129",
+        "contract_liability": "101.32845374"
+      }
+    }
+  },
+  "assumptions": {
+    "recurring_support": {
+      "value": "mean_FY25_and_H126_intensities",
+      "meaning": "经常性政府支持代理=成熟三场景净收入×平均历史强度",
+      "reason": "FY25及H126政府补助减非经常性补助，可识别经常性剩余，软件退税是有政策依据的主要解释，但混含其他经常性政府支持；合并预测不伪分纯软件金额。分母为适用业务规模代理，非合格软件税基。",
+      "source_positions": [
+        "FY25:p167,224,264",
+        "H126:p7,105,148",
+        "base_inputs:FY25分组锚点",
+        "core_model:五组收入"
+      ],
+      "alternative": "只用FY25强度；或剔除20%无法确认的剩余",
+      "revision_condition": "合格软件税基、政策资格、构成或净价/软硬件比例改变",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "support_receivable_days": {
+      "value": "0",
+      "meaning": "支持确认与收款同年，未形成持久应收的基准",
+      "reason": "FY25政府补助按应收确认期末余额明确0；H126相应披露不适用，没有证据将税费返还与补助收入之差全部塞进应收。未来0为明确收款假设，不是缺失填0。",
+      "source_positions": [
+        "FY25:p238",
+        "H126:p160"
+      ],
+      "alternative": "30天应收，用余额差分扣占款而非再扣整笔支持",
+      "revision_condition": "出现应收退税或明显拖延的公开明细",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "support_tax": {
+      "value": "same_as_core_rate",
+      "meaning": "所有新增支持按原核心当年税率计增量现金所得税",
+      "reason": "未核实非应税资格，先按应税处理；与核心税分列，不用税后现金再扣一次税。",
+      "source_positions": [
+        "FY25:p227",
+        "H126:p151"
+      ],
+      "alternative": "确认免税/专项不征税资格后调整",
+      "revision_condition": "主体、用途与税务确认及缴税计划",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "manufacturing_credit": {
+      "value": "mean_cost_intensity_until_2027",
+      "meaning": "加计抵减按FY25和H126收入外确认金额/成本的均值×成本；2028起不假定续期",
+      "reason": "这是已披露其他收益中的独立经常项目，作为VAT付现节省而非银行退税；当前政策期限到2027，不能与软件即征即退混写。",
+      "source_positions": [
+        "H126:p105,148",
+        "FY25:p167,224"
+      ],
+      "alternative": "取FY25或H126单一强度；续期需新信息版本",
+      "revision_condition": "实际抵减、留抵及未使用余额披露",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "withholding_fee": {
+      "value": "H126_latest_annual_amount_scaled_by_payroll",
+      "meaning": "以H126已确认个税手续费0.691762为年度锚，随工资预算扩张；2026Q4不再计",
+      "reason": "FY25半年确认金额等于全年金额，支持全年集中在上半年；这是其他经常经营收入，不是软件退税。",
+      "source_positions": [
+        "H126:p148比较列",
+        "FY25:p224"
+      ],
+      "alternative": "若年末还有结算，另加Q4半年季度均值",
+      "revision_condition": "手续费申领和收款计划",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "operating_vat_assets": {
+      "value": "operating_cost_ratio_plus_capital_carry",
+      "meaning": "待抵扣/待认证VAT预测：经营采购部分随成本，另加当年净资本投入3%的暂挂存量",
+      "reason": "2025两类VAT资产合计9.731113；分开经营采购和资本暂挂，避免2027大资本投入时仍假定税款即时全回收。资本暂挂不是新增资本支出本体。",
+      "source_positions": [
+        "FY25:p190",
+        "H126:p123",
+        "core_model:cash_capex"
+      ],
+      "alternative": "资本VAT全部即付即抵；或资本暂挂存量率6%",
+      "revision_condition": "税票、进项转出、抵扣与资本预算含税口径明确",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "capital_vat_carry_rate": {
+      "value": ".03",
+      "meaning": "期末资本VAT暂挂/当年净资源资本投入",
+      "reason": "暂挂系数为研究估计，不是法定VAT税率。未来资本模型按可回收VAT之外的资源成本解释，毛付VAT与当期抵扣另列备忘，只有未抵扣存量变化入NWC；避免gross购建和同一VAT占款重复。",
+      "source_positions": [
+        "core_model:资产成本、预算和D&A",
+        "FY25:p190"
+      ],
+      "alternative": "0或.06；若预算确认含VAT须同步净额资本与折旧，不能只加一笔VAT回款",
+      "revision_condition": "资本发票/预算是否含税及抵扣日程",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "operating_tax_liabilities": {
+      "value": "FY25_end_ratios",
+      "meaning": "VAT应付随成本；其他经营税随税附；工资个税按正常工资预算比，排除所得税和股东分红代扣",
+      "reason": "H126个人税和代扣企业税有明显波动，不能全当经营融资。2025年末结构作年末代理；9月底VAT和经营税按前三季年化成本/税附估计。",
+      "source_positions": [
+        "FY25:p215",
+        "H126:p140",
+        "Q326:p7"
+      ],
+      "alternative": "采用H126正常化结构；股东代扣税不计经营变化",
+      "revision_condition": "税种细分、工资税及缴税计划",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "prepaid_taxes": {
+      "value": "constant_and_outside_nwc",
+      "meaning": "预缴税款暂归所得税计划、名义余额保持5.461081",
+      "reason": "原表未写税种；为避免与经营现金所得税重复，先与CIT统一管理，不在NWC随收入再扣一遍。",
+      "source_positions": [
+        "FY25:p190",
+        "H126:p123"
+      ],
+      "alternative": "如证实为VAT，转入VAT余额并同时移出所得税计划，重分类不能造现金",
+      "revision_condition": "税种和预缴抵扣明细",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "other_receivables": {
+      "value": "financial_loans_flat_operating_residual_grows",
+      "meaning": "股权转让款归投资；员工借款暂作非经营贷款持平；净额按H126准备比例分配，剩余经营押金等随收入",
+      "reason": "H126大额建设公司押金已在9月底更低的总余额中受到约束，不再新增扣一次9.454。员工借款用途未核，仅作条件分类，不把员工融资自动当营收周转。",
+      "source_positions": [
+        "FY25:p185—187",
+        "H126:p119—120",
+        "Q326:p6"
+      ],
+      "alternative": "员工借款如为经营备用金则转回；单项准备明确后替换比例",
+      "revision_condition": "用途、回款及保证金合同",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "other_payables": {
+      "value": "accrued_costs_scale_unknown_balance_flat",
+      "meaning": "预提费用按费用规模滚动；不明往来保持名义余额；工程和股利不进经营NWC",
+      "reason": "原核心其他经营应付全按收入扩张，现仅让明确费用应付增长，不能靠不明往来无限融资。",
+      "source_positions": [
+        "H126:p141",
+        "Q326:p7"
+      ],
+      "alternative": "往来有结算证据后按实际经营或融资归属",
+      "revision_condition": "合同和往来清偿计划",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "pending_output_vat": {
+      "value": "scale_with_customer_deposits",
+      "meaning": "待转销项税随货款类合同负债，融资票据剔除",
+      "reason": "不能把其他流动负债14.19全部当经营信用；2025与H126有明确票据/销项拆分，9月底用货款代理估计。",
+      "source_positions": [
+        "FY25:p217",
+        "H126:p142"
+      ],
+      "alternative": "取得9月底拆分后直接替换",
+      "revision_condition": "未终止确认票据及VAT时点",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "bank_fee": {
+      "value": "H126_revenue_ratio",
+      "meaning": "银行手续费作为经营费用，扣税后现金影响",
+      "reason": "核心剔除了整个财务费用，也剔掉小额经营银行费，本轮单独补回；不把利息/投资收益加进经营。",
+      "source_positions": [
+        "H126:p148",
+        "FY25:p224"
+      ],
+      "alternative": "银行及外汇用途明确后调整",
+      "revision_condition": "服务费与融资费用分类",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "stock_compensation": {
+      "value": "retain_economic_expense",
+      "meaning": "未来不加回股份支付经济费用，历史CFO桥单列非现金差异",
+      "reason": "课程要求费用、加回与稀释一致。当前已接受路径按薪酬经济成本扣除，本轮保留；后续权益桥不得再扣同一已计价成本。FY25补充资料其他61.20包含股份支付与相关税项，不能全额机械加回未来。",
+      "source_positions": [
+        "FY25:p220,229—230",
+        "contract:A6/A10"
+      ],
+      "alternative": "现金FCFF加回股份支付，同时估员工权益/未来稀释；两种口径必须成套切换",
+      "revision_condition": "股权激励计划与估值桥采用的权利口径",
+      "identity": "预测或分类假设；非披露事实"
+    },
+    "historical_residual": {
+      "value": "not_extrapolated",
+      "meaning": "历史CFO未解释差额只报告，不作为预测补差或经常现金",
+      "reason": "利润到CFO原表可核，但科目余额法与补充资料毛额/非现金结转范围不完全相同。保留已知调节与残余，未来以分类余额滚动，未证实残余不外推。",
+      "source_positions": [
+        "FY25:p229—230"
+      ],
+      "alternative": "若流水证明为持续经营占用，按对应余额/支出建模",
+      "revision_condition": "票据、税款、往来及非现金结转明细",
+      "identity": "预测或分类假设；非披露事实"
+    }
+  },
+  "years": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "identity": "原核心路径不改；经营支持、经营余额范围和银行费增量衔接；股权报酬保留经济成本口径；无终值/资本成本/权益估值"
+}

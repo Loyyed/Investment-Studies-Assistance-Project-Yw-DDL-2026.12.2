@@ -1,0 +1,1329 @@
+{
+  "schema": "bochu-window-20261112-2026-v1",
+  "version": "candidate-1",
+  "as_of": "2026-11-12T15:00:00+08:00",
+  "valuation_date": "2026-11-12",
+  "actor": "Codex Agent；计算与研究候选，非人工签署",
+  "unit": "输出CNY million，facts为元",
+  "documents": {
+    "FY23": {
+      "path": "companies/688188_柏楚电子/sources/raw/01_年报/2024-03-20_2023年年度报告_1219348501.pdf",
+      "sha256": "93fdca19fb7b31a44ef6ba2351e98bec41188f89831c1107ee6964a9f50dff85",
+      "disclosed_at": "2024-03-20"
+    },
+    "FY24": {
+      "path": "companies/688188_柏楚电子/sources/raw/01_年报/2025-04-03_2024年年度报告_1222993275.pdf",
+      "sha256": "fdba15e44169cf958098ed9e88faf42452ebd3eb190a52c61caa69ee0609e629",
+      "disclosed_at": "2025-04-03"
+    },
+    "FY25": {
+      "path": "companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+      "sha256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+      "disclosed_at": "2026-04-10"
+    },
+    "Q323": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2023-10-11_2023年第三季度报告_1218002512.pdf",
+      "sha256": "51628bcaa18aedb5cbe0d8cd8e6f6fc1eb541498cd0f43c396f7af64a6138647",
+      "disclosed_at": "2023-10-11"
+    },
+    "Q324": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2024-10-26_2024年第三季度报告_1221524117.pdf",
+      "sha256": "413408e4939e377adddfbbc4805dc1b72d80a8da1ba948faf8843ca9783b9015",
+      "disclosed_at": "2024-10-26"
+    },
+    "Q325": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2025-10-28_2025年第三季度报告_1224745509.pdf",
+      "sha256": "cf6ef6e1bee2c6db9373dd434c4f8774e9f634066fcd0e8c3f7170dde43b4fe0",
+      "disclosed_at": "2025-10-28"
+    },
+    "Q326": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+      "sha256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+      "disclosed_at": "2026-10-27"
+    },
+    "H125": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2025-08-22_2025年半年度报告_1224531818.pdf",
+      "sha256": "e274c8b6ef5b570fad2f31b60bc07a11b179e8efb97842b4a89fc09e6121f58d",
+      "disclosed_at": "2025-08-22"
+    },
+    "H126": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+      "sha256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+      "disclosed_at": "2026-08-18"
+    },
+    "funds": {
+      "path": "companies/688188_柏楚电子/sources/raw/06_融资投资与项目/2026-08-18_关于公司2026年上半年募集资金存放、管理与实际使用情况的专项报告_1225477139.pdf",
+      "sha256": "9d4a59ec7a7b78fa5857d9ebc10f10b82ea3fbe38c48517f6cb106a36a7cbf3b",
+      "disclosed_at": "2026-08-18"
+    },
+    "raw": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/报告留存处/柏楚电子证券投资图册11.26新版/第一轮/清洗底表.csv",
+      "sha256": "f5af4964fdc9ad37f640e55f06e1c9d6cec860f8e4e28fd70a3a69df6c1b5c56",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "legacy": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/报告留存处/柏楚电子证券投资图册11.26新版/第四轮/模型.json",
+      "sha256": "5fae9e521416c58d8f84ed1f1221b4eb42da73db9357be2bd291cd7c64ea8b48",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "member2": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/成员二/成员三_历史锚点表.md",
+      "sha256": "eca08f529cd5e7beed7479cc3cfcfd2697fae99ecb842f742448926148b520bf",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "member1": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/报告留存处/柏楚电子证券投资图册11.26新版/协作深化/成员一/可合并章节.md",
+      "sha256": "5a6caf3c3a497c42c98069a16c803713f365db6fbb8bdaaadcbe0e23fb1cdfbd",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "contract": {
+      "path": "投资学相关资料/课程课件/lec05任务合同04_贵州茅台渠道改革与FCFF估值_Agent执行版.md",
+      "sha256": "b622e53775fc88d8db5a71430777e281f024294f4453046ec2c5f1e81335fd7a",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    }
+  },
+  "facts": {
+    "FY23": {
+      "revenue": {
+        "value": "1407113183.52",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "276714081.20",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "91034592.85",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "97984656.43",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "261460209.22",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "18079271.67",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "105",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "151518774.90",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "110",
+        "row": "购建固定资产、无形资产和其他长期资产支付的现金",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "860939749.10",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "109",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "116661446.17",
+        "unit": "CNY",
+        "source": "FY23",
+        "pages": "102",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "FY24": {
+      "revenue": {
+        "value": "1735455070.67",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "348199065.22",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "101452730.21",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "121299611.03",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "281035190.17",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "23439037.30",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "112",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "113217692.93",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "117",
+        "row": "购建固定资产、无形资产和其他长期资产支付的现金",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "952442961.66",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "116",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "136679960.84",
+        "unit": "CNY",
+        "source": "FY24",
+        "pages": "109",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "FY25": {
+      "revenue": {
+        "value": "2195632312.92",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "125",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "490538075.96",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "125",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "136843512.52",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "126",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "155677643.77",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "126",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "341329531.46",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "126",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "28536700.66",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "126",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "35202823.72",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "130",
+        "row": "购建固定资产、无形资产和其他长期资产支付的现金",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "1104320726.22",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "130",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "185555903.24",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "Q323": {
+      "revenue": {
+        "value": "991497726.04",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "193863652.72",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "52451800.30",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "58363359.93",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "151110030.25",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "12637104.31",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "9—10",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "113965251.55",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "12—13",
+        "row": "购建固定资产、无形资产和其他长期",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "630071773.93",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "12—13",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "24603316.41",
+        "unit": "CNY",
+        "source": "Q323",
+        "pages": "7—9",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "Q324": {
+      "revenue": {
+        "value": "1300790203.14",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "9—10",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "248302397.62",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "其中：营业成本",
+        "column": "2024比较期重列",
+        "identity": "历史披露：2025季报比较列，非2024原报列"
+      },
+      "sales": {
+        "value": "56285200.99",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "销售费用",
+        "column": "2024比较期重列",
+        "identity": "历史披露：2025季报比较列，非2024原报列"
+      },
+      "admin": {
+        "value": "76737177.54",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "9—10",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "156982115.02",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "9—10",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "17134698.10",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "9—10",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "72730068.48",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "12—13",
+        "row": "购建固定资产、无形资产和其他长期",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "632493299.05",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "12—13",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "27504873.26",
+        "unit": "CNY",
+        "source": "Q324",
+        "pages": "7—9",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "Q325": {
+      "revenue": {
+        "value": "1619596504.09",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "354808911.06",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "82408592.69",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "96376463.13",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "180918624.99",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "20865381.97",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "8—9",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "23393854.23",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "11—12",
+        "row": "购建固定资产、无形资产和其他长期",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "784607386.38",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "11—12",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "38075242.42",
+        "unit": "CNY",
+        "source": "Q325",
+        "pages": "7—9",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "Q326": {
+      "revenue": {
+        "value": "1879566682.64",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "一、营业总收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost": {
+        "value": "509067298.13",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "其中：营业成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "sales": {
+        "value": "89714783.33",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "销售费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "admin": {
+        "value": "117213024.97",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "管理费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rd": {
+        "value": "203881478.84",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "研发费用",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "surcharge": {
+        "value": "21496200.10",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "8—9",
+        "row": "税金及附加",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "credit_signed": {
+        "value": "-1567455.72",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "9",
+        "row": "信用减值损失（带符号）",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cash_capex": {
+        "value": "22216815.67",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "11—12",
+        "row": "购建固定资产、无形资产和其他长期",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cfo": {
+        "value": "843409700.06",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "11—12",
+        "row": "经营活动产生的现金流量净额",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ar_accounts": {
+        "value": "174762635.87",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应收账款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ar_notes": {
+        "value": "45200026.31",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应收票据",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ar_finance": {
+        "value": "38634050.77",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应收款项融资",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "inventory": {
+        "value": "403390554.78",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "存货",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "prepay": {
+        "value": "24700972.00",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "预付款项",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ap": {
+        "value": "106996564.50",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应付账款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "contract_liability": {
+        "value": "150988734.67",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "合同负债",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "61828596.41",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_ar": {
+        "value": "6293056.46",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "其他应收款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_ap": {
+        "value": "245481740.19",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "其他应付款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "dividend_payable": {
+        "value": "236034373.63",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "应付股利",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rou_net": {
+        "value": "9336918.17",
+        "unit": "CNY",
+        "source": "Q326",
+        "pages": "6—7",
+        "row": "使用权资产",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "capital_ap_proxy": {
+        "value": "386232",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "138",
+        "row": "9月固定资产应付沿用6月余额",
+        "column": "预测代理",
+        "identity": "研究估计，非9月披露"
+      },
+      "engineering_ap_proxy": {
+        "value": "604172.84",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "141",
+        "row": "9月工程款沿用6月余额",
+        "column": "预测代理",
+        "identity": "研究估计，非9月披露"
+      }
+    },
+    "BS2025": {
+      "ar_accounts": {
+        "value": "167471766.72",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "应收账款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ar_notes": {
+        "value": "55492706.30",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "应收票据",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ar_finance": {
+        "value": "50644825.73",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "应收款项融资",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "inventory": {
+        "value": "250063767.90",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "存货",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "prepay": {
+        "value": "13508686.42",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "预付款项",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "ap": {
+        "value": "79677575.98",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "应付账款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "contract_liability": {
+        "value": "132387565.31",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "合同负债",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "wage": {
+        "value": "185555903.24",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "应付职工薪酬",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_ar": {
+        "value": "4765042.43",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "121",
+        "row": "其他应收款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_ap": {
+        "value": "10776861.67",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "其他应付款",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rou_net": {
+        "value": "2996426.00",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "122",
+        "row": "使用权资产",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "dividend_payable": {
+        "value": "0",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "215—216",
+        "row": "应付股利",
+        "column": "期末",
+        "identity": "原表不适用；本项目识别为无该余额，非一般缺值补零"
+      },
+      "capital_ap": {
+        "value": "1207645",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "213",
+        "row": "应付固定资产",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "engineering_ap": {
+        "value": "3488819.57",
+        "unit": "CNY",
+        "source": "FY25",
+        "pages": "216",
+        "row": "其他应付款·工程款",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "H125": {
+      "rev_0": {
+        "value": "677107409.14",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "平面rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_1": {
+        "value": "236501340.95",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "管材rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_2": {
+        "value": "34369146.01",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "三维rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_3": {
+        "value": "155499858.07",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "其他（全营业范围）rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_0": {
+        "value": "121011136.53",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "平面cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_1": {
+        "value": "34227603.79",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "管材cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_2": {
+        "value": "5153485.72",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "三维cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_3": {
+        "value": "73222775.68",
+        "unit": "CNY",
+        "source": "H125",
+        "pages": "171",
+        "row": "其他（全营业范围）cost",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    },
+    "H126": {
+      "rev_0": {
+        "value": "706830690.13",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "平面rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_1": {
+        "value": "279848631.77",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "管材rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_2": {
+        "value": "35380500.82",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "三维rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "rev_3": {
+        "value": "256190250.43",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "其他（全营业范围）rev",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_0": {
+        "value": "143554210.91",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "平面cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_1": {
+        "value": "49520742.07",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "管材cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_2": {
+        "value": "7406600.08",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "三维cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "cost_3": {
+        "value": "132775815.99",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "172",
+        "row": "其他（全营业范围）cost",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_rev": {
+        "value": "19999428.23",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "146",
+        "row": "其他业务收入",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "other_cost": {
+        "value": "8388013.84",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "146",
+        "row": "其他业务成本",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "da_fixed": {
+        "value": "17662431.47",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "153",
+        "row": "固定资产折旧",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "da_rou": {
+        "value": "946377.02",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "153",
+        "row": "使用权资产摊销",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "da_intangible": {
+        "value": "2069865.45",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "153",
+        "row": "无形资产摊销",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "da_deferred": {
+        "value": "588701.76",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "153",
+        "row": "长期待摊摊销",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "capital_ap": {
+        "value": "386232",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "138",
+        "row": "应付固定资产",
+        "column": "当期",
+        "identity": "历史披露"
+      },
+      "engineering_ap": {
+        "value": "604172.84",
+        "unit": "CNY",
+        "source": "H126",
+        "pages": "141",
+        "row": "其他应付款工程款",
+        "column": "当期",
+        "identity": "历史披露"
+      }
+    }
+  },
+  "assumptions": {
+    "group_ramp": {
+      "value": [
+        "1.00",
+        "1.05",
+        "1.10",
+        "1.15",
+        "1.00"
+      ],
+      "meaning": "Q4各组收入/H1各组收入的一半",
+      "reason": "平面稳住半年季度均值，管材略扩张，三维小基数、其他主营扩张；合计需与Q3及历史Q4强弱交叉核对，不用其他主营吸收差额",
+      "alternative": "整体收入强度0.9/1.1倍；其他主营ramp可单独调整",
+      "revise": "订单/验收、同口径净价及产品收入证明放量不足或超预期",
+      "sources": [
+        "H125:p171",
+        "H126:p172",
+        "Q326:p1,8"
+      ]
+    },
+    "gm_shift": {
+      "value": "-0.0256007960069754680647506158160766481275",
+      "meaning": "五组H1毛利率统一下移的预测楔子；默认令Q4合并毛利率延续已披露2026Q3",
+      "reason": "H1分组结构在Q4预测下对应的合并毛利率约73.32%，近期Q3已降至约70.76%；无恢复证据，默认延续Q3合并毛利，而非假设修复。共同调整约-2.56pp是预测分配方法，不表示各组实绩毛利均下降相同幅度",
+      "alternative": "共同调整-4pp或0pp；也可显式输入其他有依据的预测",
+      "revise": "Q4已知净价、返利、成本及组合信息支持合并毛利不同于Q3，或明确各组毛利差异",
+      "sources": [
+        "H126:p172",
+        "Q326:p8",
+        "FY25:p27"
+      ],
+      "formula": "gm_shift = [1-(C9M-CH1)/(R9M-RH1)] - [1-sum(CH1_group/2*ramp)/sum(RH1_group/2*ramp)]"
+    },
+    "other_mapping": {
+      "value": true,
+      "meaning": "H1其他业务全部归入分部其他，差减形成其他主营候选基数",
+      "reason": "四分部与合并总额相等，另附注披露其他业务；归属仍缺明确说明，仅用于Q4预测基数",
+      "alternative": "保持其他合并并测试其中成本分配；当前数值不冒充分组实绩",
+      "revise": "分部会计说明确认跨组归属",
+      "sources": [
+        "H126:p146,172"
+      ]
+    },
+    "fee_rule": {
+      "value": "prior_Q4_times_current_9M_own_growth",
+      "meaning": "各项Q4费用=(2025全年-2025前三季该费用)*2026前三季/2025前三季该费用",
+      "reason": "2023—25年Q4费用集中，结合2026各项费用增长更新；不把低前三季费用率当全年常态",
+      "alternative": "Q4各项费用0.85/1.15倍；研发尤其受奖金及股份支付确认影响",
+      "revise": "人员、奖金计提和激励费用计划改变",
+      "sources": [
+        "FY23",
+        "FY24",
+        "FY25:p222—223",
+        "Q325:p8—9",
+        "Q326:p8",
+        "H126:p147—148"
+      ]
+    },
+    "credit_rate": {
+      "value": "0.002",
+      "meaning": "Q4信用损失/净收入",
+      "reason": "延续第四轮正常化代理；Q3净转回不当作未来必有收益",
+      "alternative": "0.001/0.004",
+      "revise": "账龄、坏账准备、核销及票据损失有新证据",
+      "sources": [
+        "FY25:p175,225",
+        "H126:p109—110,149",
+        "Q326:p9"
+      ]
+    },
+    "cash_tax_rate": {
+      "value": "0.13",
+      "meaning": "核心经营所得税费用及现金税同额近似率；9M现金税也是分析估计",
+      "reason": "保留第四轮13%条件代理，排除财务及政策收益；公开季度各项税费无法识别真实经营所得税，不能声称已核现金税",
+      "alternative": "10%/17%；Q4税款全在估值日前/后支付的时点测试",
+      "revise": "主体应税利润、递延税及缴税计划支持更精确值",
+      "sources": [
+        "FY25:p167",
+        "Q326:p9,11",
+        "contract:A6"
+      ]
+    },
+    "ar_days": {
+      "value": "48",
+      "meaning": "年末净应收组合/全年收入*365，期末余额代理",
+      "reason": "保留原代理，但从9月底258.60余额滚动，非平均DSO",
+      "alternative": "63/78天",
+      "revise": "含税赊销、票据期限及账龄信息改变",
+      "sources": [
+        "Q326:p6",
+        "FY25:p173—175"
+      ]
+    },
+    "inventory_days": {
+      "value": "210",
+      "meaning": "年末存货/全年成本*365，期末余额代理",
+      "reason": "9月底存货相对前三季成本代理约216天，185天要求明显去库；210仅设小幅改善，不强求恢复旧目标",
+      "alternative": "185/240天",
+      "revise": "存货品类、需求及订单库存支持更快去库或更长备货",
+      "sources": [
+        "Q326:p6,8",
+        "H126:p22"
+      ]
+    },
+    "ap_days": {
+      "value": "60",
+      "meaning": "年末经营应付/全年成本*365",
+      "reason": "延续第四轮60天，但剔除资本性应付；新资本应付单列，并同步现金付款桥",
+      "alternative": "50/70天",
+      "revise": "材料/加工账期及票据结算改变",
+      "sources": [
+        "H126:p138",
+        "Q326:p7"
+      ]
+    },
+    "wage_rule": {
+      "value": "FY25_wage_times_9M_three_fees_growth",
+      "meaning": "年末薪酬=2025年末薪酬*(2026前三季销管研合计/2025前三季合计)",
+      "reason": "年末应付薪酬具有明显计提季节性；按费用规模调整，非已获奖金计划",
+      "alternative": "年末薪酬0.8/1.2倍；计提增量仅25%在估值日前形成",
+      "revise": "奖金发放、计提和股份支付计划或更细经营工资资料",
+      "sources": [
+        "FY25:p214",
+        "Q325:p7",
+        "Q326:p7",
+        "H126:p22"
+      ]
+    },
+    "capex_rule": {
+      "value": "max(runrate_cash_capex,nonlease_da)",
+      "meaning": "Q4购建付现=max(2025Q4购建付现*2026前三季购建/2025前三季购建,Q4非租赁D&A)",
+      "reason": "旧项目结项、前三季付现低；用历史付款节奏设短期基线，并设非租赁D&A维护代理下限；不把增长净资本公式强制补成Q4付款",
+      "alternative": "Q4购建翻倍；原s=3全年综合投入需补齐的追赶支出单列，非推荐付款计划",
+      "revise": "研发中心二期及新项目合同、验收和付款表支持加速；低付现不证明增长投入足够",
+      "sources": [
+        "FY25:p130",
+        "Q326:p11",
+        "funds:p32,35,38,41"
+      ]
+    },
+    "rou_life_years": {
+      "value": "3",
+      "meaning": "Q4ROU摊销=9月底ROU净额/假设剩余3年/4",
+      "reason": "Q3使用权资产明显增加，沿用旧摊销收入比不合适；缺租约期限，以3年作资源耗用代理",
+      "alternative": "2/5年",
+      "revise": "租约期限、处置、续租及付款信息",
+      "sources": [
+        "Q326:p6",
+        "H126:p153"
+      ]
+    },
+    "flow_elapsed_share": {
+      "value": "43/92",
+      "meaning": "Q4收入、成本、费用、D&A、购建及税款估值日前份额",
+      "reason": "没有公开月度实绩，默认季度内均匀发生；这只是时点代理，不是日度披露",
+      "alternative": "税款/购建全在前或全在后；工资增量25%在前；NWC余额插值",
+      "revise": "月度交付、收付款和缴税计划可定位",
+      "sources": [
+        "contract:5.4"
+      ]
+    },
+    "capital_payable": {
+      "value": "carry_H1_to_Sep_then_constant",
+      "meaning": "9月底资本性应付沿用H1，Q4余额不变；两端剔除于经营NWC，付款单独联动",
+      "reason": "缺9月底拆分及付款计划，6月底余额0.386232不能写成9月实绩；工程款同理",
+      "alternative": "资本应付增加1百万元时减少购建付现1百万元，保持资产新增不变",
+      "revise": "取得9月底明细或付款计划",
+      "sources": [
+        "H126:p138,141"
+      ]
+    },
+    "unclassified_nwc": {
+      "value": "delta_outside_scope_not_estimated",
+      "meaning": "未分类其他流动资产、非所得税应交税费等的增量未纳入当前数值；不是已证实为零",
+      "reason": "列明识别范围，给出FCFF-X而非宣称完整现金；Q4基线条件为这些净余额不变，并测试净增加10百万元",
+      "alternative": "对未覆盖经营净余额逐项补齐或总增量+10百万元",
+      "revise": "完成相关科目经营/融资/所得税归属",
+      "sources": [
+        "Q326:p6—7",
+        "contract:A3,A6"
+      ]
+    }
+  }
+}

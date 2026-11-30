@@ -1,0 +1,23 @@
+[
+  {
+    "support_terminal": ".04",
+    "net_resources_revenue": ".8",
+    "per_share": "48.257812392854940230866678915843700774188037",
+    "new_return": "0.27958975793296860421087950811868309737338710",
+    "status": "conditional comparison using model API; not an adopted baseline"
+  },
+  {
+    "support_terminal": ".02",
+    "net_resources_revenue": "1.1",
+    "per_share": "44.908008709834395043132564733535316182926340",
+    "new_return": "0.20616275335719744643104713892534100574444302",
+    "status": "conditional comparison using model API; not an adopted baseline"
+  },
+  {
+    "support_terminal": "0",
+    "net_resources_revenue": "1.1",
+    "per_share": "43.813986630176267578137286285404707817334249",
+    "new_return": "0.19735266893666066000392947297542482736038678",
+    "status": "conditional comparison using model API; not an adopted baseline"
+  }
+]
