@@ -1,0 +1,57 @@
+{
+  "identity": "本轮联网回看；只采用估值日前已公开版本；数值摘录与研究采用分开，不是人工Fact",
+  "retrieved_at": "2026-11-29",
+  "records": {
+    "rf": {
+      "url": "https://www.zj.icbc.com.cn/page/1293941104567250944.html",
+      "title": "工商银行金融市场人民币利率市场每日概览（20261111）",
+      "published_at": "2026-11-11",
+      "observation_date": "2026-11-10",
+      "tenor": "10年人民币国债",
+      "value_percent": "1.5965",
+      "identity": "银行整理的历史市场报价；并非11月12日收盘实时无风险利率",
+      "limitation": "11月11日曲线官方历史接口未成功访问；选可核对且早于截止日的11月10日报价。11月11日1.6039%仅二级资料交叉，不混为同一时点。10年并不完全覆盖永续久期，敏感性覆盖期限风险。"
+    },
+    "erp": {
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+      "title": "Damodaran Country Default Spreads and Risk Premiums",
+      "published_at": "2026-01-05",
+      "observation_date": "2026-01",
+      "values_percent": {
+        "China_total_ERP": "5.14",
+        "mature_ERP": "4.23",
+        "China_CRP": ".91"
+      },
+      "identity": "历史研究估计；中国总ERP，不另加一次CRP",
+      "limitation": "不是当日A股隐含ERP。保留1月可识别版本，网页目录另列4月、7月更新但此轮未取得可复核中国数，故存在陈旧性；基准明确采用研究代理，不能称截止日最新。"
+    },
+    "beta": {
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/BetasGlobal.html",
+      "title": "Damodaran Betas by Sector (Global)",
+      "published_at": "2026-01-09",
+      "observation_date": "2026-01",
+      "values": {
+        "Software_System_Application_cash_corrected_unlevered": "1.33",
+        "Electrical_Equipment_cash_corrected_unlevered": "1.34",
+        "software_n": 1532,
+        "electrical_n": 1158
+      },
+      "identity": "跨市场宽行业资产beta尺度，非柏楚回归beta或精确同业组合",
+      "limitation": "页面头部为2026年1月，底部遗留2025字样；目录2026-01-09与头部一致但保留版本提示。中国ERP与全球beta的可迁移性属研究假设。无精确分组价值权重，不伪造加权beta。"
+    },
+    "curve_timing": {
+      "url": "https://yield.chinabond.com.cn/cbweb-cbrc-web/cbrc/showCbrc",
+      "title": "中债曲线编制说明",
+      "published_at": null,
+      "identity": "方法查核，不从动态页面采用任何11月12日后的数值",
+      "note": "工作日日终17:30发布晚于上海15:00收盘，不能取11月12日日终曲线为收盘已知值。"
+    },
+    "software_policy": {
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5204304/content.html",
+      "title": "财税〔2011〕100号",
+      "published_at": "2011-10-13",
+      "identity": "软件产品即征即退适用业务与资格制度；无据保证永久不变",
+      "note": "3%为实际税负门槛，不是对五组收入直接计算退税的比例。"
+    }
+  }
+}

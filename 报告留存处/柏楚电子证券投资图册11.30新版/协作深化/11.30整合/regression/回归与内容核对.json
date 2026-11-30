@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-30",
+  "actor": "Codex独立回归与内容核对Agent /root/nov30_regression",
+  "human_confirmation": false,
+  "worktree": "D:/投资学/.publish-1130-1796005247127/integrate",
+  "baseline": "origin/main 0bf17e2075ce700edf698cfcad60d4274a1a42fa",
+  "baseline_worktree": "D:/投资学/.bochu1130-regression/baseline",
+  "python": "3.12.4 Anaconda MSC v1929 AMD64",
+  "historical_environment": "成员四回执自记Python3.12.14",
+  "regressions": [
+    {
+      "script": "recalculate_research15.py",
+      "current": {
+        "script": "scripts/recalculate_research15.py",
+        "code": 0,
+        "stdout": "Stage 15: [('002507_涪陵榨菜', [13.98, 10.34, 18.22]), ('09992_泡泡玛特', [215.04, 66.14, 544.05]), ('600298_安琪酵母', [97.91, 35.16, 210.83]), ('688188_柏楚电子', [98.66, 50.38, 172.65]), ('US_ISRG_直觉外科', [191.2, 98.79, 299.75])]\n",
+        "stderr": ""
+      },
+      "baseline": {
+        "script": "scripts/recalculate_research15.py",
+        "code": 0,
+        "stdout": "Stage 15: [('002507_涪陵榨菜', [13.98, 10.34, 18.22]), ('09992_泡泡玛特', [215.04, 66.14, 544.05]), ('600298_安琪酵母', [97.91, 35.16, 210.83]), ('688188_柏楚电子', [98.66, 50.38, 172.65]), ('US_ISRG_直觉外科', [191.2, 98.79, 299.75])]\n",
+        "stderr": ""
+      }
+    },
+    {
+      "script": "recalculate_research16.py",
+      "current": {
+        "script": "scripts/recalculate_research16.py",
+        "code": 0,
+        "stdout": "[('002507_涪陵榨菜', [('base', 15.094), ('stress', 11.003), ('improve', 19.872)]), ('09992_泡泡玛特', [('base', 166.655), ('stress', 48.534), ('improve', 536.366)]), ('600298_安琪酵母', [('base', 57.711), ('stress', 11.117), ('improve', 135.67)]), ('688188_柏楚电子', [('base', 92.758), ('stress', 49.276), ('improve', 167.747)]), ('US_ISRG_直觉外科', [('base', 178.693), ('stress', 95.01), ('improve', 294.209)])]\n",
+        "stderr": ""
+      },
+      "baseline": {
+        "script": "scripts/recalculate_research16.py",
+        "code": 0,
+        "stdout": "[('002507_涪陵榨菜', [('base', 15.094), ('stress', 11.003), ('improve', 19.872)]), ('09992_泡泡玛特', [('base', 166.655), ('stress', 48.534), ('improve', 536.366)]), ('600298_安琪酵母', [('base', 57.711), ('stress', 11.117), ('improve', 135.67)]), ('688188_柏楚电子', [('base', 92.758), ('stress', 49.276), ('improve', 167.747)]), ('US_ISRG_直觉外科', [('base', 178.693), ('stress', 95.01), ('improve', 294.209)])]\n",
+        "stderr": ""
+      }
+    },
+    {
+      "script": "build_cases.py",
+      "current": {
+        "script": "scripts/build_cases.py",
+        "code": 0,
+        "stdout": "{'annual': 65, 'interim': 49, 'cold_or_current_facts': 10, 'frozen_facts': 188, 'old_price_roundtrips': 62, 'path_count': 15, 'new_joint_reversals': {'002507': 0, '600298': 5, '688188': 5, '09992': 5, 'US': 5}, 'paths': {'002507': {'base': 15.093513086746889, 'stress': 11.002522448525678, 'improve': 19.871660760554118}, '600298': {'base': 57.71136084671705, 'stress': 11.116658497955338, 'improve': 135.6701660296606}, '688188': {'base': 92.75774737785618, 'stress': 49.27648753192086, 'improve': 167.74678116640987}, '09992': {'base': 166.65471957516075, 'stress': 48.53435822480893, 'improve': 536.3658597824261}, 'US': {'base': 178.6925027453693, 'stress': 95.010168459657, 'improve': 294.20845181157534}}}\n",
+        "stderr": ""
+      },
+      "baseline": {
+        "script": "scripts/build_cases.py",
+        "code": 0,
+        "stdout": "{'annual': 65, 'interim': 49, 'cold_or_current_facts': 10, 'frozen_facts': 188, 'old_price_roundtrips': 62, 'path_count': 15, 'new_joint_reversals': {'002507': 0, '600298': 5, '688188': 5, '09992': 5, 'US': 5}, 'paths': {'002507': {'base': 15.093513086746889, 'stress': 11.002522448525678, 'improve': 19.871660760554118}, '600298': {'base': 57.71136084671705, 'stress': 11.116658497955338, 'improve': 135.6701660296606}, '688188': {'base': 92.75774737785618, 'stress': 49.27648753192086, 'improve': 167.74678116640987}, '09992': {'base': 166.65471957516075, 'stress': 48.53435822480893, 'improve': 536.3658597824261}, 'US': {'base': 178.6925027453693, 'stress': 95.010168459657, 'improve': 294.20845181157534}}}\n",
+        "stderr": ""
+      }
+    }
+  ],
+  "scope": "三项--check整合树和独立main基线均退出0，程序不改共享方法；历史失败未在本环境复现，不宣称已经修复其原环境",
+  "static": {
+    "status": "passed",
+    "chapters": 11,
+    "paragraphs": 110,
+    "m2": 29,
+    "local": 133,
+    "zipEntries": 99
+  },
+  "read_scope": [
+    "READMEVersion5",
+    "问题处置表R1–R9",
+    "独立审阅问题IR1–IR4",
+    "修正与复验",
+    "新模型待选事项N1-C",
+    "交付检查",
+    "Version5完整正文33903字符",
+    "rebuildVersion5.py关键生成与身份段",
+    "静态/浏览器验收源"
+  ],
+  "issues": [
+    {
+      "id": "1130-REG-01",
+      "severity": "记录纠正",
+      "finding": "三项历史全仓回归本轮及main基线均通过，不能沿旧失败文字称本轮仍失败",
+      "action": "11.30记录当前环境结果，历史失败身份保留，环境差异原因不唯一归因",
+      "status": "已报告主Agent"
+    },
+    {
+      "id": "1130-ED-01",
+      "severity": "小修",
+      "finding": "第七章有裸[E13–E15]，其余17原页索引存在",
+      "action": "11.30生成时补en dash组合引用链接；不改模型",
+      "status": "已报告主Agent"
+    },
+    {
+      "id": "1130-BUILD-01",
+      "severity": "小修",
+      "finding": "verify_staticVersion5.py结果目录mkdir未parents=True，纯新工作树缺.local时最后写回执失败；前面正文/模型/链接断言已过",
+      "action": "新版本静态脚本输出目录mkdir(parents=True,exist_ok=True)",
+      "status": "本核对建.local后重跑全通过，不改源"
+    }
+  ],
+  "identity_review": "N1-C不指定主模型、48.26条件候选、旧20%输入与新27.96%输出、43天滚动代理、35.70CFO范围差、6.89税种代理、员工少数权利、96.20同日含权差额非股价预测等在正文可见；新授权需在11.30活动首页承接旧待审状态",
+  "fingerprints": {
+    "report": "08a41fc046c70cca63488008d4e7b3ef80f61ae6335a406ac49cc793ef7abce7",
+    "html": "80ea4e39bcd61b25c55e7edcb9b46c6d9cd69f7ddb1445825a488535b0a7313f"
+  },
+  "notCovered": "本核对未重核全部原件、法律权利或运行浏览器；本轮主Agent负责11.30构建与三宽离线验收。"
+}
