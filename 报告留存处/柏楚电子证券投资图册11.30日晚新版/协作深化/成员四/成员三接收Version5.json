@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "source": "用户提供的本地交付包",
+  "zip_sha256": "cbff70231b327d47c16859e560e06595e9bd308743d5483f8c250434d4c9cf5b",
+  "manifest_files": 58,
+  "matching": 58,
+  "extra_manifest_itself": 1,
+  "git_commit": null,
+  "filename_encoding": "UTF-8 bytes without flag recovered from CP437 metadata; extracted to independent directory",
+  "input_version": "用户提供2026-11-29本地统一移交版",
+  "adapted_copies": [
+    "verify.py: old-workspace preservation branch omitted in public copy",
+    "figures.py: portable font/cache paths; numerical formulas untouched"
+  ]
+}

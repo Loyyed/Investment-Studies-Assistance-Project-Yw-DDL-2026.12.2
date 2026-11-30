@@ -1,0 +1,24 @@
+{
+  "version": "11.30新版",
+  "date": "2026-11-30",
+  "baseline_commit": "ca6b60bea09c6b913204850164f692c5d0a2a1db",
+  "historical_input_commit": "0bf17e2075ce700edf698cfcad60d4274a1a42fa",
+  "member2_commit": "f570438069e2ad46e58e5629def1cdc6834215f0",
+  "member3_source": "用户提供的本地交付包",
+  "member3_git_commit": null,
+  "member3_zip_sha256": "cbff70231b327d47c16859e560e06595e9bd308743d5483f8c250434d4c9cf5b",
+  "decisions": {
+    "D1": "B",
+    "old_D2": "A old 20% only",
+    "N1": "C no new primary model"
+  },
+  "candidate_model_sha256": "4470cd69a2d50f5a0f1db513008d5f38ab827d328c5eb3761c0511354fd1d358",
+  "candidate_status": "N1-C完整展示；用户认可内容整合与发布，未指定新主模型",
+  "figures": {
+    "original_8-1": "9-1",
+    "original_8-2": "10-1"
+  },
+  "raw_payloads": 0,
+  "authorization": "2026-11-30用户明确认可成员四并授权完整合并发布",
+  "member4_source": "f8d3ff8e971c5b7df9f7d99302a69903c4fde3dd"
+}

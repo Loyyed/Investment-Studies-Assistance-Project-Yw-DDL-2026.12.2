@@ -1,0 +1,118 @@
+[
+  {
+    "id": "FY25",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+    "sha256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+    "published_at": "2026-04-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF",
+    "identity": "本轮Agent回原件读取；未登记人工Fact",
+    "checkedPath": "D:/投资学/.publish-1130-1796005247127/integrate/companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+    "currentSHA256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+    "match": true
+  },
+  {
+    "id": "H126",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+    "sha256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+    "published_at": "2026-08-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477071.PDF",
+    "identity": "本轮Agent回原件读取；未登记人工Fact",
+    "checkedPath": "D:/投资学/688188-deep-research-batch-2/companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+    "currentSHA256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+    "match": true
+  },
+  {
+    "id": "Q326",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+    "sha256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+    "published_at": "2026-10-27",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622322.PDF",
+    "identity": "本轮Agent回原件读取；未登记人工Fact",
+    "checkedPath": "D:/投资学/688188-deep-research-batch-2/companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+    "currentSHA256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+    "match": true
+  },
+  {
+    "id": "Q325",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2025-10-28_2025年第三季度报告_1224745509.pdf",
+    "sha256": "cf6ef6e1bee2c6db9373dd434c4f8774e9f634066fcd0e8c3f7170dde43b4fe0",
+    "published_at": "2025-10-28",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224745509.PDF",
+    "identity": "本轮Agent回原件读取；未登记人工Fact",
+    "checkedPath": "D:\\投资学\\.bochu1130-sources\\新增原件缓存\\Q325.pdf",
+    "currentSHA256": "cf6ef6e1bee2c6db9373dd434c4f8774e9f634066fcd0e8c3f7170dde43b4fe0",
+    "match": true,
+    "recoveredFrom": "https://static.cninfo.com.cn/finalpage/2025-10-28/1224745509.PDF"
+  },
+  {
+    "id": "shares",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/07_治理分红及其他/2026-10-30_2024年限制性股票激励计划首次授予部分第二个归属期和预留授予部分第一个归属期归属结果暨股票上市公告_1225643051.pdf",
+    "sha256": "604f184ad4eb14c8ccbe9a26574cea12ef7ca931d4df9d7133a4334fcfc53223",
+    "published_at": "2026-10-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643051.PDF",
+    "identity": "原披露，未登记本轮人工确认",
+    "checkedPath": "D:\\投资学\\.bochu1130-sources\\新增原件缓存\\shares.pdf",
+    "currentSHA256": "604f184ad4eb14c8ccbe9a26574cea12ef7ca931d4df9d7133a4334fcfc53223",
+    "match": true,
+    "recoveredFrom": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643051.PDF"
+  },
+  {
+    "id": "dividend",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/07_治理分红及其他/2026-11-10_2026年半年度权益分派实施公告_1225663640.pdf",
+    "sha256": "e377475a7d80b81af283f11da2b7e9f8465cce0eef3dd20ef92b677e51d2017d",
+    "published_at": "2026-11-10",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663640.PDF",
+    "identity": "原披露，未登记本轮人工确认",
+    "checkedPath": "D:\\投资学\\.bochu1130-sources\\新增原件缓存\\dividend.pdf",
+    "currentSHA256": "e377475a7d80b81af283f11da2b7e9f8465cce0eef3dd20ef92b677e51d2017d",
+    "match": true,
+    "recoveredFrom": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663640.PDF"
+  },
+  {
+    "id": "funds",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/06_融资投资与项目/2026-08-18_关于公司2026年上半年募集资金存放、管理与实际使用情况的专项报告_1225477139.pdf",
+    "sha256": "9d4a59ec7a7b78fa5857d9ebc10f10b82ea3fbe38c48517f6cb106a36a7cbf3b",
+    "published_at": "2026-08-18",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477139.PDF",
+    "identity": "原披露，未登记本轮人工确认",
+    "checkedPath": "D:\\投资学\\.bochu1130-sources\\新增原件缓存\\funds.pdf",
+    "currentSHA256": "9d4a59ec7a7b78fa5857d9ebc10f10b82ea3fbe38c48517f6cb106a36a7cbf3b",
+    "match": true,
+    "recoveredFrom": "https://static.cninfo.com.cn/finalpage/2026-08-18/1225477139.PDF"
+  },
+  {
+    "id": "employee2024",
+    "path_in_package": "sources/20260924董事会_2024剩余权利.pdf",
+    "sha256": "98ad54ccc249da0f4f5e6f29ce3f6105623445bf15b5b26302fe4039d513acf4",
+    "published_at": "2026-09-24",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225578888.PDF",
+    "identity": "本轮补取的公开原件",
+    "checkedPath": "D:/投资学/课件与任务文件/提示词与审阅入口/reviews/2026-11-30_成员三四接收与合并筹备/成员三原包解码/模型与底表/sources/20260924董事会_2024剩余权利.pdf",
+    "currentSHA256": "98ad54ccc249da0f4f5e6f29ce3f6105623445bf15b5b26302fe4039d513acf4",
+    "match": true
+  },
+  {
+    "id": "employee2026",
+    "path_in_package": "sources/20260930法律意见_2026新授予.pdf",
+    "sha256": "0e35d60dd9f49db3984c9b2c652ce3544dbab41d2ee720020c621f7e44a8adf5",
+    "published_at": "2026-09-30",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588051.PDF",
+    "identity": "本轮补取的公开原件",
+    "checkedPath": "D:/投资学/课件与任务文件/提示词与审阅入口/reviews/2026-11-30_成员三四接收与合并筹备/成员三原包解码/模型与底表/sources/20260930法律意见_2026新授予.pdf",
+    "currentSHA256": "0e35d60dd9f49db3984c9b2c652ce3544dbab41d2ee720020c621f7e44a8adf5",
+    "match": true
+  },
+  {
+    "id": "price",
+    "path_from_project_root": "companies/688188_柏楚电子/sources/raw/估值日期行情与折现参考/2026-11-26_准上市柏楚电子历史行情取证.html",
+    "sha256": "9620b74ea20ce9545f0e9d455421df4b87aec89595d91a3633214e972ddedab9",
+    "published_at": null,
+    "observation_date": "2026-11-12",
+    "captured_at": "2026-11-26",
+    "url": "https://www.zhunshangshi.com/hq/detail.php?ts_code=688188.SH",
+    "identity": "历史日线行，截取日较晚；不使用网页当前报价或复权历史序列",
+    "checkedPath": null,
+    "currentSHA256": null,
+    "match": false
+  }
+]

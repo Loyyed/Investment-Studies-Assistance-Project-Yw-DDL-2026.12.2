@@ -1,0 +1,609 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>11.30采用与模型对照</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:#eff7f4;color:#203f37;font:17px/1.85 'Microsoft YaHei',system-ui,sans-serif}a{color:#276b58;text-underline-offset:4px}aside{position:fixed;left:0;top:0;width:244px;height:100vh;overflow:auto;padding:32px 20px;background:#e0efea;border-right:1px solid #c9e0d6}aside a{display:block;padding:9px 12px;text-decoration:none;border-radius:14px;line-height:1.55;margin:6px 0;font-size:15px}aside a:hover,aside a.active{background:#fff;color:#1b624f}main{max-width:1110px;margin-left:244px;padding:38px 48px}header{padding:24px 10px 40px}header h1{font-size:36px;line-height:1.4;max-width:780px}header p{color:#506e63}h1{font-size:27px;line-height:1.5}h2{font-size:22px}p{margin:1.15em 0}section.chapter{background:#fff;border:1px solid #dcebe4;border-radius:28px;padding:32px;margin-bottom:28px;box-shadow:0 8px 35px #315e4807}figure{margin:25px 0 12px;background:#f4faf8;border-radius:20px;padding:10px}.plot{overflow:auto}figure img{display:block;width:100%;height:auto;border-radius:14px}figcaption{font-size:14px;padding:8px 12px;color:#506e63;line-height:1.7}table{border-collapse:collapse;font-size:15px;min-width:100%;line-height:1.65}th,td{padding:11px 14px;border-bottom:1px solid #d9e9e1;text-align:left;vertical-align:top}th{background:#eaf4ee}td{max-width:480px;overflow-wrap:anywhere}.table-scroll{overflow:auto;border-radius:15px;margin:20px 0}button{font:inherit;border:1px solid #b5d4c5;background:#fff;color:#285744;padding:7px 19px;border-radius:22px;cursor:pointer}button[aria-pressed=true]{background:#317a62;color:white}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.switcher figure[hidden]{display:none}.citation{font-size:14px}details{padding:16px;background:#f1f7f3;border-radius:17px}summary{cursor:pointer}input{width:100%;font:inherit;padding:10px;border:1px solid #a9c8ba;border-radius:12px}#raw-data{font-size:14px}#raw-data td:last-child{min-width:260px}.brand{font-weight:bold;font-size:21px;margin-bottom:20px}@media(max-width:850px){aside{position:sticky;top:0;width:100%;height:auto;z-index:5;padding:8px 12px;border-right:0;box-shadow:0 4px 12px #315e4812}.brand{display:none}nav{display:flex;overflow:auto;gap:5px}aside a{white-space:nowrap;margin:0;padding:7px 12px;font-size:14px}main{margin:0;padding:20px 12px}header h1{font-size:29px}section.chapter{padding:23px 19px;border-radius:23px}h1{font-size:24px}figure{margin-left:-8px;margin-right:-8px}figure img{min-width:650px}.plot{scrollbar-width:thin}body{font-size:16px}.controls button{font-size:15px;padding:6px 14px}td,th{padding:9px;min-width:100px}}@media print{aside,.controls{display:none}main{margin:0;padding:0}section.chapter{break-before:page;box-shadow:none;border:0}details{display:block}figure[hidden]{display:block!important}}.flowgraph{min-width:0!important;width:100%}picture{display:block;max-width:100%}section img{max-width:100%}svg{max-width:100%}.plot{max-width:100%;overflow:auto}.plot img{display:block;width:100%;height:auto}@media(max-width:850px){.plot img{min-width:650px}}select{font:inherit;padding:9px;border-radius:12px;border:1px solid #a9c8ba;background:white}.controls label{font-size:15px;max-width:180px}.controls input{max-width:150px}#calcResult{font-weight:bold;padding:16px;border-radius:16px;background:#e0efe7}picture .flowgraph{min-width:0!important} .chapter h2{margin-top:1.7em} @media(max-width:850px){picture .flowgraph{width:100%;height:auto}}
+.reader-route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}.reader-route a{display:flex;flex-direction:column;gap:3px;padding:16px 12px;border:1px solid #bbd7c8;border-radius:18px;background:#fff;text-decoration:none}.reader-route span{font-size:13px;color:#506e63}.edition{font-size:14px}.version-note{font-size:14px}.citation{margin-inline-end:.35em}.chapter a+a{margin-inline-start:.25em}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.controls label{display:flex;flex-direction:column;max-width:none;gap:7px}.controls small{font-size:13px;line-height:1.65;color:#526b62}.controls input,.controls select{max-width:none;width:100%}.figure-reading{margin-top:8px;text-align:left;line-height:1.7}figcaption{text-align:center}h1,h2,h3{font-family:Arial,SimHei;font-weight:400}@media(max-width:850px){.controls{grid-template-columns:1fr}.reader-route{gap:6px}.reader-route a{padding:11px 7px}.reader-route strong{font-size:14px}.reader-route span{font-size:12px}header h1{font-size:26px}html{scroll-padding-top:75px}.reader-route a:focus-visible{outline:3px solid #317a62}}@media print{.reader-route,.controls{display:none}}
+ .controls5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.controls5 label{display:flex;flex-direction:column;gap:6px}.controls5 input,.controls5 select{width:100%;min-width:0}.controls5 small{font-size:13px;color:#526b62}.table-caption,figcaption{text-align:center}.candidate-note{border-left:4px solid #d4a765;padding:12px;background:#fff8e7}#result5{padding:18px;border-radius:18px;background:#e0efe7}.chapter a{overflow-wrap:anywhere} @media(max-width:850px){.controls5{grid-template-columns:1fr}#ch09 figure img,#ch10 figure img{min-width:0}.reader-route strong{font-size:13px}} .chapter{overflow-wrap:anywhere}.table-scroll{max-width:100%;min-width:0}main{margin:0 auto}h1{font-size:28px}</style><main><h1>本轮采用、核验与模型对照</h1><p>D1-B与旧D2-A已明确，N1-C暂不指定新主模型；未补写个人理由或最终批准。</p><p><a href="index.html">返回报告</a></p><section class="chapter"><h1>成员四问题处置表 Version5</h1>
+<p>更新日2026-11-30。沿用既有问题编号，分开确认、实施和复验；公开版仅保留适用范围，用户原话及原始接收/运行记录本地保存。没有最终签署或main合并。</p>
+<p><a id="human"></a></p>
+<h2>实际确认与范围</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>事项</th>
+  <th>实际意见及日期</th>
+  <th>适用对象与边界</th>
+  <th>实施及关闭条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D1-B</td>
+  <td>2026-11-29，本会话用户明确采用成员二四份候选作为完整章节底稿</td>
+  <td>f570438四章与图注/来源/过渡；不是已逐页核验全部事实</td>
+  <td>Version5完整整合3—6章；29段语义对照与当前图注复验通过，采用范围实施已关闭</td>
+</tr>
+<tr>
+  <td>旧D2-A</td>
+  <td>2026-11-29，保留旧模型20%原基准，并突出较低回报反方</td>
+  <td>仅旧年末模型，不能批准新候选27.96%</td>
+  <td>原模型和Version4不改；本版独立历史比较保留20%、12%、8.5%的原条件比较</td>
+</tr>
+<tr>
+  <td>N1-C</td>
+  <td>2026-11-30，本会话用户选择暂不指定新主模型，完整展示成员三候选与对照</td>
+  <td>新框架及稳定组不升级为已采用主模型；未另述个人理由</td>
+  <td>新版正文、首页、模型说明及控件全部标候选；不再把N1当未回答</td>
+</tr>
+<tr>
+  <td>议题分支推送</td>
+  <td>沿用已明确的条件授权</td>
+  <td>符合待审交付条件可正常推送；不合并main、不发布正式报告</td>
+  <td>清理载荷、干净重建及离线复验后推送，实际SHA另记</td>
+</tr>
+</tbody>
+</table></div>
+<p>原话、原日期和适用版本在本地完整确认记录保留，未将补记日替代原确认日，未代写本人理由。D1-B采用范围、Agent技术核验、参数事实确认和最终报告批准互不替代。</p>
+<h2>逐项处置</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>编号</th>
+  <th>原状态</th>
+  <th>本轮处理</th>
+  <th>关闭范围及仍存边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>R1 成员三新交付</td>
+  <td>未定位</td>
+  <td>已收到用户提供本地ZIP；SHA匹配，58/58清单文件一致，另有校验清单自身；原包保留、独立解压和工作副本运行</td>
+  <td>接收定位关闭；不再索要GitHub链接。内容按候选整合，来源无Git提交，不宣称最终采纳</td>
+</tr>
+<tr>
+  <td>R2 经营资本及资本应付</td>
+  <td>旧模型范围受限</td>
+  <td>新模型显式区分经营/资本应付，并纳入薪酬、U余额、支持应收和必要经营现金；旧模型历史问题保留</td>
+  <td>新候选现金桥已核对；税种、其他余额及35.70百万元历史CFO范围差仍为局限，不作为预测补差</td>
+</tr>
+<tr>
+  <td>R3 历史余额与预测天数</td>
+  <td>旧期末代理解释已修</td>
+  <td>保持成员二历史净额/规模比解释；新候选应收为净额代理，不直接搬旧含票据45.48天</td>
+  <td>定义衔接完成；月度余额、核销和实际回款仍需证据</td>
+</tr>
+<tr>
+  <td>R4 稳定回报</td>
+  <td>旧20%待讨论</td>
+  <td>旧D2-A已落实；独立验证新27.96%为详细资源推导输出，复现趋同诊断44.51</td>
+  <td>N1-C明确不指定新主模型；不是批准新稳定组。未来定稿须重新说明机制与资本强度</td>
+</tr>
+<tr>
+  <td>R5 投入时序</td>
+  <td>旧模型当期配当期</td>
+  <td>新候选2036投入支持2037，2037支持2038；终值再投资和末年联动复算</td>
+  <td>时序与g/r恒等式通过；不将旧模型差额当新版错误</td>
+</tr>
+<tr>
+  <td>R6 成员二采用</td>
+  <td>D1未选</td>
+  <td>D1-B已选；四章全部实质段落、两期现金桥、费用/归属解释、范围说明和低购建含义进入3—6章</td>
+  <td>29段全量对照及统一重建复验通过，采用范围实施关闭；事实人工逐格核验未伪记完成</td>
+</tr>
+<tr>
+  <td>R7 审核身份</td>
+  <td>已澄清历史Agent执行</td>
+  <td>新M3重建、成员四独立算术、另一个实际审阅Agent及人工选择分别登记</td>
+  <td>独立问题实际发生；不扩大为成员本人审核、教师认可或最终签署</td>
+</tr>
+<tr>
+  <td>R8 信息窗口</td>
+  <td>11.12目标、旧桥未齐</td>
+  <td>新候选补股份、分红、9月底至11.12现金滚动；六份新增原件下载后SHA相符，价/权/股数匹配</td>
+  <td>候选窗口桥已核对；43天未披露流量及资产价值代理仍是条件，非11.12披露实绩</td>
+</tr>
+<tr>
+  <td>R9 分享和版本</td>
+  <td>Version4已清理</td>
+  <td>Version5继续排除PDF载荷、私人Session、签署与机器运行状态；主页面只运行新候选工具</td>
+  <td>原件全文需联网，活动入口与冻结历史原文区分；旧版原包和旧模型全部保留</td>
+</tr>
+</tbody>
+</table></div>
+<h2>本轮可继续与将来关口</h2>
+<p>按N1-C，本轮可以交付完整候选展示及对照，不等待指定主模型。若以后要求形成正式单一估值结论，需要本人和原负责人另行判断稳定支持、资源强度、员工/少数权利代理及资本成本适用性。当前未把这些未知项伪装为零，也不以校验通过等同经济假设真实。</p>
+<p><a href="协作深化/成员四/%E9%87%87%E7%94%A8%E4%B8%8E%E7%AB%A0%E8%8A%82%E6%98%A0%E5%B0%84Version5.md">完整采用映射</a> · <a href="协作深化/成员四/%E6%96%B0%E6%97%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E5%BC%82Version5.md">新旧模型差异</a> · <a href="协作深化/成员四/%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%BE%85%E9%80%89%E4%BA%8B%E9%A1%B9Version5.md">N1实际范围</a> · <a href="协作深化/成员四/%E4%BA%A4%E4%BB%98%E6%A3%80%E6%9F%A5Version5.md">交付检查</a></p>
+</section><section class="chapter"><h1>成员成果采用与章节映射 Version5</h1>
+<p>2026-11-30。成员一源63fc83d，成员二正式交付f570438；成员三源为用户本地ZIP（2026-11-29移交版），不存在可登记的成员三Git提交。以下是实际整合设计及验收对象，不以文件名相同决定覆盖。</p>
+<h2>D1-B完整采用</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>原成员二正文</th>
+  <th>本版位置</th>
+  <th>完整保留的实质内容</th>
+  <th>编辑处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>第03章_替换稿</td>
+  <td>第3章“主营毛利主要来自哪里”</td>
+  <td>平面现有62.45%/增量40.73%、管材其他增量51.68%、三维小基数、地区、四种分母及主营范围</td>
+  <td>保留全文段落，接既有结构图和增长表；标题导航同步</td>
+</tr>
+<tr>
+  <td>第04章_替换稿</td>
+  <td>第4章</td>
+  <td>2019—2025、2022毛利/费用/归属/现金压力、存货0.16当期与1.12同比、旧产品/合并范围、质保重列、2024—25利润归属</td>
+  <td>保留全部段落，首次CFO补中文；历史图及现金读法说明同步</td>
+</tr>
+<tr>
+  <td>第05章_替换稿</td>
+  <td>第5章</td>
+  <td>毛利额中点法、权重/组内百分点、硬件解释边界、570.16万元成本性质重分</td>
+  <td>保留全部段落；不将其他主营直接等同硬件，不改计算</td>
+</tr>
+<tr>
+  <td>第06章_替换稿</td>
+  <td>第6章</td>
+  <td>合并现金转换、直接法收付与其他付现、两期现金桥、折扣/货款、库存差额及低购建余量</td>
+  <td>保留全部段落；与第7章现金余量和第8章历史总结衔接</td>
+</tr>
+</tbody>
+</table></div>
+<p>四章没有实质删减或把Agent解释升级为事实。原图表占位由统一构建器插入，重复的旧章节整块退出活动正文，保留在Version4。图注核验以原十一文件中的正式说明和历史锚点为依据，存货柱用同比差额，不把现金桥与直接法叠加。原交接里403和本机路径仅留历史原记录，不写成当前上传状态。</p>
+<h2>成员三原第08章的映射</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>原小节/图表</th>
+  <th>本版采用位置</th>
+  <th>保留及重排理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>原8.1历史与起点</td>
+  <td>第9章，表9-1（原表8-1）</td>
+  <td>保留全部增长、费用、2026估计及身份说明；与第8章历史总结接续</td>
+</tr>
+<tr>
+  <td>原8.2企业现金桥</td>
+  <td>第9章，表9-2（原表8-2）</td>
+  <td>保留116.02/132.10/125.20范围、必要现金、税款和项目支付；图9-1移至此处解释现金路径</td>
+</tr>
+<tr>
+  <td>原8.3过渡与终值</td>
+  <td>第10章前段</td>
+  <td>保留4%支持、0.8资源、27.96%定义、时序及WACC；未把它当旧D2-A批准对象</td>
+</tr>
+<tr>
+  <td>原8.4普通股桥</td>
+  <td>第10章，表10-1（原表8-3）</td>
+  <td>保留全部资产、融资、少数、员工、认购款及股息权利，不只替换每股数字</td>
+</tr>
+<tr>
+  <td>原8.5情景、反推与敏感性</td>
+  <td>第10章，表10-2/10-3（原表8-4/8-5）、图10-1（原图8-2）</td>
+  <td>保留范围外增长根、场景无概率、末年投入同步等限定；2026剩余期不与完整年度混画</td>
+</tr>
+<tr>
+  <td>原8.6倍数、反方与跟踪</td>
+  <td>第11章，表11-1（原表8-6）</td>
+  <td>保留TTM/年度/FTM/PEG及完整反方、跟踪与候选立场；身份改为候选展示，未改数值</td>
+</tr>
+<tr>
+  <td>原主要来源、口径附录</td>
+  <td>候选来源区及候选模型原附录</td>
+  <td>页码、公开日、指纹可查；原“第08章”保留在交付源，不冒充共同报告章号</td>
+</tr>
+</tbody>
+</table></div>
+<p>原报告第8章历史总结另保留为第8章，按新候选范围更新过渡；旧9—11章及旧控件不在活动页面混用，而在固定历史Version4及新旧差异页查阅。成员三两图像素文件保留，主页面文件名/alt/图注重编号为9-1、10-1。六表与标题、目录及来源同步重编号。</p>
+<h2>历史输入对齐与合理边界</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>历史证据及定位</th>
+  <th>经营机制</th>
+  <th>新候选参数或公式位置（模型与底表/）</th>
+  <th>旧假设与本轮处理</th>
+  <th>新证据影响、价值及待定范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>成员二第3/5章；2025年报主营分场景</td>
+  <td>组合与组内毛利共同影响利润</td>
+  <td>公式/core/inputs.json五组收入成本；公式/core/build.py calculate</td>
+  <td>旧五组预测退出活动正文；完整保留成员三新候选参数</td>
+  <td>其他主营不等于硬件；Q3毛利约束2026起点。未由成员四调整，不能单独识别估值贡献</td>
+</tr>
+<tr>
+  <td>成员二第4/6章；2022压力和2025销管研</td>
+  <td>增长需要研发及服务，归母增速不等于经营改善</td>
+  <td>公式/core/inputs.json费用率；公式/core/build.py calculate</td>
+  <td>新候选分别预测费用，保留股权激励费用</td>
+  <td>历史费用不是永久固定比例依据；正文增加约束，参数不变，编辑本身估值影响0</td>
+</tr>
+<tr>
+  <td>成员二第6章；年报合同负债明细</td>
+  <td>返利已扣收入，现金按结算及负债变化处理</td>
+  <td>公式/core/build.py营运余额；公式/enterprise/build.py支持应收及U</td>
+  <td>不把折扣余额或其增量当新订单；新候选不搬旧48天代理</td>
+  <td>回款、库存与工资/税费共同约束现金。范围差35.70百万元未补入预测；仍有税种和其他余额代理</td>
+</tr>
+<tr>
+  <td>2025年报p213固定资产应付；历史购建和转固</td>
+  <td>资本应付要与现金购建配对，维护与扩张时序不同</td>
+  <td>公式/core/build.py购建/租赁；公式/enterprise/inputs.json余额分类</td>
+  <td>新候选区分经营/资本应付及既定项目付款</td>
+  <td>691.40百万元按55/45付款是研究安排，非不可撤销合同；维护独立预算仍缺，不将低购建永续</td>
+</tr>
+<tr>
+  <td>成员二利润归属说明；期中股数/股份及分红公告</td>
+  <td>合并现金须接少数及普通股权利</td>
+  <td>model.py；inputs.json shares/employee_claims/bridge_assumptions</td>
+  <td>旧288.73百万股改为新405.984426百万股及同权桥</td>
+  <td>数值桥见差异页；少数盈利资本化和员工权利仍是候选代理，未表示人工批准</td>
+</tr>
+<tr>
+  <td>成员一第7章工艺/接口/客户重选；历史毛利与投入</td>
+  <td>优势持续需要同规格净价、费用覆盖和资本效率支持</td>
+  <td>公式/dcf/inputs.json稳定支持/净资源强度；build.py过渡与稳定期</td>
+  <td>旧20%输入与新约27.96%派生输出分开，未用案例直接校准永久回报</td>
+  <td>原候选48.26；新增回报趋同诊断44.51；弱支持/重资源比较44.91。N1-C不指定新主模型，未来指定须另审</td>
+</tr>
+</tbody>
+</table></div>
+<p>上述路径是核查入口；完整字段定义以冻结inputs及附录为准。编辑与重排没有改变任何候选数值输入；新旧模型整体变化见独立差异及价值桥，不伪造逐参数可加总归因。</p>
+<p>成员三冻结的<code>成员二_历史锚点表.md</code>与正式f570438版本字节一致。共享2025年收入、成本、销管研、税附、购建、CFO和应付薪酬九项与历史原格逐项一致；五组经营框架区分其他主营和其他业务。新模型增加期中信息和权利资料，不能把其估计当成成员二历史披露，也不把旧20%输入和新27.96%输出互换。</p>
+<p>无新增因果删改；分章后将原“本章”指代改为“本候选”，避免把整个预测估值范围误指为某一个分章。新增术语/过渡用于说明主语、期间、范围和模型身份。财务输入或关键假设未由成员四自行修改。用户选择和技术复验分别记录，后续正式定稿仍需团队判断。</p>
+</section><section class="chapter"><h1>新旧模型差异与价值桥 Version5</h1>
+<p>执行日2026-11-30。旧模型为main0bf17e2及成员四Version4保留的年末条件模型；新模型来自<strong>用户提供的本地交付包</strong>，交接版日2026-11-29。原ZIP的SHA256为<code>cbff70231b327d47c16859e560e06595e9bd308743d5483f8c250434d4c9cf5b</code>。成员三交付没有编造Git提交或远端地址。</p>
+<h2>口径与模型差异</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>旧模型及D2-A的适用对象</th>
+  <th>成员三新模型候选</th>
+  <th>解释与采用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>信息与估值时点</td>
+  <td>2025年末财务、2026-04-10年报可得；回顾性条件值</td>
+  <td>2026-11-12上海收盘；采用已披露半年报、三季报及此前公告</td>
+  <td>两者不是同日估值修订，不能把差额全归于竞争变化</td>
+</tr>
+<tr>
+  <td>股数及权利</td>
+  <td>288,729,927股；年末状态</td>
+  <td>405,984,426股，包含10月28日登记427,083股；11.12含0.582元分红权</td>
+  <td>认购款9月底已收，不在10月重复加入；分红负债与同权受领权PV相抵</td>
+</tr>
+<tr>
+  <td>经营预测</td>
+  <td>2026—2035十年，五组增长、毛利及费用率条件</td>
+  <td>2026只计收盘后49天；2027—2031详细、2032—2036过渡、2037稳定首年</td>
+  <td>新稿用Q3约70.76%毛利率尺度约束Q4，不沿用旧全年目标隐含的90.19%</td>
+</tr>
+<tr>
+  <td>历史锚点</td>
+  <td>年报历史底表及代理天数</td>
+  <td>冻结成员二正式锚点；2025收入、成本、销管研、税附、购建、CFO、薪酬九项原数核对一致</td>
+  <td>冻结的成员二锚点MD与f570438正式交付字节一致；预测仍须论证，非历史自动推导</td>
+</tr>
+<tr>
+  <td>核心利润及支持</td>
+  <td>核心模型剥离其他/金融收益，政策支持另作敏感性</td>
+  <td>保留核心经营利润，再按可识别经常支持、银行费与税处理接全范围NOPAT</td>
+  <td>新稳定4%为适用前三组的支持强度条件，不是法定退税比例或全体收入4%</td>
+</tr>
+<tr>
+  <td>经营资本与现金</td>
+  <td>列明应收、存货、预付、全额应付及合同折扣/货款；范围不完整</td>
+  <td>区分经营/资本应付，补薪酬、税/VAT及其他经营余额U、支持应收、租赁资源及必要经营现金</td>
+  <td>新稿仍有35.70百万元历史CFO范围差及税种代理，未用差额补预测</td>
+</tr>
+<tr>
+  <td>项目与投入</td>
+  <td>折旧作为维护代理、收入增量/资本效率，后段以ROIC约束</td>
+  <td>既定剩余资本691.40百万元在2027/28按55/45付款，另计维护、租赁及项目外扩张</td>
+  <td>是研究付款安排，批准预算不等于不可撤销合同；不重复扣募集资金和项目支出</td>
+</tr>
+<tr>
+  <td>资本成本</td>
+  <td>基准WACC8.5%，研究条件</td>
+  <td>Rf1.5965%、中国ERP5.14%、经营资产beta1.33等推得8.432625095%</td>
+  <td>数值和原站已回核；行业迁移、时间陈旧及近零目标杠杆仍是假设，不称同日精确市场测量</td>
+</tr>
+<tr>
+  <td>稳定回报与终值</td>
+  <td>g2%、新增ROIC20%是设定再投资的输入；用户D2-A保留旧基准并突出反方</td>
+  <td>g2%；非租赁净资源/收入0.8、支持4%等推导含必要现金的新增回报27.95898%</td>
+  <td>新比率是下一年利润增量/上年净投入的模型输出，不是历史平均ROIC或项目IRR。旧D2-A不批准它</td>
+</tr>
+<tr>
+  <td>金融资产与少数</td>
+  <td>年末金融/长期股权账面桥、少数账面扣除</td>
+  <td>9月底加43天现金滚动；长期金融资产80%代理；少数取盈利资本化与账面较高者</td>
+  <td>交易/重估未披露部分有不变条件，不把账面代理叫公允价值</td>
+</tr>
+<tr>
+  <td>员工权利</td>
+  <td>固定普通股分母，未作相同的员工权利估值</td>
+  <td>过去服务对应未结算权利的期权型代理；未来SBC费用仍保留</td>
+  <td>非法律上已归属；不再同时全额稀释或将未收认购款提前加现金</td>
+</tr>
+<tr>
+  <td>每股与同日比较</td>
+  <td>基准85.085774元；没有同日市场比较</td>
+  <td>压力28.405467、基准48.257812、改善62.095096元；相对同权96.20为条件差额</td>
+  <td>新稿主模型及稳定组仍待另行采纳；价差不是预测股价跌幅</td>
+</tr>
+</tbody>
+</table></div>
+<p>资本成本复核来源：<a href="https://www.icbc.com.cn/page/1293941104567250944.html" data-requires-network="true">工行主站同页</a>、<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html" data-requires-network="true">Damodaran中国ERP</a>、<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/BetasGlobal.html" data-requires-network="true">全球行业beta</a>。原银行子域403，主站同编号页面可读，未改Rf；软件政策适用范围见<a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5204304/content.html" data-requires-network="true">财税2011年100号</a>。这些来源不证明永久支持4%或27.96%经济回报。</p>
+<h2>可以复算的数值桥</h2>
+<p>下表先隔离分母，再列经营价值与权益桥净差。它是一个<strong>指定顺序的算术桥</strong>，不是股本调整后的同日价格桥，也不是唯一的经营因果归因。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>步骤</th>
+  <th style="text-align:right">条件元/股</th>
+  <th style="text-align:right">本步差额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>旧年末普通股价值/旧股数</td>
+  <td style="text-align:right">85.085774</td>
+  <td style="text-align:right">—</td>
+</tr>
+<tr>
+  <td>保持旧权益总值，仅除新股数</td>
+  <td style="text-align:right">60.511704</td>
+  <td style="text-align:right">−24.574070</td>
+</tr>
+<tr>
+  <td>改用新经营价值、暂保留旧权益桥总额</td>
+  <td style="text-align:right">46.996931</td>
+  <td style="text-align:right">−13.514773</td>
+</tr>
+<tr>
+  <td>改用新权益桥及普通股权利</td>
+  <td style="text-align:right">48.257812</td>
+  <td style="text-align:right">＋1.260882</td>
+</tr>
+</tbody>
+</table></div>
+<p>经营价值差包含信息时点、收入利润路径、现金范围、项目投入、折现和终值的联合作用，不能无路径约定进一步精确拆成某个“WACC贡献”。认购、转增、分红和期间现金不能只通过换股数模拟。旧85.09与新48.26均未被倒调以相互贴近。</p>
+<h2>旧D2-A保留的历史反方</h2>
+<p>以下仅属于2025年末旧模型：WACC8.5%、g2%、旧股数及权益桥不变。按用户D2-A保留20%原基准，同时并列较低回报。它们不与11.12新候选作为同日价格比较，也没有写入新计算器。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>旧新增ROIC条件</th>
+  <th style="text-align:right">仅改终值（元/股）</th>
+  <th style="text-align:right">末三年投入及终值联动（元/股）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>20%原基准</td>
+  <td style="text-align:right">85.09</td>
+  <td style="text-align:right">85.09</td>
+</tr>
+<tr>
+  <td>12%较低回报</td>
+  <td style="text-align:right">82.20</td>
+  <td style="text-align:right">81.66</td>
+</tr>
+<tr>
+  <td>8.5%接近旧必要回报</td>
+  <td style="text-align:right">79.23</td>
+  <td style="text-align:right">78.14</td>
+</tr>
+</tbody>
+</table></div>
+<p>原复算与定义见<a href="https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/ca6b60bea09c6b913204850164f692c5d0a2a1db/docs/collaboration/members/lihuiyang/member4_readerVersion4/%E5%AF%B9%E5%BA%94%E6%88%90%E5%91%98%E6%A0%B8%E5%AF%B9%E5%8D%95Version4.md" data-requires-network="true">Version4固定核对单</a>。两列含义不同；均不是毛利、增长和周转同时恶化的完整竞争情景，也未给定发生概率。</p>
+<h2>新候选本轮实际独立复算</h2>
+<p>未导入主模型模块的独立公式复现：2027基准收入2,830.872035、核心EBIT1,167.675815、估值FCFF643.922553百万元；2037稳定FCFF1,174.699158；显性PV5,884.902171、终值PV8,039.306596、经营价值13,924.208767百万元。重建权益桥并独立估算员工权利后，基准每股48.257812元。</p>
+<p>将新增回报降至WACC时，同步增加2036支持稳定首年增长的再投资和终值首年投入，固定存量利润，复现44.508257元。它不是完整压力情景；压力情景还同时损害毛利、费用、周转和资本效率，结果28.41元。</p>
+<p>原移交核验程序已检查后在工作副本实际运行，核心结果复现；未拿包内旧回执替代。Windows重建出现CRLF及少数<code>erf</code>末位差，原包和原JSON未改；独立每股复算残差低于1e−9元，没有可见金额变化。核验脚本初次遗漏压力情景支持应收变化，经定位补齐后通过；此为本轮核验脚本修正，不伪称成员三模型错误。</p>
+<p><a href="协作深化/成员四/%E7%8B%AC%E7%AB%8B%E6%A0%B8%E9%AA%8C%E4%B8%8E%E7%89%88%E6%9C%AC%E6%A1%A5Version5.json">独立计算底稿</a> · <a href="协作深化/成员四/%E7%A8%B3%E5%AE%9A%E6%9D%A1%E4%BB%B6%E6%AF%94%E8%BE%83Version5.json">稳定条件比较</a></p>
+</section><section class="chapter"><h1>新模型主次与稳定条件：N1-C已确认</h1>
+<p>执行日2026-11-30；原D1-B、旧D2-A确认日2026-11-29，<strong>不再重问</strong>。本页只处理此前选项未覆盖的新模型采纳。个人理由尚未表达，不代写。</p>
+<h2>新问题N1：新框架与稳定组怎样成为主模型</h2>
+<p>位置为Version5第9—11章、首页候选结果、候选估值控件及最终综合判断。新模型已对齐11.12窗口并复现现金/权益/股数；用户已选择C，不指定新主模型，没有批准4%稳定支持、0.8净资源/收入及推导的27.96%新增回报。旧20%是另一范围中预设再投资的输入，不能自动替代新比率。以下保留当时提交的三个选项供追溯，不是再次待答问题。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>方案</th>
+  <th>采用含义</th>
+  <th>条件结果与影响</th>
+  <th>确认后动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A 接受新11.12框架及成员三稳定组为待团队审核的主候选</td>
+  <td>明确采用支持4%、净资源/收入0.8等条件，保留约27.96%为模型推导输出；突出回报趋同反方</td>
+  <td>基准48.26；回报降至WACC诊断44.51；压力/改善仍28.41/62.10。不是认可永久回报事实</td>
+  <td>将主候选身份写清并同步结论与控件，仍保留假设及团队关口</td>
+</tr>
+<tr>
+  <td>B 先请成员三以较弱支持和较重资源条件论证新基准</td>
+  <td>保留2027—2031及其余条件，仅将稳定支持改为2%、净资源/收入1.1，作为完整路径候选重算</td>
+  <td>条件比较约44.91，推导新增回报约20.62%；并非将27.96直接强设20%。这是本轮模型API条件试算，未被采纳</td>
+  <td>另版候选、重建过渡与终值、图表/敏感性/价格回代及正文，交原负责人解释再审</td>
+</tr>
+<tr>
+  <td>C 暂不指定新的主模型</td>
+  <td>Version5呈现已核验的成员三候选与全部对照；旧20%和旧D2-A留在独立历史记录</td>
+  <td>不产生新正式目标价，也不让85.09与48.26混用。D1-B整合、核验与版面可完成</td>
+  <td>待本人及成员三把稳定组依据和主次说明清楚后再转换状态</td>
+</tr>
+</tbody>
+</table></div>
+<p>支持A的依据是工艺和客户选择机制、历史经常支持及详细资源滚动；反方是支持适用范围、同规格净价、资源需求和长期超额回报尚未量化。B用业务支持和资本强度体现谨慎，而不是纯粹压低数字；这两个参数也缺精确校准。C保留研究边界，适合当前仅批准旧D2-A、尚未采纳新稳定组的状态。</p>
+<p>原提交建议为暂不指定主模型、保留C；实际选择记录见末段，没有把提出A视为已批准。各结果为人民币元/股、2026-11-12含权窗口，不是当日之后股价预测。</p>
+<p>计算约束：B固定原显性期与WACC/g，完整重算2032—2038资源/支持和权益桥；44.51则是固定存量利润、扩大新增投入的诊断，两者不能互称“压力值”。稳定支持完全取消且资源1.1的额外比较约43.81，仅作反方，不推荐其为已知事实。<a href="协作深化/成员四/%E6%96%B0%E6%97%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E5%BC%82Version5.md">模型差异与依据</a> · <a href="协作深化/成员四/%E7%A8%B3%E5%AE%9A%E6%9D%A1%E4%BB%B6%E6%AF%94%E8%BE%83Version5.json">条件比较底稿</a></p>
+<p>实际选择：<strong>N1-C已确认</strong>。确认日2026-11-30；本会话用户选择暂不指定新主模型，完整展示成员三候选与对照。本人未另述理由，不代写。A/B仍保留为未采纳的备选，C不是参数或正式报告批准。最终人工审核、教师认可和main合并：<strong>未发生</strong>。</p>
+</section><section class="chapter"><h1>Version5独立问题审阅</h1>
+<p>日期2026-11-30。执行者为另行运行的审阅Agent；只读原成员三交付、成员二四章、当前报告和计算公式，未修改模型或正文。审阅先读原件交付及当前稿，未以实施者的辩护为前提。本文提出问题、证据及建议；执行、关闭和最终复验由主Agent另行记录，不代表本人、团队或教师批准。</p>
+<p>路径基准：仓库根目录。当前正文为<code>报告留存处/柏楚电子证券投资分析报告11.30新版.md</code>；候选源为<code>docs/collaboration/members/lihuiyang/member4_readerVersion5/候选模型源/</code>。初读正文SHA-256为<code>203317e92a060da5c5fa56f25d84dbee9338af06c6f4e869fce2c96f9faf7ac2</code>；原交付模型JSON为<code>dd05bcf094091ec0ade3d643b8540352fc8b8743f3cac1f78dd06d9d315eb0c3</code>。审阅期间主Agent已按即时反馈修正文稿；以下分别记录初查与观察到的修正，避免将历史缺陷冒充当前仍存在。</p>
+<h2>需处理的问题</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>编号及严重程度</th>
+  <th>发现与证据位置</th>
+  <th>影响及是否阻断候选展示</th>
+  <th>建议与本审阅实际观察</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IR1 高：Markdown历史来源不完整</td>
+  <td>初读正文第1—8章使用E01—E17，但文末只附S1—S8；HTML有sources目录而Markdown没有。生成位置为exportVersion5.py拼接report尾部</td>
+  <td>Markdown单独阅读时不能沿标号找到历史披露，违反同版可追溯要求；需修好再交付</td>
+  <td>将同版历史来源、页码、定位和M1采用入口纳入Markdown，并把E编号变为有效锚点链接。本Agent收到修正后重新读取，已观察到E01—E17的17个id及正文链接；全量活动链接、离线及干净重建仍由主Agent实际复验</td>
+</tr>
+<tr>
+  <td>IR2 中：第7章旧NOPAT/FCFF定义与新候选混读</td>
+  <td>初稿约249—255行仍写“第四轮核心EBIT”“第四轮FCFF”和从核心EBIT扣税取NOPAT；第9章全范围NOPAT已包括支持和银行费用</td>
+  <td>会使非专业读者把历史核心利润和新候选NOPAT直接混用；应修正文义，不能据此擅改参数</td>
+  <td>明确旧核心利润只用于历史对账，并衔接第9章支持、银行费、税款、资本和必要现金。复读已看到上述范围说明及“历史CFO不能替代预测FCFF”，不再要求数值修正</td>
+</tr>
+<tr>
+  <td>IR3 低：D&amp;A首次出现缺解释</td>
+  <td>第9章经营费用段首次出现“销售、管理及研发剔D&amp;A后的预算”；图表脚注后续多次使用D&amp;A</td>
+  <td>影响本轮关键术语可读性；不是估值计算错误，可直接编辑</td>
+  <td>在首次出现处写“剔折旧摊销（D&amp;A）后的预算”，其余沿用缩写。无需修改原候选冻结输入或反向改写原始交接档案；主Agent同步MD/HTML后复验</td>
+</tr>
+<tr>
+  <td>IR4 低：活动正文审核身份仍可更明确</td>
+  <td>第7章“本文沿已审财务表处理”“已审2025年财务基线”；来源区“沿已审第二轮材料”</td>
+  <td>虽有全版待审说明，但局部“已审”可能被误读为本轮学生或团队已核验；不构成新的研究采纳意见</td>
+  <td>活动正文改成“历史底表”“2025年财务基线”或明确历史Agent核验身份。历史审核和原交接保留原文，不能代替真实记录。建议主Agent在最后检索中关闭</td>
+</tr>
+</tbody>
+</table></div>
+<p>IR1、IR2在初查时应阻止将当时稿称为“已完成交付”；已观察到定向修正。本文没有替代主Agent对最终生成物、打包物和当前提交版本的复验。</p>
+<h2>独立抽算与采用覆盖观察</h2>
+<p>没有导入候选model.py，也没有使用实施者的独立核验程序作为结果来源；本Agent用Decimal及NormalDist另写只读抽算，核对以下关系。基准2027收入由五组2026起点及增长率计算为2,830.8720345491百万元；核心现金与支持、ΔU、银行费、必要现金桥接得到估值FCFF643.9225529888百万元。压力、改善分别为194.7104519790、760.6500824835百万元。这里仍以候选明细中的核心现金等项目为部分输入，不冒充逐项原年报审核。</p>
+<p>WACC由Rf、再杠杆beta、ERP、债务权重和税盾公式重算。11条估值后现金按实际剩余49天及完整年度折现；基准显性现值5,884.9021713039、终值现值8,039.3065961613百万元。按<code>(NOPAT2037−NOPAT2036)/(NOPAT2036−FCFF2036)</code>核对含必要现金的新增回报为27.9589757933%，与候选一致；2037现金只进入终值，未重复加一笔现值。</p>
+<p>用普通股资产/债务桥及独立NormalDist期权公式反解每股，得到基准48.257812392854945、压力28.40546737296596、改善62.09509594550511元，与原候选差均小于1e−9元。基准少数股东盈利资本化算术已另核；压力/改善少数权利沿候选输入，未独立估得子公司公允价值。算术匹配不能证明输入是真实永久经济条件。</p>
+<p>成员三原章经“本章→本候选”、六表两图重编号和分章后的42个实质文本/表块均在当前正文找到，无实质遗漏。成员二第3—6章29个实质段落经Markdown语义提取、CFO中文展开和引文链接规范化后均在相应章节找到。此检查支持完整采用范围，不能代替逐格确认事实。N1-C身份在首页、第9—11章及工具说明中可见，旧20%与新派生27.96%未被当成同一个已批准条件。</p>
+<h2>可明示保留的研究局限</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>局限及证据位置</th>
+  <th>最强替代解释与影响</th>
+  <th>对候选待审交付的建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>稳定4%支持、净资源/收入0.8及27.96%；原第8.3/现第10章、dcf inputs</td>
+  <td>长期高毛利可能来自费用化研发和工艺复用，资本少未必投入不足；反之新业务可能更耗资源、支持资格也会收窄。两方向均有合理解释，派生比率不是独立证明</td>
+  <td>原第8.6/现第11章已有最强反方、44.51趋同诊断及跟踪指标；N1-C不指定主模型，故不阻断候选展示。正式主模型仍须用户及负责人另审</td>
+</tr>
+<tr>
+  <td>9月底至11.12的43天现金滚动；model.py asof_bridge与口径附录A</td>
+  <td>未披露交易、重估、税种和余额为条件代理；零交易不等于查到没有交易。现金占股权桥重要，应保留估计身份</td>
+  <td>当前正文明确“非11.12实绩”，未把FCFF直接充当现金余额，也未重复加认购款/募集余额。取得10—11月流水和税种明细后更新，不阻断已标条件的展示</td>
+</tr>
+<tr>
+  <td>原口径附录B的少数、员工、非流动金融资产代理</td>
+  <td>分主体利润、逐批服务/失效及处置价值不足，不能将资本化或期权型代理称已核实公平价值</td>
+  <td>原附录已给少数账面及金融资产账面替代影响；维持代理身份。不要把本次技术检查升级为人为确认</td>
+</tr>
+<tr>
+  <td>新候选35.70百万元历史CFO范围差及净税6.89；第9章与enterprise历史桥</td>
+  <td>税和其他余额分类仍可能改变现金时点，现有来源不足以唯一分拆</td>
+  <td>未把差额补入预测；继续明示范围。若用于正式单一估值结论，需原负责人补证或给条件范围</td>
+</tr>
+<tr>
+  <td>ERP及全球行业beta历史研究口径；市场资料摘录</td>
+  <td>2026年1月资料有陈旧性、跨市场迁移和行业范围问题；低杠杆与工业硬件风险不能因稳定期消失</td>
+  <td>正文已披露局限和WACC/g敏感性，不伪称同日精确测量。本审阅未重新访问网站，不替来源核验作新背书</td>
+</tr>
+</tbody>
+</table></div>
+<h2>未覆盖范围</h2>
+<p>本审阅未重新下载全部原件、逐页人工审核年报，未作法律归属鉴定，未实际启动浏览器检查1440/390/320像素、ZIP独立解压或远端发布。未检查其他公司全仓回归。以上应依据主Agent本轮真实回执和后续团队判断，不能从本报告推定通过。</p>
+</section><section class="chapter"><h1>Version5修改前后与问题复验</h1>
+<p>2026-11-30，成员四主Agent执行。独立审阅者只提问题，没有修改模型；实际发现见<a href="协作深化/成员四/%E7%8B%AC%E7%AB%8B%E5%AE%A1%E9%98%85%E9%97%AE%E9%A2%98Version5.md">独立审阅问题</a>。本表记录执行和技术复验，不是用户批准研究事实。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+  <th>事项</th>
+  <th>修改前</th>
+  <th>实际修改及依据</th>
+  <th>复验及状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IR1 历史来源</td>
+  <td>Markdown只有新S目录，E01—E17裸标号不能独立追溯</td>
+  <td>同版历史来源表、页码和底表入口进入Markdown；E引文链接化，保留范围标注</td>
+  <td>静态验收检查活动文件与跨文件/本页锚点；17个历史来源id存在。已关闭编辑问题</td>
+</tr>
+<tr>
+  <td>IR2 利润到现金</td>
+  <td>第7章沿旧第四轮NOPAT叙述，易与新含支持NOPAT混读</td>
+  <td>保留旧10.39亿元历史利润桥身份；新现金解释接支持、银行费、条件税及资本/经营/必要现金变化</td>
+  <td>同源MD/HTML段落比对通过；未改任何候选数值或历史原数。已关闭</td>
+</tr>
+<tr>
+  <td>IR3 首次术语</td>
+  <td>D&amp;A首次在第9章预算段出现，没有展开</td>
+  <td>第9章预算之前解释折旧摊销（D&amp;A）；另补CAD/CAM/NC中文，在首次使用解释CFO/EBIT等</td>
+  <td>当前正文及HTML均含首次解释；保留原交付档案原文。已关闭</td>
+</tr>
+<tr>
+  <td>IR4 审核身份</td>
+  <td>活动正文“已审”可误读为本轮人工审核</td>
+  <td>改为历史财务表、2025财务基线和历史第二轮材料；历史交接不改</td>
+  <td>正文定向检索及重建比对；没有伪记人工核验、教师批准或最终签署。已关闭编辑问题</td>
+</tr>
+<tr>
+  <td>手机表格</td>
+  <td>新吸收的完整成员二表格使390像素页宽达到532</td>
+  <td>生成源给表格独立滚动区域，并给长指纹换行；补滑动和大图阅读提示</td>
+  <td>正文与审阅页1440/390/320均无页面横向溢出；表格保留完整数值。已关闭</td>
+</tr>
+<tr>
+  <td>D1-B完整范围</td>
+  <td>Version4只纳关键解释，仍待范围选择</td>
+  <td>四章全部实质段落/表格与图注衔接落位，旧重复章退出活动正文</td>
+  <td>29段成员二全文语义对照；独立审阅同时确认成员三42个实质文本/表块未遗漏。采用范围已落实，事实逐格人工审核仍未发生</td>
+</tr>
+<tr>
+  <td>D2-A/N1-C分界</td>
+  <td>旧20%与新约27.96%易被视为同一批准</td>
+  <td>旧20%及12%/8.5%反方单独历史展示；新三情景和局部工具均为候选，不指定新主模型</td>
+  <td>控件复现28.41/48.26/62.10及44.51诊断，15格敏感性吻合；旧计算器不在活动页面调用。选择已落实</td>
+</tr>
+</tbody>
+</table></div>
+<p>本轮首次核验脚本曾遗漏压力情景支持应收变化，已回查并修正核验脚本；不是成员三模型错误。新增JS控件用正态分布数值近似，与候选每股差小于1e−6元；独立Decimal/NormalDist复算差小于1e−9元，均无可见金额变化。</p>
+<p>本版相较Version4的实质数值变化来自换用另行展示的11.12成员三候选体系，而不是成员四改参数或倒调目标价。旧85.09与新48.26的时点、股数、范围、经营价值及权益净差见<a href="协作深化/成员四/%E6%96%B0%E6%97%A7%E6%A8%A1%E5%9E%8B%E5%B7%AE%E5%BC%82Version5.md">模型差异及算术桥</a>。候选新增回报是资源预算推导输出，旧20%是不同范围输入，不能互换。</p>
+<p>研究局限仍明示：43天现金滚动、稳定支持/资源、税种及余额、金融资产/少数/员工权利代理，真实续购、同规格净价、维护付款与硬件数量差。N1-C允许完整候选待审展示；这些未被技术校验变成事实，正式单一主模型及报告采纳留待本人、原负责人和团队判断。</p>
+</section><section class="chapter"><h1>成员四整合检查 Version5</h1>
+<p>版本日2026-11-30。D1-B及旧D2-A确认日2026-11-29；N1-C确认日2026-11-30。主Agent执行整合、另一个审阅Agent独立提问并作限定抽算，实际问题及修正分别留档；均未登记最终人工批准。</p>
+<p>本轮在原包不变、58个移交哈希全部匹配的基础上，检查脚本后于工作副本运行完整重建及交付方核验；另写独立公式核验2027经营/现金、稳定期投入、终值、权益和员工权利，并复现约44.51诊断。六份新定期/权利/募资原件的下载SHA匹配；成员二冻结锚点及九项共享历史原数匹配。原包定位问题已关闭，不再因缺少GitHub链接阻断本地整合。</p>
+<p>D1-B按四章完整底稿落实；旧D2-A只留在历史旧模型中，较低回报反方比较仍可查；新模型和局部控件按N1-C完整展示为候选、没有指定新的主模型。目录、六表两图、章节过渡、首页及候选结论同步。来源全文与原始记录的本地/联网边界说明保留。</p>
+<p>验收以当前生成物和独立解压包实际执行的回执为准，原始浏览器日志、图像及运行状态保存在忽略目录。公开检查覆盖1440/390/320、活动本地链接与锚点、图像、年份切换、候选情景、WACC/g和新增回报诊断、恢复与无效参数保护，以及同版MD/HTML和统一重建。原候选冻结输入的历史MD按原字节保存，其相对链接不是活动文档入口。</p>
+<p>实际单体验收：11章、14张图全部加载；110个正文段落同版比对、成员二29段完整采用；公开来源28个唯一地址可访问。三候选局部复算、44.51诊断、15格敏感性、年份切换、恢复及无效输入清空均通过。审阅者从原交付另查42个成员三实质文本/表块及29个成员二段落，无实质遗漏；四项编辑问题已分别修正，未要求改候选数字。详见<a href="协作深化/成员四/%E7%8B%AC%E7%AB%8B%E5%AE%A1%E9%98%85%E9%97%AE%E9%A2%98Version5.md">独立问题</a>及<a href="协作深化/成员四/%E4%BF%AE%E6%AD%A3%E4%B8%8E%E5%A4%8D%E9%AA%8CVersion5.md">修正与复验</a>。</p>
+<p>干净副本仅复制本轮生成源和安装依赖，未复制交付输出或原件PDF；首次按官方地址恢复两份原件并核对指纹后完整重建。100个交付文件（含Markdown与ZIP）逐字节一致。离线包99项独立安全解压后，在断网浏览器重新验收；当前目录、干净生成目录、独立解压目录三处的正文和审阅页均通过1440/390/320像素，图像14/14、锚点及链接、年份切换、三候选/诊断/15格敏感性和输入保护。ZIP只含阅读及复算资料，无PDF或原包载荷。原始截图、结果和ZIP指纹留在本机忽略目录，不把机器运行状态放入团队仓库。</p>
+<p>本轮复算不等于逐页人工核验全部原数，候选派生新增回报不等于真实永久ROIC。43天现金滚动、经营支持、最低现金、净税款、其他负债、员工及少数权利仍有估值代理；硬件数量差、维护预算和真实客户续购待进一步证据。N1-C已作答，不再列为用户欠缺确认，但正式指定主模型仍留给后续团队判断。</p>
+<p>既有三项全仓回归在原基线即不一致（安琪历史、valuation归档、US/model.json），前轮干净基线已复现；2026-11-30本轮实际再跑仍为同样三处失败。本轮没有改动它们，也不宣称全仓通过。交付仅为成员四议题分支候选整合，不合并main或发布正式报告。</p>
+</section></main></html>
+<section><h2>晚新版新增原页与核验</h2><input id="eveningSourceFilter" placeholder="筛选E编号、页码或主题"><ul id="eveningSources"><li><a href="index.html#E09">E09 2023 p105—106、184；2024 p112—113、153、205</a></li><li><a href="index.html#E10">E10 2025 p125—126、222—224、236</a></li><li><a href="index.html#E13">E13 2022 p106—108、182—183；2024 p116—117、213—214；2025 p129—131、228—230</a></li><li><a href="index.html#E14">E14 2024 p108—109、185；2025 p121—122、188、202</a></li></ul><p><a href="晚新版复核/11章收束验收表.md">11章结论</a> · <a href="晚新版复核/归档路径导航.md">归档路径导航</a> · <a href="晚新版复核/估值三级核查.md">估值核查</a></p></section><script>document.getElementById("eveningSourceFilter").oninput=function(){document.querySelectorAll("#eveningSources li").forEach(x=>x.hidden=!x.textContent.includes(this.value))}</script></body>

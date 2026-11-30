@@ -1,0 +1,569 @@
+{
+  "schema": "bochu-core-2027-2031-base-v1",
+  "cutoff": "2026-11-12T15:00:00+08:00",
+  "actor": "Codex Agent研究候选；2026季度参数由用户暂采用，非核实结果",
+  "write_scope": "仅本子目录",
+  "sources": {
+    "FY25": {
+      "path": "companies/688188_柏楚电子/sources/raw/01_年报/2026-04-10_2025年年度报告_1225091045.pdf",
+      "sha256": "e12688b3c2e80e63fae0008983426c644a0ca5bc0da6bed30f9b45f635ecfed2",
+      "disclosed_at": "2026-04-10"
+    },
+    "Q326": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-10-27_2026年第三季度报告_1225622322.pdf",
+      "sha256": "33f3c5e4de011f9858e98a1034e672104e0435fda3bdeec651a04c83fd6887ef",
+      "disclosed_at": "2026-10-27"
+    },
+    "H126": {
+      "path": "companies/688188_柏楚电子/sources/raw/02_定期报告与经营数据/2026-08-18_2026年半年度报告_1225477071.pdf",
+      "sha256": "caa94577eda863f238933d192305884ec05c01cf6aad7a2ba89fe96ef8259eb1",
+      "disclosed_at": "2026-08-18"
+    },
+    "funds": {
+      "path": "companies/688188_柏楚电子/sources/raw/06_融资投资与项目/2026-08-18_关于公司2026年上半年募集资金存放、管理与实际使用情况的专项报告_1225477139.pdf",
+      "sha256": "9d4a59ec7a7b78fa5857d9ebc10f10b82ea3fbe38c48517f6cb106a36a7cbf3b",
+      "disclosed_at": "2026-08-18"
+    },
+    "member2": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/成员二/成员三_历史锚点表.md",
+      "sha256": "eca08f529cd5e7beed7479cc3cfcfd2697fae99ecb842f742448926148b520bf",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "member1": {
+      "path": "Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2-codex-bochu-member2-historical-financials/报告留存处/柏楚电子证券投资图册11.26新版/协作深化/成员一/可合并章节.md",
+      "sha256": "5a6caf3c3a497c42c98069a16c803713f365db6fbb8bdaaadcbe0e23fb1cdfbd",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "contract": {
+      "path": "投资学相关资料/课程课件/lec05任务合同04_贵州茅台渠道改革与FCFF估值_Agent执行版.md",
+      "sha256": "b622e53775fc88d8db5a71430777e281f024294f4453046ec2c5f1e81335fd7a",
+      "disclosed_at": null,
+      "identity": "派生研究或方法；事实可获日回到原件"
+    },
+    "base_inputs": {
+      "path": "柏楚预测与现金流工作台/候选_20261112/inputs.json",
+      "sha256": "0432639338fdf2dacdabf3b836ed575533817a08ba488e21d63e2f3f614ee076",
+      "disclosed_at": null,
+      "identity": "用户暂采用的2026条件起点；并非实绩或人工核实"
+    },
+    "base_results": {
+      "path": "柏楚预测与现金流工作台/候选_20261112/results.json",
+      "sha256": "cf5fcd7b0ef986acfb1cdbe64ceb05d91619b214c4fce45602289f2a77000c92",
+      "disclosed_at": null,
+      "identity": "用户暂采用的2026条件起点；并非实绩或人工核实"
+    },
+    "project_plan": {
+      "path": "companies/688188_柏楚电子/sources/raw/06_融资投资与项目/2026-01-01_关于变更募集资金投资项目投资规模并结项暨新增募集资金投资项目和永久补充流动资金的公告_1224913692.pdf",
+      "sha256": "b7affa0ee85bf0218b53cf0f6eed7c4f8c182057019c69815e89ef18e9c5a70b",
+      "disclosed_at": "2026-01-01",
+      "source_id": "688188-4ebc7aab3853691b",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2026-01-01/1224913692.PDF"
+    }
+  },
+  "years": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "assumptions": {
+    "group_growth": {
+      "value": [
+        [
+          ".07",
+          ".06",
+          ".05",
+          ".04",
+          ".03"
+        ],
+        [
+          ".14",
+          ".12",
+          ".10",
+          ".08",
+          ".07"
+        ],
+        [
+          ".16",
+          ".14",
+          ".12",
+          ".10",
+          ".08"
+        ],
+        [
+          ".20",
+          ".18",
+          ".15",
+          ".12",
+          ".10"
+        ],
+        [
+          ".05",
+          ".05",
+          ".04",
+          ".03",
+          ".03"
+        ]
+      ],
+      "meaning": "五组2027—2031收入同比；净收入口径",
+      "reason": "平面成熟且替代可行，增长逐步放缓；管材有较强H1增长但接受回落；三维小基数不外推2025高增速；其他主营保留扩张但不称纯硬件或纯焊接；其他业务缺拆分，仅低增。均为人工幅度、无可靠量价拆分。",
+      "source_positions": [
+        "member1:M1-03/09/15/18",
+        "member2:平面/管材/三维/其他场景",
+        "H126:p172",
+        "Q326:p1,8"
+      ],
+      "revision_condition": "同机型采购留用、扣返净价、验收、订单及分组收入改变；其他主营构成明确后重估",
+      "identity": "研究假设；非披露预测"
+    },
+    "pre_da_gm_offsets": {
+      "value": [
+        [
+          "-.005",
+          "-.010",
+          "-.010",
+          "-.015",
+          "-.015"
+        ],
+        [
+          "-.010",
+          "-.015",
+          "-.020",
+          "-.020",
+          "-.020"
+        ],
+        [
+          "-.015",
+          "-.020",
+          "-.015",
+          "-.010",
+          "-.005"
+        ],
+        [
+          "-.015",
+          "-.015",
+          "-.010",
+          "-.005",
+          "0"
+        ],
+        [
+          "-.010",
+          "-.015",
+          "-.020",
+          "-.020",
+          "-.020"
+        ]
+      ],
+      "meaning": "相对2026每组剔除分配D&A后的毛利率的累计变化，绝对百分点；不是年度连续相加",
+      "reason": "接受较低毛利结构持续全期；平面/管材面临规格、让利与替代压力，其他主营先承受导入成本，后期仅回到2026底座；不恢复旧版52.64%等毛利。项目折旧另明确加回成本，所以实际毛利率由公式算出。",
+      "source_positions": [
+        "member1:M1-09/18",
+        "member2:毛利组内/结构分解",
+        "H126:p172",
+        "Q326:p8"
+      ],
+      "revision_condition": "同规格净价、返利、成本和服务责任确认压力消退或更强；不得用销量比代替配套率",
+      "identity": "研究假设；非披露预测"
+    },
+    "sales_ex_da_growth": {
+      "value": [
+        ".13",
+        ".12",
+        ".10",
+        ".09",
+        ".08"
+      ],
+      "meaning": "不含D&A的销售费用年度增长",
+      "reason": "新场景销售与现场服务增加，费用增长略快于收入；无自动规模收益",
+      "source_positions": [
+        "member1:现场支持/质保责任",
+        "FY25:p222",
+        "H126:p147"
+      ],
+      "revision_condition": "销售人员、售后工单、渠道及质保成本改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "admin_ex_da_growth": {
+      "value": [
+        ".08",
+        ".07",
+        ".06",
+        ".05",
+        ".04"
+      ],
+      "meaning": "不含D&A的管理费用年度增长",
+      "reason": "组织费用增长低于收入，但新资产D&A另外计入管理费用，不能藏掉建设成本",
+      "source_positions": [
+        "FY25:p223",
+        "project_plan:p12—14"
+      ],
+      "revision_condition": "人员、设施、物业和折旧实际归属改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "rd_ex_da_growth": {
+      "value": [
+        ".12",
+        ".11",
+        ".09",
+        ".08",
+        ".07"
+      ],
+      "meaning": "不含D&A的研发费用年度增长",
+      "reason": "前两年新项目投入较多，后期仍需维护和迭代；项目研发预算为该费用的子集，不另扣资本开支",
+      "source_positions": [
+        "member1:工艺复用与新工序验收",
+        "FY25:p223",
+        "project_plan:p14,19"
+      ],
+      "revision_condition": "项目研发、人力与股份支付预算变化或验收不顺",
+      "identity": "研究假设；非披露预测"
+    },
+    "da_allocation": {
+      "value": "derive_FY25_visible_fees_then_residual_to_cost",
+      "meaning": "总D&A在成本、销管研间的预测分配键",
+      "reason": "用2025费用附注可见D&A与综合D&A建立分配代理，余项作为成本分配代理；不是已识别产品折旧。未来在剔除D&A的成本/费用上只加一次预测D&A，再在FCFF加回一次。",
+      "source_positions": [
+        "FY25:p222—223,229"
+      ],
+      "revision_condition": "取得项目资产及费用归属后重分配，必须保持总费用与FCFF重分类一致",
+      "identity": "研究假设；非披露预测"
+    },
+    "cash_tax_rates": {
+      "value": [
+        ".13",
+        ".14",
+        ".145",
+        ".15",
+        ".15"
+      ],
+      "meaning": "逐年核心经营所得税费用及现金税近似率",
+      "reason": "2026母公司10%与部分高新优惠并不保证所有主体长期适用；没有把2027以后优惠自动延续到全集团，以13%向15%正常化作条件研究，不声称法定税率或已获续期。",
+      "source_positions": [
+        "H126:p105",
+        "FY25:p167"
+      ],
+      "revision_condition": "主体应税利润、续认、递延税和付款资料支持不同混合税率或现金税",
+      "identity": "研究假设；非披露预测"
+    },
+    "ar_days": {
+      "value": [
+        "50",
+        "52",
+        "52",
+        "52",
+        "52"
+      ],
+      "meaning": "年末净应收组合/全年净收入×365",
+      "reason": "较2026的48天轻微延长，承担新业务客户账期压力；非平均DSO、非合同账期。损失率另保留且不机械加回。",
+      "source_positions": [
+        "member1:结算与让利",
+        "member2:应收口径",
+        "H126:p109—110"
+      ],
+      "revision_condition": "账龄、票据贴现、含税赊销或实际回款改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "inventory_days": {
+      "value": [
+        "215",
+        "215",
+        "210",
+        "205",
+        "205"
+      ],
+      "meaning": "年末存货/全年成本×365",
+      "reason": "新场景备货和项目导入前两年不去库，后期缓慢改善但不回到旧185天。",
+      "source_positions": [
+        "member2:库存与数量滚动缺口",
+        "H126:p22",
+        "Q326:p6"
+      ],
+      "revision_condition": "库龄、订单、品类和减值、物料复用支持不同占款",
+      "identity": "研究假设；非披露预测"
+    },
+    "ap_days": {
+      "value": [
+        "60",
+        "60",
+        "58",
+        "58",
+        "58"
+      ],
+      "meaning": "经营应付/全年成本×365，剔资本款",
+      "reason": "不假设供应商无限承担扩张资金，后期略缩短结算；工程和固定资产应付另列。",
+      "source_positions": [
+        "H126:p138,141",
+        "member2:应付范围"
+      ],
+      "revision_condition": "供应商账期或融资票据用途改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "payroll_rule": {
+      "value": "scale_by_three_fees_ex_da",
+      "meaning": "薪酬计提预算随销管研剔D&A费用规模增长；年末薪酬/计提预算维持2026条件比率",
+      "reason": "2025附注本期增加524.17511964为工资预算锚点，按费用规模估计2026；承接211.919122年末应付。支付=期初应付+本期计提-期末应付。费用规模含非工资成分，仅是工资估计代理。",
+      "source_positions": [
+        "FY25:p214",
+        "member2:费用与现金桥",
+        "base_results:年末wage"
+      ],
+      "revision_condition": "取得人数、工资、奖金及支付计划；股份支付权重变化需校正",
+      "identity": "研究假设；非披露预测"
+    },
+    "maintenance_multiple": {
+      "value": "1.10",
+      "meaning": "现金维护投入/上年非租赁D&A",
+      "reason": "折旧不是更新预算；取1.1作为更新价格、资源替换及设备老化的条件成本，租赁单列，不与综合D&A维护重复。",
+      "source_positions": [
+        "member2:购建、转固线索",
+        "FY25:p198—203",
+        "contract:A7"
+      ],
+      "revision_condition": "设备清单、更新预算和维护费用归属改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "capital_efficiency": {
+      "value": "3",
+      "meaning": "新增收入/增长净固定资本代理；不含NWC",
+      "reason": "保留3仅为缺项目以外资本计划时的研究效率工具；增长固定投入取项目资本付款与收入增量/3两者较大，不把两套扩张估计相加。项目2028完成，2027—28增长仍依赖既有能力，付款不等于产能验证。",
+      "source_positions": [
+        "project_plan:p12,14,19",
+        "funds:p32,35,38,41",
+        "member2:历史资产和投入"
+      ],
+      "revision_condition": "产能利用率、设备新增、建设进度和订单显示现有能力或预算不足",
+      "identity": "研究假设；非披露预测"
+    },
+    "project_2026_allocation": {
+      "value": "0.25",
+      "meaning": "2026资本购置新增（付现加资本应付净变动）的25%归新项目，其余归现有资产",
+      "reason": "未取得2026新项目资本支出细分；25%是明确分配假设，不是原披露。把这部分从项目总建设预算中扣除以免2027再次支付；2026全部候选金额保持原样。",
+      "source_positions": [
+        "base_results:cash_capex与资本应付",
+        "funds:p9—10,32,35"
+      ],
+      "revision_condition": "取得2026各项目资产及付款细分；分配不改变2026总现金但影响剩余预算",
+      "identity": "研究假设；非披露预测"
+    },
+    "project_payment_weights": {
+      "value": [
+        ".55",
+        ".45",
+        "0",
+        "0",
+        "0"
+      ],
+      "meaning": "2026剩余建设投资于2027/2028付款比例",
+      "reason": "原件给2026—28建设期，没有年度付款表；2026低投入后，55/45作为补进度的候选计划，非已披露付款承诺；2029起完整计折旧。",
+      "source_positions": [
+        "project_plan:p12,14,19",
+        "funds:p38,41"
+      ],
+      "revision_condition": "合同、土地、验收、付款或延期消息",
+      "identity": "研究假设；非披露预测"
+    },
+    "project_asset_lives": {
+      "value": {
+        "land": "50",
+        "buildings_and_related": "20",
+        "equipment": "5",
+        "software": "5"
+      },
+      "meaning": "建设预算分资产类折旧摊销年限代理",
+      "reason": "预算可识别土地、建筑、设备和软件，其他建设费用及预备费暂并建筑相关；未证明每项实际资本化及寿命，全部2028年底可用、2029起计提。",
+      "source_positions": [
+        "project_plan:p12,14,19"
+      ],
+      "revision_condition": "资产登记、竣工结算、资本化和投产节点改变",
+      "identity": "研究假设；非披露预测"
+    },
+    "legacy_da_runoff": {
+      "value": ".05",
+      "meaning": "2026存量非租赁D&A每年衰减5%",
+      "reason": "缺完整资产到期清单，避免旧折旧永久不退且新增维护折旧叠加；存量账面资产另滚动，非实际报废比例。",
+      "source_positions": [
+        "FY25:p198—203",
+        "member2:固定资产与转固"
+      ],
+      "revision_condition": "资产年龄和寿命明细",
+      "identity": "研究假设；非披露预测"
+    },
+    "other_asset_life": {
+      "value": "8",
+      "meaning": "维护及非项目增长资产按8年、首年半年度折旧",
+      "reason": "混合设备和改造寿命代理；建设预算项目另用分资产类寿命，避免全按短寿命或永不折旧。",
+      "source_positions": [
+        "FY25:固定资产政策",
+        "contract:A7"
+      ],
+      "revision_condition": "设备明细及实际启用时间",
+      "identity": "研究假设；非披露预测"
+    },
+    "lease_life": {
+      "value": "3",
+      "meaning": "存量使用权净额/3计摊销；新增资源=摊销替换+收入增量×2026使用权净额/收入",
+      "reason": "延续资本化方法并承担资源替换与扩张；非现金租赁融资必须在后续债务桥配套，不整笔重复扣本息。",
+      "source_positions": [
+        "base_results:租赁",
+        "H126:p143,153",
+        "Q326:p6"
+      ],
+      "revision_condition": "租约期限、租金、续租和新资源计划",
+      "identity": "研究假设；非披露预测"
+    },
+    "operating_support": {
+      "value": "exclude_from_numeric_baseline",
+      "meaning": "软件增值税退税及其他经营支持单列待估，不进入本条核心FCFF",
+      "reason": "H126确认政策继续适用，但场景收入混合软硬件、缺合格软件税基、进项分摊、应收退税和现金日程；“收到税费返还”及经常政府补助剩余都不等于精确软件退税。明确排除而非断言未来为零，以保持2026剩余116.02同一核心范围。",
+      "source_positions": [
+        "H126:p105,148,161",
+        "FY25:p129,167,224,228",
+        "Q326:p11"
+      ],
+      "revision_condition": "取得软件税基/税负/资格和回款明细后单列现金支持及其税、占款，不能同时冲成本或收入再加现金",
+      "identity": "研究假设；非披露预测"
+    },
+    "other_nwc": {
+      "value": "carry_2026_ratios_and_constant_capital_payables",
+      "meaning": "预付按2025成本比；其他应收、其他经营应付按2026收入比；折扣和货款按2025收入比分列；资本应付固定",
+      "reason": "延续已识别范围代理，不扩充未核其他税项为零。未覆盖净余额U另列；工资、合同负债进入NWC后不再单独扣付款或加预收收益。",
+      "source_positions": [
+        "base_inputs",
+        "base_results",
+        "member2:合同负债及现金桥"
+      ],
+      "revision_condition": "细项范围、折扣计提/抵款/退款、税款及结算资料",
+      "identity": "研究假设；非披露预测"
+    }
+  },
+  "projects": [
+    {
+      "name": "研发中心二期",
+      "source": "project_plan",
+      "pages": "12",
+      "capital": {
+        "land": "100",
+        "buildings_and_related": "67.1973",
+        "equipment": "0",
+        "software": "0"
+      },
+      "rd": "0",
+      "working_capital": "0",
+      "total": "167.1973",
+      "period": "2026—2028",
+      "original_unit": "万元",
+      "model_unit": "CNY million",
+      "conversion": "模型金额=原表万元数/100；建设其他费用与预备费暂归建筑相关，归属是研究调整"
+    },
+    {
+      "name": "智能产线机器人",
+      "source": "project_plan",
+      "pages": "14",
+      "capital": {
+        "land": "0",
+        "buildings_and_related": "264.1879",
+        "equipment": "72",
+        "software": "25"
+      },
+      "rd": "99.4554",
+      "working_capital": "23.7497",
+      "total": "484.3930",
+      "period": "2026—2028",
+      "original_unit": "万元",
+      "model_unit": "CNY million",
+      "conversion": "模型金额=原表万元数/100；建设其他费用与预备费暂归建筑相关，归属是研究调整"
+    },
+    {
+      "name": "锂电焊接",
+      "source": "project_plan",
+      "pages": "19",
+      "capital": {
+        "land": "0",
+        "buildings_and_related": "90.4460",
+        "equipment": "65",
+        "software": "15"
+      },
+      "rd": "54.5018",
+      "working_capital": "24.3168",
+      "total": "249.2646",
+      "period": "2026—2028",
+      "original_unit": "万元",
+      "model_unit": "CNY million",
+      "conversion": "模型金额=原表万元数/100；建设其他费用与预备费暂归建筑相关，归属是研究调整"
+    }
+  ],
+  "facts": {
+    "payroll_FY25": {
+      "value": "524.17511964",
+      "source": "FY25",
+      "pages": "214",
+      "row": "应付职工薪酬本期增加合计",
+      "unit": "CNY million"
+    },
+    "da_FY25": {
+      "value": "39.22583705",
+      "source": "FY25",
+      "pages": "229",
+      "row": "四项折旧摊销合计",
+      "unit": "CNY million"
+    },
+    "sales_da_FY25": {
+      "value": ".15032619",
+      "source": "FY25",
+      "pages": "222",
+      "row": "销售费用折旧摊销",
+      "unit": "CNY million"
+    },
+    "admin_da_FY25": {
+      "value": "15.97165860",
+      "source": "FY25",
+      "pages": "223",
+      "row": "管理折旧+无形+长期待摊",
+      "unit": "CNY million"
+    },
+    "rd_da_FY25": {
+      "value": "11.36264318",
+      "source": "FY25",
+      "pages": "223",
+      "row": "研发折旧+无形",
+      "unit": "CNY million"
+    },
+    "nonlease_assets_FY25": {
+      "value": "556.08561674",
+      "source": "FY25",
+      "pages": "121—122",
+      "row": "固定资产+在建+无形+长期待摊+预付长期资产；分析加总",
+      "unit": "CNY million"
+    },
+    "project_payroll_H126": {
+      "value": "23.9420",
+      "source": "funds",
+      "pages": "9—10",
+      "row": "自有资金项目人员薪酬置换金额，非精确研发确认金额",
+      "unit": "CNY million"
+    }
+  },
+  "scope": "核心经营FCFF，经营支持及未识别经营余额单列；不计算终值、每股价值或新增敏感性",
+  "allocation_2026": {
+    "identity": "研究分配方法，非分组季度实绩",
+    "h1": "前三组取披露，其他两组按上轮条件重分类",
+    "q3_revenue": "合并Q3收入乘H1各组收入权重",
+    "q3_cost": "合并Q3成本乘H1各组成本权重",
+    "q4": "直接承接2026候选五组预测",
+    "annual": "H1+Q3分配+Q4预测，收入成本分别闭合；不设其他主营差额项",
+    "sources": [
+      "H126:p146,172",
+      "Q326:p8",
+      "base_results:groups"
+    ]
+  },
+  "support_evidence_positions": {
+    "software_policy": "H126 p105；FY25 p167",
+    "all_tax_refunds_cash": "FY25 p129；H126 p69；Q326 p11",
+    "government_grant_income": "FY25 p224；H126 p148,161",
+    "cannot_identify": "上述原件未给五组对应的合格软件税基、进项分摊及退税应收和回款滚动"
+  }
+}

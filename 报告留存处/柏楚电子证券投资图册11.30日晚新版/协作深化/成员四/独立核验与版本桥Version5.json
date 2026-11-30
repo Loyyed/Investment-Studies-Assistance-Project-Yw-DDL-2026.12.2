@@ -1,0 +1,247 @@
+{
+  "execution_date": "2026-11-30",
+  "confirmation_date": "2026-11-29",
+  "actor": "member-four primary Agent, separate formulas; not independent review Agent or human approval",
+  "cases": [
+    {
+      "scenario": "base",
+      "revenue_2027": "2830.872034549104777745093102246383391885041608",
+      "core_ebit_2027": "1167.675814953267409576621491466150446271502508",
+      "fcff_2027": "643.92255298875402066088562607220932583088164366",
+      "terminal_fcff": "1174.6991582855966965350269237374826116059072018401",
+      "incremental_return": "0.27958975793296860421087950811868309737338691210162",
+      "pv_explicit": "5884.9021713038548772968422725031148622266551212215",
+      "pv_terminal": "8039.3065961613116882536221394725756961825578378539",
+      "operating_value": "13924.208767465166565550464411975690558409212959075",
+      "per_share": "48.257812392854940230415798121920800542417240221216"
+    },
+    {
+      "scenario": "stress",
+      "revenue_2027": "2549.88076882104540406916698012160015967529661",
+      "core_ebit_2027": "889.99821544029859717225911360633250657774041",
+      "fcff_2027": "194.71045197901852983319859619132820817589274982",
+      "terminal_fcff": "524.67219432246605513106821235170786471038372787084",
+      "incremental_return": "0.13636518427071177383807816080628420097939914107047",
+      "pv_explicit": "2231.2817000961466187701596631962657527069943657800",
+      "pv_terminal": "3590.7071209576339659527433002425174543629979113218",
+      "operating_value": "5821.9888210537805847229029634387832070699922771018",
+      "per_share": "28.405467372965958416324114285676739165265161803029"
+    },
+    {
+      "scenario": "improve",
+      "revenue_2027": "2922.006145993323633420299210095922379411912770",
+      "core_ebit_2027": "1255.054091183634994757358285014766923514599470",
+      "fcff_2027": "760.65008248351118355486845057224165113644270162",
+      "terminal_fcff": "1691.9406529743274283176100545616934055540723639694",
+      "incremental_return": "0.43739551072596021240868824174628627921090505268112",
+      "pv_explicit": "7982.8378618706709820333354894601824185224514934701",
+      "pv_terminal": "11579.160124385666271260787388207032201754595075722",
+      "operating_value": "19561.997986256337253294122877667214620277046569192",
+      "per_share": "62.09509594550509682296740460445203195847257407971"
+    }
+  ],
+  "checks": [
+    {
+      "item": "independent WACC",
+      "residual": "-2.999997E-45"
+    },
+    {
+      "item": "base revenue from 2026 groups and growth",
+      "residual": "-8.392E-39"
+    },
+    {
+      "item": "base EBIT composition",
+      "residual": "2.508E-39"
+    },
+    {
+      "item": "base 2027 core cash",
+      "residual": "7.03196E-39"
+    },
+    {
+      "item": "base 2027 full cash",
+      "residual": "7.02366E-39"
+    },
+    {
+      "item": "base incremental return includes minimum operating cash",
+      "residual": "-1.8789838E-43"
+    },
+    {
+      "item": "base terminal FCFF",
+      "residual": "5.018401E-40"
+    },
+    {
+      "item": "base operating EV",
+      "residual": "5.5959075E-38"
+    },
+    {
+      "item": "base NCI scaling",
+      "residual": "8.8574912E-40"
+    },
+    {
+      "item": "base ordinary share value",
+      "residual": "1.121973925750374248876399221216E-18"
+    },
+    {
+      "item": "stress revenue from 2026 groups and growth",
+      "residual": "-3.39E-39"
+    },
+    {
+      "item": "stress EBIT composition",
+      "residual": "-2.59E-39"
+    },
+    {
+      "item": "stress 2027 core cash",
+      "residual": "-1.7733E-39"
+    },
+    {
+      "item": "stress 2027 full cash",
+      "residual": "-1.78018E-39"
+    },
+    {
+      "item": "stress incremental return includes minimum operating cash",
+      "residual": "1.07047E-45"
+    },
+    {
+      "item": "stress terminal FCFF",
+      "residual": "-9.0212916E-40"
+    },
+    {
+      "item": "stress operating EV",
+      "residual": "1.56771018E-38"
+    },
+    {
+      "item": "stress NCI scaling",
+      "residual": "-2.1550923E-40"
+    },
+    {
+      "item": "stress ordinary share value",
+      "residual": "5.89393222279720839378200803029E-19"
+    },
+    {
+      "item": "improve revenue from 2026 groups and growth",
+      "residual": "1.2770E-38"
+    },
+    {
+      "item": "improve EBIT composition",
+      "residual": "9.470E-39"
+    },
+    {
+      "item": "improve 2027 core cash",
+      "residual": "1.095890E-38"
+    },
+    {
+      "item": "improve 2027 full cash",
+      "residual": "1.096162E-38"
+    },
+    {
+      "item": "improve incremental return includes minimum operating cash",
+      "residual": "2.2268112E-43"
+    },
+    {
+      "item": "improve terminal FCFF",
+      "residual": "-3.360306E-40"
+    },
+    {
+      "item": "improve operating EV",
+      "residual": "7.1569192E-38"
+    },
+    {
+      "item": "improve NCI scaling",
+      "residual": "1.41983711E-39"
+    },
+    {
+      "item": "improve ordinary share value",
+      "residual": "2.40642915337345920309959607971E-18"
+    },
+    {
+      "item": "incremental return equals WACC diagnostic",
+      "residual": "2.498848150585900487888534834739E-18"
+    },
+    {
+      "item": "mechanical bridge closure",
+      "residual": "-1E-48"
+    }
+  ],
+  "historical_shared_facts": [
+    {
+      "key": "revenue",
+      "value": "2195632312.92",
+      "cell": "A2025-P125-T2-R02-0199",
+      "matched": true
+    },
+    {
+      "key": "cost",
+      "value": "490538075.96",
+      "cell": "A2025-P125-T2-R08-0211",
+      "matched": true
+    },
+    {
+      "key": "sales",
+      "value": "136843512.52",
+      "cell": "A2025-P126-T1-R08-0229",
+      "matched": true
+    },
+    {
+      "key": "admin",
+      "value": "155677643.77",
+      "cell": "A2025-P126-T1-R09-0231",
+      "matched": true
+    },
+    {
+      "key": "rd",
+      "value": "341329531.46",
+      "cell": "A2025-P126-T1-R10-0233",
+      "matched": true
+    },
+    {
+      "key": "surcharge",
+      "value": "28536700.66",
+      "cell": "A2025-P126-T1-R07-0227",
+      "matched": true
+    },
+    {
+      "key": "cash_capex",
+      "value": "35202823.72",
+      "cell": "A2025-P130-T1-R14-0387",
+      "matched": true
+    },
+    {
+      "key": "cfo",
+      "value": "1104320726.22",
+      "cell": "A2025-P130-T1-R06-0373",
+      "matched": true
+    },
+    {
+      "key": "wage",
+      "value": "185555903.24",
+      "cell": "A2025-P122-T1-R37-0119",
+      "matched": true
+    }
+  ],
+  "neutral_return_per_share": "44.508256787108342493019866230730436824671347834739",
+  "old_to_new_bridge": [
+    {
+      "item": "旧年末条件值",
+      "value": "85.085774127599318791778726837692858904785439855010",
+      "delta": "0"
+    },
+    {
+      "item": "仅作新股数的机械分母隔离",
+      "value": "60.511703846985105778417224309978826626221371358713",
+      "delta": "-24.574070280614213013361502527714032278564068496297"
+    },
+    {
+      "item": "经营价值范围与路径净差",
+      "value": "46.996930611154937666378523623405422350878939873423",
+      "delta": "-13.514773235830168112038700686573404275342431485291"
+    },
+    {
+      "item": "权益桥和权利净差",
+      "value": "48.257812392854940229293824196170426293540841391783",
+      "delta": "1.2608817817000025629153005727650039426619015183602"
+    }
+  ],
+  "old_20_percent_decision_scope": "old model only; no approval of candidate derived 27.96%",
+  "candidate_primary_adoption": "N1-C confirmed 2026-11-30: no new primary model designated",
+  "bridge_limit": "denominator isolation is mechanical, not a capitalization-adjusted same-date price; EV and bridge differences cannot uniquely be decomposed into growth, WACC or information effects"
+}
