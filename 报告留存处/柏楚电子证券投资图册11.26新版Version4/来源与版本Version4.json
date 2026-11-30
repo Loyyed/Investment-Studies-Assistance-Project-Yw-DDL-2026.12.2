@@ -1,0 +1,695 @@
+{
+  "date": "2026-11-29",
+  "status": "branch review candidate; not final approval",
+  "base_commit": "0bf17e2075ce700edf698cfcad60d4274a1a42fa",
+  "member1_source": "63fc83d9dff03e849ec7585b8e838f6cad4acf4b",
+  "member2_candidate": "f570438069e2ad46e58e5629def1cdc6834215f0",
+  "member3_new_delivery": "not located; not adopted",
+  "pending_decisions": [
+    "D1",
+    "D2"
+  ],
+  "model_files": [
+    {
+      "file": "calculator.js",
+      "sha256": "343dd1493ec9838ae525b9576ac6cedf9ab02c1278aeb160f49845d4234b49ce",
+      "unchanged": true
+    },
+    {
+      "file": "model.py",
+      "sha256": "8878f8dc8bd932dcec59bf324f975893bb96f7dc2f555a7e79f9d19011531361",
+      "unchanged": true
+    },
+    {
+      "file": "估值汇总.csv",
+      "sha256": "72fdcfe397fd068fbd4534b12a3b54d55c0f25362330d59430d5e062ead0060f",
+      "unchanged": true
+    },
+    {
+      "file": "倍数条件价格.csv",
+      "sha256": "81a8ed4964cf091417509476448797f5cb1e024fe83e6e08af8df1a8e734a0f3",
+      "unchanged": true
+    },
+    {
+      "file": "关键假设来源.csv",
+      "sha256": "aafb9b3fbb33a9073365a45db55ef0168072504e2946387b76bc0e1ea0ca8859",
+      "unchanged": true
+    },
+    {
+      "file": "利润现金联合阈值.csv",
+      "sha256": "c4ee930f71b4a362dcdb0633e707a0ccf5359393426cb214f66d2d14cdb7c709",
+      "unchanged": true
+    },
+    {
+      "file": "历史利润桥.csv",
+      "sha256": "01235b4cce3c79aed8278ce82797462dca797cc6da167643f30eb42bb9fb1ef7",
+      "unchanged": true
+    },
+    {
+      "file": "历史留出.csv",
+      "sha256": "1328202427616ab86476725dbc8166fb3b668111e531a63672d4224a358eb5a6",
+      "unchanged": true
+    },
+    {
+      "file": "压力一致性检查.csv",
+      "sha256": "8e25145c8c322fe2307ae9faf840af748aafe44f0d2e46eacec973c1018aaf49",
+      "unchanged": true
+    },
+    {
+      "file": "折现与增长敏感性.csv",
+      "sha256": "59638be9d3cc9048b864be7ede49abcba3ae5dce8106e42e363c7ae4846a61cc",
+      "unchanged": true
+    },
+    {
+      "file": "条件倍数.csv",
+      "sha256": "84e2c657feda61bc9e72b3cd439a273dcac7ed17f96761f565a09c4757a70bfa",
+      "unchanged": true
+    },
+    {
+      "file": "模型.json",
+      "sha256": "5fae9e521416c58d8f84ed1f1221b4eb42da73db9357be2bd291cd7c64ea8b48",
+      "unchanged": true
+    },
+    {
+      "file": "税返延续敏感性.csv",
+      "sha256": "c0040dab2d82958657d24cf58541a98e46cfd1394560a45719556b920a28d1e9",
+      "unchanged": true
+    },
+    {
+      "file": "股权桥来源.csv",
+      "sha256": "1ee57aa69cff8f09d02b0f21850a128ba4dfe7f3f3c904499bb7d771ed6130fd",
+      "unchanged": true
+    },
+    {
+      "file": "补充来源.csv",
+      "sha256": "176d95c7a9045df814e0221384f212555694bdfdb118865f93799d9dcb6064b2",
+      "unchanged": true
+    },
+    {
+      "file": "购建与经营现金保留.csv",
+      "sha256": "5a6120b988fd2c1fc373074e693eec42a4e7c55b8c0f69bc952982d9ffcd4259",
+      "unchanged": true
+    },
+    {
+      "file": "资本回报敏感性.csv",
+      "sha256": "7941c3bfb36350e08f0c9039a8e69e41a7b521fdfe5e125711216cdb47acd077",
+      "unchanged": true
+    },
+    {
+      "file": "输入原格.csv",
+      "sha256": "5ee3702fff32104f9c8c320d285b6e7953955fd1d656bc6919a1f052f44c407b",
+      "unchanged": true
+    },
+    {
+      "file": "逐年模型.csv",
+      "sha256": "2198acc06de86821bd1b838f5a13ea6260a9f2c9fb8717fdcf84da0a49a90a2b",
+      "unchanged": true
+    }
+  ],
+  "chart_data_rows": 435,
+  "raw_payloads_in_export": 0,
+  "external_source_links": [
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/README.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/README.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员3核对/预测连接复核.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%983%E6%A0%B8%E5%AF%B9/%E9%A2%84%E6%B5%8B%E8%BF%9E%E6%8E%A5%E5%A4%8D%E6%A0%B8.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=14",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=14",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=18",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=18",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=14",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=14",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=161",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=161",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=161",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=161",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=162",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=162",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=213",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=213",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2020-04-28_2019年年度报告_1207650766.pdf#page=30",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-28/1207650766.PDF#page=30",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=16",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=16",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=40",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=40",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2020-04-28_2019年年度报告_1207650766.pdf#page=11",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-28/1207650766.PDF#page=11",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2021-03-11_上海柏楚电子科技股份有限公司2020年年度报告_1209366984.pdf#page=12",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-11/1209366984.PDF#page=12",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2022-04-15_2021年年度报告_1212923874.pdf#page=26",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-15/1212923874.PDF#page=26",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2023-04-11_2022年年度报告_1216370312.pdf#page=14",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-11/1216370312.PDF#page=14",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2024-03-20_2023年年度报告_1219348501.pdf#page=26",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-20/1219348501.PDF#page=26",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=16",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=16",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=29",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2024-03-20_2023年年度报告_1219348501.pdf#page=26",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-20/1219348501.PDF#page=26",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=29",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=29",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2020-04-28_2019年年度报告_1207650766.pdf#page=34",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-28/1207650766.PDF#page=34",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=13",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=13",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=16",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=16",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/宏石激光_招股书注册稿_2023-10-12.pdf#page=160",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%AE%8F%E7%9F%B3%E6%BF%80%E5%85%89_%E6%8B%9B%E8%82%A1%E4%B9%A6%E6%B3%A8%E5%86%8C%E7%A8%BF_2023-10-12.pdf#page=160",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/宏石激光_招股书注册稿_2023-10-12.pdf#page=165",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%AE%8F%E7%9F%B3%E6%BF%80%E5%85%89_%E6%8B%9B%E8%82%A1%E4%B9%A6%E6%B3%A8%E5%86%8C%E7%A8%BF_2023-10-12.pdf#page=165",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/宏石激光_深交所问询回复.pdf#page=96",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%AE%8F%E7%9F%B3%E6%BF%80%E5%85%89_%E6%B7%B1%E4%BA%A4%E6%89%80%E9%97%AE%E8%AF%A2%E5%9B%9E%E5%A4%8D.pdf#page=96",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/柏楚_FSCUT8000装机手册_V1.6.pdf#page=5",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E6%9F%8F%E6%A5%9A_FSCUT8000%E8%A3%85%E6%9C%BA%E6%89%8B%E5%86%8C_V1.6.pdf#page=5",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=14",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=14",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=18",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=18",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/证据与改判.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=13",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=13",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=16",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=16",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/证据与改判.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=16",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=16",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=40",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=40",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/证据与改判.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=27",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=27",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=28",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=28",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=30",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=30",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=8",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=8",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=28",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=28",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/证据与改判.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/成员一/证据与改判.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/嘉泰激光_招股说明书申报稿_2026-06-22.pdf#page=100",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%98%89%E6%B3%B0%E6%BF%80%E5%85%89_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6%E7%94%B3%E6%8A%A5%E7%A8%BF_2026-06-22.pdf#page=100",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/嘉泰激光_审核问询函回复_2025-08-05.pdf#page=57",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%98%89%E6%B3%B0%E6%BF%80%E5%85%89_%E5%AE%A1%E6%A0%B8%E9%97%AE%E8%AF%A2%E5%87%BD%E5%9B%9E%E5%A4%8D_2025-08-05.pdf#page=57",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/嘉泰激光_审核问询函回复_2025-08-05.pdf#page=60",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%98%89%E6%B3%B0%E6%BF%80%E5%85%89_%E5%AE%A1%E6%A0%B8%E9%97%AE%E8%AF%A2%E5%87%BD%E5%9B%9E%E5%A4%8D_2025-08-05.pdf#page=60",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/嘉泰激光_审核问询函回复_2025-08-05.pdf#page=68",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%98%89%E6%B3%B0%E6%BF%80%E5%85%89_%E5%AE%A1%E6%A0%B8%E9%97%AE%E8%AF%A2%E5%87%BD%E5%9B%9E%E5%A4%8D_2025-08-05.pdf#page=68",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/公开补证原件/嘉泰激光_招股说明书申报稿_2026-06-22.pdf#page=111",
+      "url": "https://raw.githubusercontent.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E5%85%AC%E5%BC%80%E8%A1%A5%E8%AF%81%E5%8E%9F%E4%BB%B6/%E5%98%89%E6%B3%B0%E6%BF%80%E5%85%89_%E6%8B%9B%E8%82%A1%E8%AF%B4%E6%98%8E%E4%B9%A6%E7%94%B3%E6%8A%A5%E7%A8%BF_2026-06-22.pdf#page=111",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员1核对/采购原格独立核验.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E9%87%87%E8%B4%AD%E5%8E%9F%E6%A0%BC%E7%8B%AC%E7%AB%8B%E6%A0%B8%E9%AA%8C.json",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员2核对/现金桥独立复算.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%982%E6%A0%B8%E5%AF%B9/%E7%8E%B0%E9%87%91%E6%A1%A5%E7%8B%AC%E7%AB%8B%E5%A4%8D%E7%AE%97.json",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "协作深化/11.26整合/成员2核对/动态Fact核验.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%982%E6%A0%B8%E5%AF%B9/%E5%8A%A8%E6%80%81Fact%E6%A0%B8%E9%AA%8C.json",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/README.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E7%AC%AC%E5%9B%9B%E8%BD%AE/README.md",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=6",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=6",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=14",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=14",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=119",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=119",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2022-04-15_2021年年度报告_1212923874.pdf#page=25",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-15/1212923874.PDF#page=25",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=28",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=25",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=25",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=27",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=25",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=25",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=28",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=28",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2020-04-28_2019年年度报告_1207650766.pdf#page=1",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-28/1207650766.PDF#page=1",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=1",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=1",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2023-04-11_2022年年度报告_1216370312.pdf#page=24",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-11/1216370312.PDF#page=24",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=112",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=112",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=125",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=125",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=25",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=25",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=27",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=26",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=27",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=27",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2023-04-11_2022年年度报告_1216370312.pdf#page=106",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-11/1216370312.PDF#page=106",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=116",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=116",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=129",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=129",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=108",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=108",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=121",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=121",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=213",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=213",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf#page=26",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF#page=26",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=29",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=29",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf#page=6",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF#page=6",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2020-04-28_2019年年度报告_1207650766.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2020-04-28/1207650766.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2021-03-11_上海柏楚电子科技股份有限公司2020年年度报告_1209366984.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-11/1209366984.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2022-04-15_2021年年度报告_1212923874.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2022-04-15/1212923874.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2023-04-11_2022年年度报告_1216370312.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-04-11/1216370312.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2024-03-20_2023年年度报告_1219348501.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-03-20/1219348501.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2025-04-03_2024年年度报告_1222993275.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993275.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "第四轮/年报原件/2026-04-10_2025年年度报告_1225091045.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E9%87%87%E8%B4%AD%E5%8E%9F%E6%A0%BC%E7%8B%AC%E7%AB%8B%E6%A0%B8%E9%AA%8C.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E9%87%87%E8%B4%AD%E5%8E%9F%E6%A0%BC%E7%8B%AC%E7%AB%8B%E6%A0%B8%E9%AA%8C.json",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%982%E6%A0%B8%E5%AF%B9/%E7%8E%B0%E9%87%91%E6%A1%A5%E7%8B%AC%E7%AB%8B%E5%A4%8D%E7%AE%97.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%982%E6%A0%B8%E5%AF%B9/%E7%8E%B0%E9%87%91%E6%A1%A5%E7%8B%AC%E7%AB%8B%E5%A4%8D%E7%AE%97.json",
+      "requires_network": true
+    },
+    {
+      "source": "indexVersion4.html",
+      "original": "%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%983%E6%A0%B8%E5%AF%B9/%E9%A2%84%E6%B5%8B%E8%BF%9E%E6%8E%A5%E5%A4%8D%E6%A0%B8.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%983%E6%A0%B8%E5%AF%B9/%E9%A2%84%E6%B5%8B%E8%BF%9E%E6%8E%A5%E5%A4%8D%E6%A0%B8.md",
+      "requires_network": true
+    },
+    {
+      "source": "../柏楚电子证券投资分析报告11.26新版Version4.md",
+      "original": "柏楚电子证券投资图册11.26新版Version4/协作深化/11.26整合/成员1核对/采购原格独立核验.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%981%E6%A0%B8%E5%AF%B9/%E9%87%87%E8%B4%AD%E5%8E%9F%E6%A0%BC%E7%8B%AC%E7%AB%8B%E6%A0%B8%E9%AA%8C.json",
+      "requires_network": true
+    },
+    {
+      "source": "../柏楚电子证券投资分析报告11.26新版Version4.md",
+      "original": "柏楚电子证券投资图册11.26新版Version4/协作深化/11.26整合/成员2核对/现金桥独立复算.json",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%982%E6%A0%B8%E5%AF%B9/%E7%8E%B0%E9%87%91%E6%A1%A5%E7%8B%AC%E7%AB%8B%E5%A4%8D%E7%AE%97.json",
+      "requires_network": true
+    },
+    {
+      "source": "../柏楚电子证券投资分析报告11.26新版Version4.md",
+      "original": "柏楚电子证券投资图册11.26新版Version4/协作深化/11.26整合/成员3核对/预测连接复核.md",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E6%88%90%E5%91%983%E6%A0%B8%E5%AF%B9/%E9%A2%84%E6%B5%8B%E8%BF%9E%E6%8E%A5%E5%A4%8D%E6%A0%B8.md",
+      "requires_network": true
+    },
+    {
+      "source": "协作深化/11.26整合/逐条采用表.md",
+      "original": "../成员一/复核.py",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E5%A4%8D%E6%A0%B8.py",
+      "requires_network": true
+    },
+    {
+      "source": "协作深化/11.26整合/逐条采用表.md",
+      "original": "../成员一/证据与改判.md#宏石激光调整控制系统采购",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md#宏石激光调整控制系统采购",
+      "requires_network": true
+    },
+    {
+      "source": "协作深化/11.26整合/逐条采用表.md",
+      "original": "../成员一/证据与改判.md#行业分母与历史预测回看",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/%E6%88%90%E5%91%98%E4%B8%80/%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%94%B9%E5%88%A4.md#行业分母与历史预测回看",
+      "requires_network": true
+    },
+    {
+      "source": "协作深化/11.26整合/逐条采用表.md",
+      "original": "逐条采用表.csv",
+      "url": "https://github.com/Loyyed/Investment-Studies-Assistance-Project-Yw-DDL-2026.12.2/blob/0bf17e2075ce700edf698cfcad60d4274a1a42fa/%E6%8A%A5%E5%91%8A%E7%95%99%E5%AD%98%E5%A4%84/%E6%9F%8F%E6%A5%9A%E7%94%B5%E5%AD%90%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9B%BE%E5%86%8C11.26%E6%96%B0%E7%89%88/%E5%8D%8F%E4%BD%9C%E6%B7%B1%E5%8C%96/11.26%E6%95%B4%E5%90%88/%E9%80%90%E6%9D%A1%E9%87%87%E7%94%A8%E8%A1%A8.csv",
+      "requires_network": true
+    }
+  ]
+}
