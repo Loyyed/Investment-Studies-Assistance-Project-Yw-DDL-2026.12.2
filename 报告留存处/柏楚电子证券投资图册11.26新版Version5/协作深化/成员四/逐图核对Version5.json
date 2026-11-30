@@ -1,0 +1,156 @@
+[
+  {
+    "key": "process",
+    "figure_number": 1,
+    "question": "加工流程怎样协同？",
+    "entity": "设备加工及控制职责",
+    "period": "2025年报功能披露",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；机制示意",
+    "source": "E01/E02、M1-01/02/11",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "contract",
+    "figure_number": 2,
+    "question": "订单、收入与现金何时发生？",
+    "entity": "合同客户与交付责任",
+    "period": "2025年报销售与会计政策",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；时点示意",
+    "source": "E02–E04/E15、M1-02/03/15",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "structure2024",
+    "figure_number": 3,
+    "question": "当年收入和毛利分别由谁贡献？",
+    "entity": "集团主营四场景",
+    "period": "2024",
+    "unit": "人民币百万元、% ",
+    "denominator": "分别为当年主营收入、主营毛利合计",
+    "source": "E05；B04",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "structure2025",
+    "figure_number": 4,
+    "question": "当年收入和毛利分别由谁贡献？",
+    "entity": "集团主营四场景",
+    "period": "2025",
+    "unit": "人民币百万元、% ",
+    "denominator": "分别为当年主营收入、主营毛利合计",
+    "source": "E05；B04",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "history",
+    "figure_number": 5,
+    "question": "压力期与恢复期的盈利、现金方向如何？",
+    "entity": "集团合并历史",
+    "period": "2019–2025",
+    "unit": "人民币百万元",
+    "denominator": "不适用；各年流量，非固定主体范围",
+    "source": "E07；B01/B02",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "margin",
+    "figure_number": 6,
+    "question": "组合和组内变化怎样改变毛利率？",
+    "entity": "集团主营四场景",
+    "period": "2024→2025",
+    "unit": "百分点",
+    "denominator": "主营收入；贡献单位为百分点，非毛利金额",
+    "source": "E11；B04中点法",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "cash2022",
+    "figure_number": 7,
+    "question": "2022现金改善来自哪些同比变化？",
+    "entity": "集团合并现金",
+    "period": "2021→2022",
+    "unit": "人民币百万元",
+    "denominator": "同比调节贡献；存货柱约1.12亿元，不是当期0.16亿元",
+    "source": "E13；B09",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "cash2025",
+    "figure_number": 8,
+    "question": "2025利润增长为何未等额转成现金？",
+    "entity": "集团合并现金",
+    "period": "2024→2025",
+    "unit": "人民币百万元",
+    "denominator": "同比调节贡献，直接法与间接法不叠加",
+    "source": "E13；B09",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "liability",
+    "figure_number": 9,
+    "question": "合同负债里的折扣和货款有何区别？",
+    "entity": "集团合并年末负债",
+    "period": "2024年末、2025年末",
+    "unit": "人民币百万元",
+    "denominator": "折扣占余额与占增量分母不同，不是订单现金增长",
+    "source": "E15；L213",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "moat",
+    "figure_number": 10,
+    "question": "复用怎样走向利润和现金？",
+    "entity": "客户选择至柏楚经营回报",
+    "period": "机制检验与2024→2025集团历史",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；可检验机制，不证明因果已识别",
+    "source": "M1-04/07/09/18",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "memberoriginal",
+    "figure_number": 11,
+    "question": "成员一原图提出什么续购机制？",
+    "entity": "成员一原始机制图",
+    "period": "2026-11-26成员一原成果",
+    "unit": "机制示意",
+    "denominator": "不适用；原图保留，不能当量化续购率",
+    "source": "成员一原SVG；M1-01–04/09/10",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "cashsurplus",
+    "figure_number": 12,
+    "question": "简化现金余量的增量来自哪里？",
+    "entity": "集团合并历史现金",
+    "period": "2024→2025",
+    "unit": "人民币亿元",
+    "denominator": "CFO减购建；不是预测FCFF，也不再扣一次营运资本",
+    "source": "E13/E14；现金桥独立复算",
+    "status": "historical or mechanism; units and denominator retained"
+  },
+  {
+    "key": "candidate-cash",
+    "figure_number": "9-1",
+    "question": "同一项目支付安排下，三条经营路径怎样转为可用现金？",
+    "entity": "集团经营资产，非归母分红",
+    "period": "2027—2036显性完整年度及2037稳定首年；不连2026短期间",
+    "unit": "人民币百万元",
+    "denominator": "年度FCFF，无概率含义；2037只进终值",
+    "source": "候选模型/模型与底表/企业现金及折现.csv；模型.json valuation_cash",
+    "status": "candidate; not historical CFO"
+  },
+  {
+    "key": "candidate-value",
+    "figure_number": "10-1",
+    "question": "同日同权普通股候选价值与价格相差多少？",
+    "entity": "普通股股东，已扣少数/员工等候选权利",
+    "period": "2026-11-12上海收盘条件",
+    "unit": "人民币元/股",
+    "denominator": "405,984,426股；96.20为未复权含权价格",
+    "source": "候选模型/模型与底表/三情景估值.csv；股份及分红公告",
+    "status": "candidate; neither price forecast nor probability range"
+  }
+]

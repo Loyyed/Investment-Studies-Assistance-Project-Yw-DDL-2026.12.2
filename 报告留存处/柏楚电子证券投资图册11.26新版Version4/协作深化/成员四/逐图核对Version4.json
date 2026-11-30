@@ -1,0 +1,172 @@
+[
+  {
+    "key": "process",
+    "figure_number": 1,
+    "question": "加工流程怎样协同？",
+    "entity": "设备加工及控制职责",
+    "period": "2025年报功能披露",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；机制示意",
+    "source": "E01/E02、M1-01/02/11"
+  },
+  {
+    "key": "contract",
+    "figure_number": 2,
+    "question": "订单、收入与现金何时发生？",
+    "entity": "合同客户与交付责任",
+    "period": "2025年报销售与会计政策",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；时点示意",
+    "source": "E02–E04/E15、M1-02/03/15"
+  },
+  {
+    "key": "structure2024",
+    "figure_number": 3,
+    "question": "当年收入和毛利分别由谁贡献？",
+    "entity": "集团主营四场景",
+    "period": "2024",
+    "unit": "人民币百万元、% ",
+    "denominator": "分别为当年主营收入、主营毛利合计",
+    "source": "E05；B04"
+  },
+  {
+    "key": "structure2025",
+    "figure_number": 4,
+    "question": "当年收入和毛利分别由谁贡献？",
+    "entity": "集团主营四场景",
+    "period": "2025",
+    "unit": "人民币百万元、% ",
+    "denominator": "分别为当年主营收入、主营毛利合计",
+    "source": "E05；B04"
+  },
+  {
+    "key": "history",
+    "figure_number": 5,
+    "question": "压力期与恢复期的盈利、现金方向如何？",
+    "entity": "集团合并历史",
+    "period": "2019–2025",
+    "unit": "人民币百万元",
+    "denominator": "不适用；各年流量，非固定主体范围",
+    "source": "E07；B01/B02"
+  },
+  {
+    "key": "margin",
+    "figure_number": 6,
+    "question": "组合和组内变化怎样改变毛利率？",
+    "entity": "集团主营四场景",
+    "period": "2024→2025",
+    "unit": "百分点",
+    "denominator": "主营收入；贡献单位为百分点，非毛利金额",
+    "source": "E11；B04中点法"
+  },
+  {
+    "key": "cash2022",
+    "figure_number": 7,
+    "question": "2022现金改善来自哪些同比变化？",
+    "entity": "集团合并现金",
+    "period": "2021→2022",
+    "unit": "人民币百万元",
+    "denominator": "同比调节贡献；存货柱约1.12亿元，不是当期0.16亿元",
+    "source": "E13；B09"
+  },
+  {
+    "key": "cash2025",
+    "figure_number": 8,
+    "question": "2025利润增长为何未等额转成现金？",
+    "entity": "集团合并现金",
+    "period": "2024→2025",
+    "unit": "人民币百万元",
+    "denominator": "同比调节贡献，直接法与间接法不叠加",
+    "source": "E13；B09"
+  },
+  {
+    "key": "liability",
+    "figure_number": 9,
+    "question": "合同负债里的折扣和货款有何区别？",
+    "entity": "集团合并年末负债",
+    "period": "2024年末、2025年末",
+    "unit": "人民币百万元",
+    "denominator": "折扣占余额与占增量分母不同，不是订单现金增长",
+    "source": "E15；L213"
+  },
+  {
+    "key": "moat",
+    "figure_number": 10,
+    "question": "复用怎样走向利润和现金？",
+    "entity": "客户选择至柏楚经营回报",
+    "period": "机制检验与2024→2025集团历史",
+    "unit": "流程及机制示意",
+    "denominator": "不适用；可检验机制，不证明因果已识别",
+    "source": "M1-04/07/09/18"
+  },
+  {
+    "key": "memberoriginal",
+    "figure_number": 11,
+    "question": "成员一原图提出什么续购机制？",
+    "entity": "成员一原始机制图",
+    "period": "2026-11-26成员一原成果",
+    "unit": "机制示意",
+    "denominator": "不适用；原图保留，不能当量化续购率",
+    "source": "成员一原SVG；M1-01–04/09/10"
+  },
+  {
+    "key": "cashsurplus",
+    "figure_number": 12,
+    "question": "简化现金余量的增量来自哪里？",
+    "entity": "集团合并历史现金",
+    "period": "2024→2025",
+    "unit": "人民币亿元",
+    "denominator": "CFO减购建；不是预测FCFF，也不再扣一次营运资本",
+    "source": "E13/E14；现金桥独立复算"
+  },
+  {
+    "key": "forecast",
+    "figure_number": 13,
+    "question": "增长经过费用和投入后留下多少现金？",
+    "entity": "集团合并条件预测",
+    "period": "2026–2035",
+    "unit": "人民币百万元",
+    "denominator": "预测流量；不是实际业绩或概率区间",
+    "source": "第四轮逐年模型.csv、模型.json"
+  },
+  {
+    "key": "fcff",
+    "figure_number": 14,
+    "question": "首年经营利润怎样接到企业现金？",
+    "entity": "2026基准条件预测",
+    "period": "2026基准",
+    "unit": "人民币百万元",
+    "denominator": "NOPAT＋折旧−现金购建−ΔNWC；非历史CFO",
+    "source": "第四轮逐年模型.csv、model.py/run"
+  },
+  {
+    "key": "equity",
+    "figure_number": 15,
+    "question": "经营价值怎样接到归母普通股？",
+    "entity": "2025年末资产与股本条件",
+    "period": "2025年末条件价值",
+    "unit": "人民币百万元",
+    "denominator": "集团经营价值加非经营资产、减融资及少数权益",
+    "source": "第四轮股权桥来源.csv"
+  },
+  {
+    "key": "sensitivity",
+    "figure_number": 16,
+    "question": "必要回报与长期增长怎样改变价值？",
+    "entity": "基准条件估值",
+    "period": "2025年末条件估值",
+    "unit": "元/股",
+    "denominator": "元/股；两个参数共同影响经营现金与终值",
+    "source": "第四轮折现与增长敏感性.csv"
+  },
+  {
+    "key": "relative",
+    "figure_number": 17,
+    "question": "不同估值方法为何给出不同条件值？",
+    "entity": "同一财务和股本条件",
+    "period": "2025财务及2026预测条件",
+    "unit": "元/股",
+    "denominator": "前瞻PE用完整归母利润，DCF用经营现金；非市场带",
+    "source": "第四轮条件倍数.csv、倍数条件价格.csv"
+  }
+]
