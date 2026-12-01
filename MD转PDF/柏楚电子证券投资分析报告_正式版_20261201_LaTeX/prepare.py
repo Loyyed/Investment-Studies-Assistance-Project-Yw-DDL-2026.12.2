@@ -59,9 +59,15 @@ for j,raw in enumerate(rawchap,1):
   pieces=body.split('\n\n');cuts={1:(0,'加工功能与产业链分工'),2:(0,'合同买方与履约关系'),3:(0,'盈利基座与增量贡献'),4:(0,'压力、恢复与归属'),5:(0,'规模、组合与组内毛利'),6:(0,'收现、营运占用与购建'),8:(0,'五组约束共同决定预测'),11:(0,'条件价值与改判依据')}
   if j in cuts:body='### '+cuts[j][1]+'\n\n'+body
  chapters.append(body);mapping.append({'source_chapter':j,'formal_chapter':j,'title':titles[j-1],'source_characters':len(raw),'formal_characters':len(body),'handling':'保留经营分析、金额、反证与收束；移出来源、编号和过程；图形重绘'})
+# 安装责任属于采购交付，移至第二章，使加工结论紧接完整机制
+installation=next(x for x in chapters[0].split('\n\n') if x.startswith('标准软件安装与整机交付'))
+chapters[0]=chapters[0].replace(installation+'\n\n','')
+parts=chapters[1].split('\n\n');parts.insert(2,installation);chapters[1]='\n\n'.join(parts)
 chapters[8]='在完整预测年度，自由现金流从全范围税后经营利润出发，加回折旧摊销，扣资本投入、经营净营运资本增量及必要经营现金增量。估值起点税款清偿另按发生期间处理。\n\n'+chapters[8]
 chapters[8]=chapters[8].replace('### 历史与2026起点',r'$\mathrm{FCFF}_t=\mathrm{NOPAT}_t+\mathrm{D\&A}_t-\mathrm{CapEx}_t-\Delta\mathrm{NWC}_t-\Delta\mathrm{Cash}_t$'+'\n\n### 历史与2026起点')
 chapters[9]=chapters[9].replace('### 过渡与稳定期',r'$V_{\mathrm{op}}=\sum_t\frac{\mathrm{FCFF}_t}{(1+WACC)^t}+\frac{\mathrm{FCFF}_{2037}}{(WACC-g)(1+WACC)^{T}}$'+'\n\n### 过渡与稳定期')
+# 治理属于经营与权利分析，正式稿以常规参考序号引用
+chapters[3]=chapters[3].replace('2026年第三季度报告，2026-10-27公开，','[2]').replace('2025年年度报告，2026-04-10公开，','[1]')
 # 基准定义仅在估值方法前一次交代
 chapters[9]='本报告以分组收入、组内毛利、销管研、营运周转和资本投入构建压力、基准与改善三条条件路径。估值反映各条路径的现金与股权条件，不构成无条件目标价或买入评级。\n\n'+chapters[9]
 summary='''## 投资摘要
@@ -84,6 +90,7 @@ summary='''## 投资摘要
 |压力 / 基准 / 改善|28.41 / 48.26 / 62.10元|2026-11-12同权价值|
 |历史比较价格|96.20元|2026-11-12未复权含权|
 '''
+summary+='\n研究对象为上海证券交易所科创板人民币普通股（688188.SH），报价及报表币种均为人民币，采用中国企业会计准则。信息截止与估值基准为2026年11月12日上海收盘；2026前三季为实绩，全年含第四季度预测。\n'
 refs='''## 主要参考资料
 
 1. 上海柏楚电子科技股份有限公司：2019—2025年年度报告。
@@ -145,9 +152,11 @@ for image in images:
  else:raise ValueError(src)
  ax.spines[['top','right']].set_visible(False);fig.savefig(H/'figures'/f'fig{n:02}.pdf');plt.close(fig);image['note']=note or '经营机制示意；作用幅度由实际工件、订单与交付验证。';image['handling']='同版数据或原机制重绘为矢量纸面图';image['label']=f'fig:{n}'
 # 去掉旧图号；正式标题采用投资问题
+for im in images:
+ im['note']+=' 来源：'+('公司定期报告[1—2]，本报告模型计算。' if im['n']>=16 else '公司年报[1]、产品及买方披露[5—6]，本报告整理。' if im['n'] in [1,2,12,13] else '公司年度报告[1]，按披露原数计算。')
 for im in images:im['title']=re.sub(r'^图\d+-\d+\s*','',im['title']).replace('成员一原图：','').replace('候选','条件')
 # Markdown和LaTeX同源段落与表格
-md='# 柏楚电子证券投资分析报告\n\n工艺积累、客户选择与现金回报\n\n688188.SH\n\n制作人：刘翔宇*（2026281050054）\n\n参与人：熊梓晗（2026281050053）；李辉阳（2026281050052）；邓家堃（2026281050207）；伊克兰·穆提拉（2026281050061）\n\n'+summary+'\n\n'
+md='# 柏楚电子证券分析报告\n\n工艺积累、客户选择与现金回报\n\n688188.SH\n\n制作人：刘翔宇*（2026281050054）\n\n参与人：熊梓晗（2026281050053）；李辉阳（2026281050052）；邓家堃（2026281050207）；伊克兰·穆提拉（2026281050061）\n\n'+summary+'\n\n'
 for j,b in enumerate(chapters,1):md+='## 第'+str(j)+'章 '+titles[j-1]+'\n\n'+b+'\n\n'
 md+='\n'+refs
 for im in images:md=md.replace(f'![FIG{im["n"]}](figures/fig{im["n"]:02}.pdf)',f'![{im["title"]}]({NAME}_LaTeX/figures/fig{im["n"]:02}.pdf)\n\n图{im["n"]} {im["note"]}')
@@ -165,10 +174,10 @@ def texblocks(body,j):
   block=block.strip()
   if not block:continue
   if block.startswith('![FIG'):
-   n=int(re.search(r'FIG(\d+)',block)[1]);im=images[n-1];chunks.append(r'\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figures/fig'+f'{n:02}'+r'.pdf}\caption{'+esc(im['title'])+r'}\label{fig:'+str(n)+r'}\par{\footnotesize '+esc(im['note'])+r'}\end{figure}');continue
+   n=int(re.search(r'FIG(\d+)',block)[1]);im=images[n-1];chunks.append((r'\Needspace{27\baselineskip}' if n==16 else '')+r'\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figures/fig'+f'{n:02}'+r'.pdf}\caption{'+esc(im['title'])+r'}\label{fig:'+str(n)+r'}\par{\footnotesize '+esc(im['note'])+r'}\end{figure}');continue
   if block.startswith('$'):
    chunks.append(r'\begin{equation}'+block.strip('$').strip()+r'\end{equation}');continue
-  if block.startswith('### '):chunks.append(r'\section{'+esc(block[4:])+r'}');continue
+  if block.startswith('### '):chunks.append(r'\Needspace{5\baselineskip}\section{'+esc(block[4:])+r'}');continue
   if block.startswith('|'):
    rs=[[c.strip() for c in line.strip('|').split('|')] for line in block.splitlines() if line.startswith('|')];rs=[r for r in rs if not all(re.match(r'^[-: ]+$',c) for c in r)];tableindex+=1
    # wide numerical tables split into adjacent panels retaining key column
@@ -180,6 +189,7 @@ def texblocks(body,j):
     numeric=[sum(bool(re.fullmatch(r'[+−\- 0-9,.%×]+',row[i].strip('*'))) for row in rs[1:])/max(1,len(rs)-1)>.7 for i in ix]
     spec=''.join(r'>{'+(r'\raggedleft' if numeric[k] else r'\raggedright')+r'\arraybackslash}p{'+str(round(w,3))+r'\linewidth}' for k,w in enumerate(widths))
     cap=titles[j-1] if j else '核心财务与估值概览'
+    cap+='（来源：[1、5—6]及本报告整理）' if j==7 else '（来源：公司定期报告[1—2]及本报告模型）' if j>=9 or j==0 else '（来源：公司年报[1]及本报告计算）'
     chunks.append(r'\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}\begin{longtable}{'+spec+'}\caption{'+cap+('（续项）' if panel>1 else '')+r'}\label{tab:'+str(j)+'-'+str(tableindex)+'-'+str(panel)+r'}\\\toprule '+' & '.join(esc(rs[0][i]) for i in ix)+r'\\\midrule\endfirsthead\toprule '+' & '.join(esc(rs[0][i]) for i in ix)+r'\\\midrule\endhead '+''.join(' & '.join(esc((row+['']*len(rs[0]))[i]) for i in ix)+r'\\ ' for row in rs[1:])+r'\bottomrule\end{longtable}\endgroup');
    continue
   block=re.sub(r'^\*([^*].*)\*$',r'\1',block)

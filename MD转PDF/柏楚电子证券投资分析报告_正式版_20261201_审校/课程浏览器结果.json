@@ -1,0 +1,124 @@
+{
+  "actual_run_date": "2026-12-01",
+  "kind": "本轮新跑",
+  "result": {
+    "status": "passed",
+    "label": "course",
+    "date": "2026-11-30",
+    "offline": true,
+    "widths": [
+      {
+        "width": 1440,
+        "documentWidth": 1440,
+        "images": 18,
+        "chapters": 11,
+        "routes": [
+          {
+            "href": "#ch07",
+            "bottom": 355.515625,
+            "right": 626.65625
+          },
+          {
+            "href": "#ch06",
+            "bottom": 355.515625,
+            "right": 961.328125
+          },
+          {
+            "href": "#ch09",
+            "bottom": 355.515625,
+            "right": 1296
+          }
+        ]
+      },
+      {
+        "width": 390,
+        "documentWidth": 390,
+        "images": 18,
+        "chapters": 11,
+        "routes": [
+          {
+            "href": "#ch07",
+            "bottom": 398.25,
+            "right": 133.328125
+          },
+          {
+            "href": "#ch06",
+            "bottom": 398.25,
+            "right": 250.65625
+          },
+          {
+            "href": "#ch09",
+            "bottom": 398.25,
+            "right": 368
+          }
+        ]
+      },
+      {
+        "width": 320,
+        "documentWidth": 320,
+        "images": 18,
+        "chapters": 11,
+        "routes": [
+          {
+            "href": "#ch07",
+            "bottom": 427.84375,
+            "right": 110
+          },
+          {
+            "href": "#ch06",
+            "bottom": 427.84375,
+            "right": 204
+          },
+          {
+            "href": "#ch09",
+            "bottom": 427.84375,
+            "right": 298
+          }
+        ]
+      }
+    ],
+    "reviewWidths": [
+      {
+        "width": 1440,
+        "documentWidth": 1440
+      },
+      {
+        "width": 390,
+        "documentWidth": 390
+      },
+      {
+        "width": 320,
+        "documentWidth": 320
+      }
+    ],
+    "casePrices": [
+      {
+        "key": "stress",
+        "expected": 28.40546737296596,
+        "calculated": 28.405467382552374,
+        "residual": 9.586415217199828e-9
+      },
+      {
+        "key": "base",
+        "expected": 48.25781239285494,
+        "calculated": 48.257812391602485,
+        "residual": -1.2524523640422558e-9
+      },
+      {
+        "key": "improve",
+        "expected": 62.09509594550509,
+        "calculated": 62.09509594809602,
+        "residual": 2.5909230316756293e-9
+      }
+    ],
+    "neutralPrice": 44.508256788445934,
+    "sensitivityCells": 15,
+    "localLinks": 190,
+    "externalLinks": 94,
+    "missing": [],
+    "anchorMissing": [],
+    "errors": [],
+    "controls": "candidate scenarios, WACC/g, return diagnostic, reset, invalid clearing, year switches; old calculator absent",
+    "primaryModel": "not designated under N1-C"
+  }
+}

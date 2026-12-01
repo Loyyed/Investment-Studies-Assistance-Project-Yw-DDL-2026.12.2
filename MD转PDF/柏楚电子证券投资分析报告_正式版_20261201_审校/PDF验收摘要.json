@@ -1,18 +1,18 @@
 {
-  "pages": 44,
+  "pages": 40,
   "figures": 18,
   "tables": 16,
   "chapters": 11,
   "conclusions": 11,
   "metadata": {
     "format": "PDF 1.5",
-    "title": "柏楚电子证券投资分析报告",
+    "title": "柏楚电子证券分析报告",
     "author": "刘翔宇",
     "subject": "工艺积累、客户选择与现金回报",
     "keywords": "柏楚电子,688188.SH,现金流,条件估值",
     "creator": "LaTeX with hyperref",
     "producer": "xdvipdfmx (20220710)",
-    "creationDate": "D:20261201103949+08'00'",
+    "creationDate": "D:20261201180411+08'00'",
     "modDate": "",
     "trapped": "",
     "encryption": null
@@ -20,5 +20,5 @@
   "text_searchable": true,
   "encrypted": false,
   "bookmark_entries": 36,
-  "sha256": "cc26bcf3c99e1e988391976db79e58873a2bb4b839fa429a5d3af12065f29f1e"
+  "sha256": "320764d876cc227abf0d1526dc6b2840c04589796484c9e197a65cd01c841d98"
 }
