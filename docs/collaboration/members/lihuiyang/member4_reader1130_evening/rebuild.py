@@ -133,6 +133,13 @@ for n in [1,2]:
  sec=soup.find(id='ch%02d'%n);last=sec.find_all('p')[-1]
  if '下一章' in last.get_text():last.decompose()
 md=re.sub(r'(?m)^(设备功能说明柏楚为什么有用。|采购、履约和收费说明了收入如何形成。).*\n','',md)
+# 课程适配：经营正文、认识分层与真实责任分别进入活动入口
+insert_before_close(4,(H/'course-governance.md').read_text(encoding='utf8'))
+front=(H/'course-front.md').read_text(encoding='utf8');end=(H/'course-end.md').read_text(encoding='utf8')
+md=md.replace('<a id="ch01"></a>',front+'\n\n<a id="ch01"></a>',1)
+course=soup.new_tag('section',id='course-method');course.append(frag(front));soup.header.insert_after(course)
+md+='\n\n'+end
+course=soup.new_tag('section',id='course-responsibility');course.append(frag(end));soup.append(course)
 cons=json.loads((H/'conclusions.json').read_text(encoding='utf8'));evidence=['E01','E03','E05','E07','E11','E13','E10','E14','S1','S1','S1'];accept=[]
 for n,line in enumerate(cons,1):
  key=evidence[n-1];block='<a id="conclusion%02d"></a>\n\n'%n+line+' ['+key+'](#'+key.lower()+')'

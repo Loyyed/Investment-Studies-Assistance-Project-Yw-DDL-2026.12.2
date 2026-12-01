@@ -9,9 +9,11 @@ for token in ['墨基尔','N1-C','D1-B','D2-A','M1-01','E01','B04','extbf','证�
 for token in ['刘翔宇','熊梓晗','李辉阳','邓家堃','伊克兰·穆提拉','2026281050054','2026281050053','2026281050052','2026281050207','2026281050061']:
  assert norm(token) in norm(texts[0]),token
 assert '*' in texts[0]
+assert '教师评语' in texts[0]
+for token in ['64.37','4.22997562','0.90','中国企业会计准则','信息截止']:assert token in alltext,token
 assert '成稿日' not in texts[0] and '研究底稿' not in texts[0]
 assert '报告成稿日为' not in alltext
-assert d.metadata['author']=='刘翔宇';assert not d.is_encrypted;assert len(d)==44;assert len(d.get_toc())>=23
+assert d.metadata['author']=='刘翔宇';assert not d.is_encrypted;assert len(d)==40;assert len(d.get_toc())>=23
 cons=json.loads((Q/'研究版结论.json').read_text(encoding='utf8'));conclusions=[]
 for j,row in enumerate(cons,1):
  line=row['结论原文'].replace('本候选','本估值').replace('基准候选','基准情景')

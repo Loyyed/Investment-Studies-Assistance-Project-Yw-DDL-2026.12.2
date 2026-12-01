@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "scope": "课程证券分析PDF与Agentic晚新版适配",
+  "executor": "Codex实施Agent",
+  "pdf_sha256": "320764d876cc227abf0d1526dc6b2840c04589796484c9e197a65cd01c841d98",
+  "zip_sha256": "cf2bc21843de2c64969dc5376098ab3da4aee355fd1cfb5037980b484ebb7313",
+  "pages": 40,
+  "figures": 18,
+  "tables": 16,
+  "conclusions": 11,
+  "local_conclusions": 13,
+  "visual": "40页实际逐页查看，最终封面及2页来源标注复看；文本无越边、字体嵌入",
+  "browser": "本轮断网1440/390/320及解压ZIP三宽、三情景/15格/诊断/恢复/无效输入通过",
+  "zip_entries": 160,
+  "repeat_zip_same": true,
+  "governance_sources": [
+    {
+      "report": "2026三季报",
+      "public_date": "2026-10-27",
+      "pages": [
+        4,
+        5
+      ],
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225622322.PDF"
+    },
+    {
+      "report": "2025年报",
+      "public_date": "2026-04-10",
+      "pages": [
+        87,
+        243,
+        244,
+        245,
+        246
+      ],
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-10/1225091045.PDF"
+    }
+  ],
+  "not_completed": [
+    "其他成员实质贡献和核验事件缺实际记录",
+    "其他成员Sessions及快照后会话未冒充补齐",
+    "未代填独立审核签署、纸质提交与教师评语"
+  ],
+  "unchanged": "估值经济假设、三情景结果、11月12日研究窗口"
+}
