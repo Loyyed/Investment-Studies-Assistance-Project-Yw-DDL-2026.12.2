@@ -1,0 +1,28 @@
+{
+  "report": "柏楚电子证券投资分析报告",
+  "date": "2026-12-01",
+  "executor": "Codex实施Agent",
+  "author": "刘翔宇",
+  "release_heads": {
+    "main": "cb2263907c90661183c8bdcea07b046f00ca57d8",
+    "default": "878cbbbaca6dc35f31ec882ad7449394c5d4e54e"
+  },
+  "start_heads": {
+    "main": "adfac09bf8971dffae1c65f4f21147746b9b0995",
+    "default": "c97720c47294b64e81b0422147d82bd8c8bd750a"
+  },
+  "pdf_sha256": "609405afbf7b97f8d97f89134db7cf1878180a074b2df35cf62d79cdf676b295",
+  "pdf_bytes": 790632,
+  "pages": 44,
+  "figures": 18,
+  "tables": 16,
+  "bookmarks": 36,
+  "download_both": "HTTPS actual complete downloads, same SHA; default resumed by HTTP206",
+  "visual": "44页Poppler逐页查看，最终修改复看13页；下载同字节文件另开并渲染关键页",
+  "review_status": "Codex实施Agent自检完成；未代填独立审核签署",
+  "limitations": [
+    "Fandol Script CJK提示保留，实际无缺字、可搜索复制，全部字体嵌入",
+    "图形重新生成需安装SimSun及所列Python依赖；未分发字体文件",
+    "估值沿用既有条件假设及11月12日窗口，未指定唯一目标价或买入评级"
+  ]
+}
