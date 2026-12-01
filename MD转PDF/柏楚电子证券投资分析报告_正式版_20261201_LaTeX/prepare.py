@@ -95,7 +95,7 @@ refs='''## 主要参考资料
 7. 财政部：《企业会计准则应用指南汇编2024》《企业会计准则解释第18号》。
 8. 中国工商银行：2026年11月11日公布的11月10日国债报价；Aswath Damodaran：2026年1月国家风险溢价及行业风险参数资料。
 
-报告成稿日为2026年12月1日，研究底稿版本为2026年11月30日晚新版。市场比较与估值资料窗口为2026年11月12日上海收盘。2026年全年数字包含第四季度预测，估值日现金与部分股权权利按明确代理条件估计。
+
 '''
 refs=re.sub(r'\n(?=\d+\.)','\n\n',refs)
 # 图形：全部按纸面重绘，数据保留同版精度
@@ -147,11 +147,11 @@ for image in images:
 # 去掉旧图号；正式标题采用投资问题
 for im in images:im['title']=re.sub(r'^图\d+-\d+\s*','',im['title']).replace('成员一原图：','').replace('候选','条件')
 # Markdown和LaTeX同源段落与表格
-md='# 柏楚电子证券投资分析报告\n\n工艺积累、客户选择与现金回报\n\n刘翔宇｜688188.SH｜2026年12月1日\n\n'+summary+'\n\n'
+md='# 柏楚电子证券投资分析报告\n\n工艺积累、客户选择与现金回报\n\n688188.SH\n\n制作人：刘翔宇*（2026281050054）\n\n参与人：熊梓晗（2026281050053）；李辉阳（2026281050052）；邓家堃（2026281050207）；伊克兰·穆提拉（2026281050061）\n\n'+summary+'\n\n'
 for j,b in enumerate(chapters,1):md+='## 第'+str(j)+'章 '+titles[j-1]+'\n\n'+b+'\n\n'
 md+='\n'+refs
 for im in images:md=md.replace(f'![FIG{im["n"]}](figures/fig{im["n"]:02}.pdf)',f'![{im["title"]}]({NAME}_LaTeX/figures/fig{im["n"]:02}.pdf)\n\n图{im["n"]} {im["note"]}')
-(H.parent/(NAME+'.md')).write_text(md,encoding='utf8')
+(H.parent/(NAME+'.md')).write_text(md.rstrip()+'\n',encoding='utf8')
 def esc(s):
  s=html.unescape(s);s=s.replace('−','-').replace('δ',r'$\delta$').replace('Δ',r'$\Delta$').replace('→',r'$\rightarrow$').replace('÷',r'$\div$').replace('×',r'$\times$').replace('≤',r'$\leq$').replace('≥',r'$\geq$').replace('①','(1)').replace('②','(2)').replace('③','(3)').replace('＼','／')
  for a,b in [('%',r'\%'),('&',r'\&'),('_',r'\_'),('#',r'\#')]:s=s.replace(a,b)
