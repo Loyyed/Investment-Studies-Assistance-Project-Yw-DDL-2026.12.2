@@ -5,7 +5,12 @@ import fitz
 H=Path(__file__).parent;N=H.name.removesuffix('_LaTeX');Q=H.parent/(N+'_审校');p=H.parent/(N+'.pdf');d=fitz.open(p)
 norm=lambda s:re.sub(r'\s|[,，。；：、%／/\-—–（）()*]','',s)
 texts=[x.get_text() for x in d];alltext=''.join(texts);md=(H.parent/(N+'.md')).read_text(encoding='utf8')
-for token in ['墨基尔','伊克兰','N1-C','D1-B','D2-A','M1-01','E01','B04','extbf','证据卡','签署待办']:assert token not in alltext,token
+for token in ['墨基尔','N1-C','D1-B','D2-A','M1-01','E01','B04','extbf','证据卡','签署待办']:assert token not in alltext,token
+for token in ['刘翔宇','熊梓晗','李辉阳','邓家堃','伊克兰·穆提拉','2026281050054','2026281050053','2026281050052','2026281050207','2026281050061']:
+ assert norm(token) in norm(texts[0]),token
+assert '*' in texts[0]
+assert '成稿日' not in texts[0] and '研究底稿' not in texts[0]
+assert '报告成稿日为' not in alltext
 assert d.metadata['author']=='刘翔宇';assert not d.is_encrypted;assert len(d)==44;assert len(d.get_toc())>=23
 cons=json.loads((Q/'研究版结论.json').read_text(encoding='utf8'));conclusions=[]
 for j,row in enumerate(cons,1):
